@@ -1,0 +1,542 @@
+<?php
+/**
+ * Saytın səhifə kontrollerləri.
+ */
+defined('ROOT') || exit;
+
+/* ---------- Render ---------- */
+
+function render(string $tpl, array $data = [], array $meta = []): void
+{
+    $meta += [
+        'title' => '',
+        'desc' => '',
+        'image' => '',
+        'type' => 'website',
+        'alt' => null,
+        'canonical' => null,
+        'noindex' => false,
+        'body_class' => 'page-' . $tpl,
+        'schema' => [],
+    ];
+    if ($meta['alt'] === null) {
+        $meta['alt'] = [];
+        foreach (LANGS as $l => $_) {
+            $meta['alt'][$l] = url('home', null, $l);
+        }
+    }
+    extract($data, EXTR_SKIP);
+    ob_start();
+    require ROOT . '/templates/' . $tpl . '.php';
+    $content = ob_get_clean();
+    require ROOT . '/templates/layout.php';
+}
+
+/** Bütün dillər üçün eyni bölmə URL-ləri */
+function alt_route(string $route): array
+{
+    $a = [];
+    foreach (LANGS as $l => $_) {
+        $a[$l] = url($route, null, $l);
+    }
+    return $a;
+}
+
+/** Element üçün dillərə görə URL-lər (tərcüməsi olmayan dildə siyahıya yönləndirir) */
+function alt_item(string $route, array $row, string $titleField = 'title', bool $strict = false): array
+{
+    $a = [];
+    foreach (LANGS as $l => $_) {
+        if ($strict && trim((string)($row[$titleField . '_' . $l] ?? '')) === '') {
+            $a[$l] = url($route, null, $l);
+        } else {
+            $a[$l] = item_url($route, $row, $l);
+        }
+    }
+    return $a;
+}
+
+function active_rows(string $table, string $extra = '', array $params = [], string $order = 'sort ASC, id ASC'): array
+{
+    return DB::all("SELECT * FROM $table WHERE status = 1 $extra ORDER BY $order", $params);
+}
+
+function find_by_slug(string $table, string $slug): ?array
+{
+    $l = lang();
+    $row = DB::row("SELECT * FROM $table WHERE status = 1 AND slug_$l = ? LIMIT 1", [$slug]);
+    if (!$row && $l !== DEFAULT_LANG) {
+        // Başqa dilin slug-u ilə gəlibsə, düzgün URL-ə yönləndirmək üçün
+        foreach (array_keys(LANGS) as $other) {
+            $row = DB::row("SELECT * FROM $table WHERE status = 1 AND slug_$other = ? LIMIT 1", [$slug]);
+            if ($row) break;
+        }
+    }
+    if (!$row && $l === DEFAULT_LANG) {
+        foreach (array_keys(LANGS) as $other) {
+            $row = DB::row("SELECT * FROM $table WHERE status = 1 AND slug_$other = ? LIMIT 1", [$slug]);
+            if ($row) break;
+        }
+    }
+    return $row;
+}
+
+/** Cari dildə görünən yazılar üçün şərt */
+function post_visibility(): string
+{
+    $l = lang();
+    return "status = 1 AND title_$l <> '' AND (published_at IS NULL OR published_at <= '" . date('Y-m-d H:i:s') . "')";
+}
+
+function menu_tree(): array
+{
+    $rows = DB::all('SELECT * FROM menu_items WHERE status = 1 ORDER BY sort ASC, id ASC');
+    $tree = [];
+    foreach ($rows as $r) {
+        if ((int)$r['parent_id'] === 0) {
+            $r['children'] = [];
+            $tree[$r['id']] = $r;
+        }
+    }
+    foreach ($rows as $r) {
+        if ((int)$r['parent_id'] !== 0 && isset($tree[$r['parent_id']])) {
+            $tree[$r['parent_id']]['children'][] = $r;
+        }
+    }
+    return array_values($tree);
+}
+
+function page_title(string $title): string
+{
+    $site = setting('site_name', true, 'İnci Laboratoriyaları');
+    return $title === '' ? $site : $title . ' | ' . $site;
+}
+
+function breadcrumbs_schema(array $items): array
+{
+    $list = [];
+    $i = 1;
+    foreach ($items as $name => $href) {
+        $list[] = ['@type' => 'ListItem', 'position' => $i++, 'name' => $name, 'item' => site_url(ltrim(substr($href, strlen(base_path())), '/'))];
+    }
+    return ['@context' => 'https://schema.org', '@type' => 'BreadcrumbList', 'itemListElement' => $list];
+}
+
+/* ---------- Səhifələr ---------- */
+
+function site_home(): void
+{
+    $l = lang();
+    $data = [
+        'slides' => active_rows('slides'),
+        'features' => active_rows('features'),
+        'quicklinks' => active_rows('quicklinks'),
+        'services' => active_rows('services'),
+        'team' => active_rows('team', 'AND home = 1', [], 'sort ASC, id ASC LIMIT 4'),
+        'gallery' => active_rows('gallery', 'AND home = 1', [], 'sort ASC, id DESC LIMIT 5'),
+        'testimonials' => active_rows('testimonials'),
+        'partners' => setting('show_partners') === '1' ? active_rows('partners') : [],
+        'posts' => DB::all('SELECT * FROM posts WHERE ' . post_visibility() . ' ORDER BY published_at DESC, id DESC LIMIT 4'),
+    ];
+    render('home', $data, [
+        'title' => setting('meta_title', true) ?: setting('site_name', true, 'İnci Laboratoriyaları'),
+        'desc' => setting('meta_desc', true),
+        'body_class' => 'page-home',
+    ]);
+}
+
+function site_services(): void
+{
+    render('services', ['services' => active_rows('services')], [
+        'title' => page_title(t('services')),
+        'desc' => t('services_title'),
+        'alt' => alt_route('services'),
+    ]);
+}
+
+function site_service(string $slug): void
+{
+    $row = find_by_slug('services', $slug);
+    if (!$row) { site_404(); return; }
+    $canonical = item_url('services', $row);
+    if (rawurldecode(parse_url($canonical, PHP_URL_PATH)) !== rawurldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH))) {
+        redirect($canonical, 301);
+    }
+    $others = DB::all('SELECT * FROM services WHERE status = 1 AND id <> ? ORDER BY sort, id', [$row['id']]);
+    render('service', ['s' => $row, 'others' => $others], [
+        'title' => page_title(tr($row, 'meta_title') ?: tr($row, 'title')),
+        'desc' => tr($row, 'meta_desc') ?: (tr($row, 'excerpt') ?: str_limit(tr($row, 'content'))),
+        'image' => $row['image'],
+        'alt' => alt_item('services', $row),
+    ]);
+}
+
+function site_blog(): void
+{
+    $l = lang();
+    $per = 9;
+    $pg = max(1, (int)($_GET['page'] ?? 1));
+    $where = post_visibility();
+    $params = [];
+    $cat = null;
+    if (!empty($_GET['cat'])) {
+        $cat = DB::row("SELECT * FROM categories WHERE slug_$l = ? OR slug_az = ? LIMIT 1", [(string)$_GET['cat'], (string)$_GET['cat']]);
+        if ($cat) {
+            $where .= ' AND category_id = ?';
+            $params[] = $cat['id'];
+        }
+    }
+    $total = (int)DB::val("SELECT COUNT(*) FROM posts WHERE $where", $params);
+    $pages = max(1, (int)ceil($total / $per));
+    $pg = min($pg, $pages);
+    $offset = ($pg - 1) * $per;
+    $posts = DB::all("SELECT * FROM posts WHERE $where ORDER BY published_at DESC, id DESC LIMIT $per OFFSET $offset", $params);
+    $cats = DB::all("SELECT c.*, (SELECT COUNT(*) FROM posts p WHERE p.category_id = c.id AND p.status = 1 AND p.title_$l <> '') AS cnt FROM categories c ORDER BY c.sort, c.id");
+    render('blog', compact('posts', 'cats', 'cat', 'pg', 'pages', 'total'), [
+        'title' => page_title(t('blog') . ($pg > 1 ? ' | ' . $pg : '')),
+        'desc' => t('blog_title'),
+        'alt' => alt_route('blog'),
+    ]);
+}
+
+function site_post(string $slug): void
+{
+    $l = lang();
+    $row = find_by_slug('posts', $slug);
+    if (!$row || ($row['published_at'] && $row['published_at'] > date('Y-m-d H:i:s'))) { site_404(); return; }
+    if (trim((string)$row['title_' . $l]) === '') {
+        // Bu dildə tərcümə yoxdur, standart dildəki versiyaya yönləndir
+        redirect(item_url('blog', $row, DEFAULT_LANG), 302);
+    }
+    $canonical = item_url('blog', $row);
+    if (rawurldecode(parse_url($canonical, PHP_URL_PATH)) !== rawurldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH))) {
+        redirect($canonical, 301);
+    }
+    $vk = 'viewed_' . $row['id'];
+    if (empty($_SESSION[$vk])) {
+        DB::q('UPDATE posts SET views = views + 1 WHERE id = ?', [$row['id']]);
+        $_SESSION[$vk] = 1;
+    }
+    $related = DB::all('SELECT * FROM posts WHERE ' . post_visibility() . ' AND id <> ? ORDER BY (category_id = ?) DESC, published_at DESC LIMIT 3', [$row['id'], (int)$row['category_id']]);
+    $cat = $row['category_id'] ? DB::row('SELECT * FROM categories WHERE id = ?', [$row['category_id']]) : null;
+    $html = tr($row, 'content', false);
+    $toc = build_toc($html);
+    render('post', ['post' => $row, 'html' => $html, 'toc' => $toc, 'related' => $related, 'cat' => $cat], [
+        'title' => page_title(tr($row, 'meta_title', false) ?: tr($row, 'title', false)),
+        'desc' => tr($row, 'meta_desc', false) ?: (tr($row, 'excerpt', false) ?: str_limit($html)),
+        'image' => $row['image'],
+        'type' => 'article',
+        'alt' => alt_item('blog', $row, 'title', true),
+        'schema' => [[
+            '@context' => 'https://schema.org',
+            '@type' => 'BlogPosting',
+            'headline' => tr($row, 'title', false),
+            'datePublished' => date('c', strtotime($row['published_at'] ?: $row['created_at'] ?: 'now')),
+            'dateModified' => date('c', strtotime($row['updated_at'] ?: $row['published_at'] ?: 'now')),
+            'image' => $row['image'] ? site_url($row['image']) : null,
+            'author' => ['@type' => 'Organization', 'name' => setting('site_name', true, 'İnci Laboratoriyaları')],
+            'publisher' => ['@type' => 'Organization', 'name' => setting('site_name', true, 'İnci Laboratoriyaları'), 'logo' => ['@type' => 'ImageObject', 'url' => site_url(setting('logo', false, 'assets/img/logo.png'))]],
+            'mainEntityOfPage' => site_url(ltrim(substr($canonical, strlen(base_path())), '/')),
+        ]],
+    ]);
+}
+
+function site_team(): void
+{
+    render('team', ['team' => active_rows('team')], [
+        'title' => page_title(t('team')),
+        'alt' => alt_route('team'),
+    ]);
+}
+
+function site_branches(): void
+{
+    render('branches', ['branches' => active_rows('branches')], [
+        'title' => page_title(t('branches')),
+        'desc' => setting('address', true) . ' · ' . setting('phone'),
+        'alt' => alt_route('branches'),
+    ]);
+}
+
+function site_appointment(): void
+{
+    if (setting('booking_url') !== '' && !is_post()) {
+        redirect(setting('booking_url'));
+    }
+    render('appointment', [], [
+        'title' => page_title(t('appt_title')),
+        'desc' => t('appt_text'),
+        'alt' => alt_route('appointment'),
+    ]);
+}
+
+function site_gallery(): void
+{
+    $album = in_array($_GET['album'] ?? '', ['lab', 'equipment', 'events'], true) ? $_GET['album'] : '';
+    $items = $album ? active_rows('gallery', 'AND album = ?', [$album], 'sort ASC, id DESC') : active_rows('gallery', '', [], 'sort ASC, id DESC');
+    render('gallery', ['items' => $items, 'album' => $album], [
+        'title' => page_title(t('gallery')),
+        'alt' => alt_route('gallery'),
+    ]);
+}
+
+function site_partners(): void
+{
+    render('partners', ['partners' => active_rows('partners')], [
+        'title' => page_title(t('partners')),
+        'desc' => t('partners_title'),
+        'alt' => alt_route('partners'),
+    ]);
+}
+
+function site_faq(): void
+{
+    $faqs = active_rows('faqs');
+    $schema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => []];
+    foreach ($faqs as $f) {
+        $schema['mainEntity'][] = ['@type' => 'Question', 'name' => tr($f, 'question'), 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags(tr($f, 'answer'))]];
+    }
+    render('faq', ['faqs' => $faqs], [
+        'title' => page_title(t('faq')),
+        'alt' => alt_route('faq'),
+        'schema' => [$schema],
+    ]);
+}
+
+function site_search(): void
+{
+    $l = lang();
+    $q = trim(mb_substr((string)($_GET['q'] ?? ''), 0, 100));
+    $results = [];
+    if (mb_strlen($q) >= 2) {
+        $like = '%' . str_replace(['%', '_'], ['\\%', '\\_'], $q) . '%';
+        foreach (DB::all('SELECT * FROM posts WHERE ' . post_visibility() . " AND (title_$l LIKE ? OR content_$l LIKE ?) ORDER BY published_at DESC LIMIT 30", [$like, $like]) as $r) {
+            $results[] = ['title' => tr($r, 'title'), 'url' => item_url('blog', $r), 'text' => tr($r, 'excerpt') ?: str_limit(tr($r, 'content')), 'type' => t('blog')];
+        }
+        foreach (['services' => 'services'] as $tbl => $route) {
+            foreach (DB::all("SELECT * FROM $tbl WHERE status = 1 AND (title_$l LIKE ? OR content_$l LIKE ?)", [$like, $like]) as $r) {
+                $results[] = ['title' => tr($r, 'title'), 'url' => item_url($route, $r), 'text' => tr($r, 'excerpt') ?: str_limit(tr($r, 'content')), 'type' => t($route)];
+            }
+        }
+        foreach (DB::all("SELECT * FROM pages WHERE status = 1 AND (title_$l LIKE ? OR content_$l LIKE ?)", [$like, $like]) as $r) {
+            $results[] = ['title' => tr($r, 'title'), 'url' => page_url($r), 'text' => tr($r, 'excerpt') ?: str_limit(tr($r, 'content')), 'type' => ''];
+        }
+    }
+    render('search', ['q' => $q, 'results' => $results], [
+        'title' => page_title(t('search')),
+        'alt' => alt_route('search'),
+        'noindex' => true,
+    ]);
+}
+
+function site_contact(): void
+{
+    $state = ['ok' => false, 'error' => '', 'old' => []];
+    if (is_post()) {
+        $state = contact_submit();
+        $ajax = strtolower($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '') === 'fetch';
+        if ($ajax) {
+            header('Content-Type: application/json; charset=utf-8');
+            echo json_encode(['ok' => $state['ok'], 'message' => $state['ok'] ? t('form_success') : $state['error']], JSON_UNESCAPED_UNICODE);
+            return;
+        }
+        if ($state['ok']) {
+            flash(t('form_success'));
+            redirect(url('contact') . '#form');
+        }
+    }
+    render('contact', ['state' => $state], [
+        'title' => page_title(t('contact')),
+        'desc' => setting('address', true) . ' · ' . setting('phone') . ' · ' . setting('email'),
+        'alt' => alt_route('contact'),
+    ]);
+}
+
+function contact_submit(): array
+{
+    $old = [
+        'name' => trim(mb_substr((string)($_POST['name'] ?? ''), 0, 150)),
+        'email' => trim(mb_substr((string)($_POST['email'] ?? ''), 0, 150)),
+        'phone' => trim(mb_substr((string)($_POST['phone'] ?? ''), 0, 40)),
+        'subject' => trim(mb_substr((string)($_POST['subject'] ?? ''), 0, 250)),
+        'message' => trim(mb_substr((string)($_POST['message'] ?? ''), 0, 5000)),
+    ];
+    // Randevu formasının əlavə sahələri mesajın əvvəlinə yazılır
+    $extra = [];
+    foreach (['appt_branch' => t('appt_branch'), 'appt_service' => t('appt_service'), 'appt_date' => t('appt_date')] as $k => $lbl) {
+        $v = trim(mb_substr((string)($_POST[$k] ?? ''), 0, 150));
+        if ($v !== '') $extra[] = $lbl . ': ' . $v;
+    }
+    if (!empty($_POST['appt_home'])) $extra[] = t('appt_home') . ': ✓';
+    if ($extra) $old['message'] = trim(implode("\n", $extra) . "\n\n" . $old['message']);
+    $res = ['ok' => false, 'error' => '', 'old' => $old];
+    if (!csrf_check()) {
+        $res['error'] = t('form_expired');
+        return $res;
+    }
+    // Spam qoruması: gizli sahə doldurulubsa və ya forma çox tez göndərilibsə
+    if (!empty($_POST['website']) || (isset($_POST['_ts']) && time() - (int)$_POST['_ts'] < 3)) {
+        return ['ok' => true, 'error' => '', 'old' => []];
+    }
+    $emailOk = $old['email'] === '' || filter_var($old['email'], FILTER_VALIDATE_EMAIL);
+    $phoneOk = $old['phone'] === '' || preg_match('/^[0-9+()\s-]{7,20}$/', $old['phone']);
+    if ($old['name'] === '' || ($old['email'] === '' && $old['phone'] === '') || !$emailOk || !$phoneOk) {
+        $res['error'] = t('form_error');
+        return $res;
+    }
+    $recent = (int)DB::val('SELECT COUNT(*) FROM messages WHERE ip = ? AND created_at > ?', [client_ip(), date('Y-m-d H:i:s', time() - 600)]);
+    if ($recent >= 5) {
+        $res['error'] = t('form_too_many');
+        return $res;
+    }
+    $source = mb_substr((string)($_POST['source'] ?? ($_SERVER['HTTP_REFERER'] ?? '')), 0, 290);
+    DB::insert('messages', $old + ['source' => $source, 'lang' => lang(), 'ip' => client_ip(), 'is_read' => 0, 'created_at' => DB::now()]);
+
+    $to = setting('contact_recipient') ?: setting('email');
+    if ($to && function_exists('mail')) {
+        $host = preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? 'localhost');
+        $body = "Saytdan yeni müraciət (" . strtoupper(lang()) . ")\n\n"
+            . "Ad: {$old['name']}\nTelefon: {$old['phone']}\nE-poçt: {$old['email']}\nMövzu: {$old['subject']}\n\n{$old['message']}\n\nSəhifə: $source\nIP: " . client_ip();
+        $headers = [
+            'From: =?UTF-8?B?' . base64_encode(setting('site_name', true, 'İnci Laboratoriyaları')) . '?= <noreply@' . $host . '>',
+            'Content-Type: text/plain; charset=UTF-8',
+            'MIME-Version: 1.0',
+        ];
+        if ($old['email'] && filter_var($old['email'], FILTER_VALIDATE_EMAIL)) {
+            $headers[] = 'Reply-To: ' . $old['email'];
+        }
+        @mail($to, '=?UTF-8?B?' . base64_encode('Yeni müraciət: ' . ($old['subject'] ?: $old['name'])) . '?=', $body, implode("\r\n", $headers));
+    }
+    return ['ok' => true, 'error' => '', 'old' => []];
+}
+
+function site_page_or_legacy(string $slug): void
+{
+    $l = lang();
+    $page = DB::row("SELECT * FROM pages WHERE status = 1 AND slug_$l = ? LIMIT 1", [$slug]);
+    if ($page) {
+        site_page($page);
+        return;
+    }
+    // Başqa dilin slug-u
+    foreach (array_keys(LANGS) as $other) {
+        $page = DB::row("SELECT * FROM pages WHERE status = 1 AND slug_$other = ? LIMIT 1", [$slug]);
+        if ($page) redirect(page_url($page), 301);
+    }
+    // Köhnə URL-lər; Azərbaycan hərfli slug-lar da normallaşdırılır
+    $norm = slugify($slug);
+    $legacy = LEGACY_REDIRECTS[$slug] ?? (LEGACY_REDIRECTS[$norm] ?? null);
+    if ($legacy) {
+        legacy_go($legacy);
+    }
+    $post = DB::row('SELECT * FROM posts WHERE status = 1 AND (slug_az = ? OR slug_en = ? OR slug_ru = ? OR slug_az = ?) LIMIT 1', [$slug, $slug, $slug, $norm]);
+    if ($post) redirect(item_url('blog', $post, trim((string)$post['title_' . $l]) !== '' ? $l : DEFAULT_LANG), 301);
+    foreach (['services'] as $tbl) {
+        $r = DB::row("SELECT * FROM $tbl WHERE status = 1 AND (slug_az = ? OR slug_en = ? OR slug_ru = ? OR slug_az = ?) LIMIT 1", [$slug, $slug, $slug, $norm]);
+        if ($r) redirect(item_url($tbl, $r), 301);
+    }
+    site_404();
+}
+
+function site_legacy_multi(array $seg): void
+{
+    $joined = implode('/', $seg);
+    if (isset(LEGACY_REDIRECTS[$joined])) {
+        legacy_go(LEGACY_REDIRECTS[$joined]);
+    }
+    // /category/x/... və ya /tag/... köhnə arxivlər
+    if (in_array($seg[0], ['category', 'tag', 'author'], true)) {
+        redirect(url('blog'), 301);
+    }
+    site_404();
+}
+
+function legacy_go(string $target): void
+{
+    foreach (['post:' => ['posts', 'blog'], 'service:' => ['services', 'services']] as $pfx => [$tbl, $route]) {
+        if (strpos($target, $pfx) === 0) {
+            $r = DB::row("SELECT * FROM $tbl WHERE slug_az = ? LIMIT 1", [substr($target, strlen($pfx))]);
+            redirect($r ? item_url($route, $r, $tbl === 'posts' ? DEFAULT_LANG : null) : url($route), 301);
+        }
+    }
+    if (strpos($target, 'page:') === 0) {
+        $p = DB::row('SELECT * FROM pages WHERE slug_az = ? LIMIT 1', [substr($target, 5)]);
+        redirect($p ? page_url($p) : url('home'), 301);
+    }
+    redirect(url($target), 301);
+}
+
+function site_page(array $page): void
+{
+    render('page', ['page' => $page], [
+        'title' => page_title(tr($page, 'meta_title') ?: tr($page, 'title')),
+        'desc' => tr($page, 'meta_desc') ?: (tr($page, 'excerpt') ?: str_limit(tr($page, 'content'))),
+        'image' => $page['image'],
+        'alt' => array_combine(array_keys(LANGS), array_map(fn($l) => page_url($page, $l), array_keys(LANGS))),
+        'body_class' => 'page-page tpl-' . ($page['template'] ?: 'default'),
+    ]);
+}
+
+function site_404(): void
+{
+    http_response_code(404);
+    render('404', [], ['title' => page_title(t('not_found_title')), 'noindex' => true, 'alt' => alt_route('home')]);
+}
+
+/* ---------- Sitemap / robots ---------- */
+
+function site_sitemap(): void
+{
+    header('Content-Type: application/xml; charset=utf-8');
+    $urls = [];
+    $add = function (array $alts, ?string $mod = null) use (&$urls) {
+        $urls[] = [$alts, $mod];
+    };
+    $add(alt_route('home'));
+    foreach (['services', 'blog', 'team', 'branches', 'gallery', 'faq', 'contact', 'appointment'] as $r) {
+        $add(alt_route($r));
+    }
+    foreach (DB::all('SELECT * FROM pages WHERE status = 1') as $p) {
+        $add(array_combine(array_keys(LANGS), array_map(fn($l) => page_url($p, $l), array_keys(LANGS))), $p['updated_at']);
+    }
+    foreach (['services'] as $t) {
+        foreach (DB::all("SELECT * FROM $t WHERE status = 1") as $r) {
+            $add(alt_item($t, $r), $r['updated_at']);
+        }
+    }
+    $now = date('Y-m-d H:i:s');
+    foreach (DB::all("SELECT * FROM posts WHERE status = 1 AND (published_at IS NULL OR published_at <= ?)", [$now]) as $r) {
+        $alts = [];
+        foreach (LANGS as $l => $_) {
+            if (trim((string)$r['title_' . $l]) !== '') $alts[$l] = item_url('blog', $r, $l);
+        }
+        if ($alts) $add($alts, $r['updated_at'] ?: $r['published_at']);
+    }
+    $abs = fn($u) => site_url(ltrim(substr($u, strlen(base_path())), '/'));
+    echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+    echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' . "\n";
+    foreach ($urls as [$alts, $mod]) {
+        foreach ($alts as $l => $u) {
+            echo '<url><loc>' . e($abs($u)) . '</loc>';
+            if ($mod) echo '<lastmod>' . date('Y-m-d', strtotime($mod)) . '</lastmod>';
+            if (count($alts) > 1) {
+                foreach ($alts as $l2 => $u2) {
+                    echo '<xhtml:link rel="alternate" hreflang="' . $l2 . '" href="' . e($abs($u2)) . '"/>';
+                }
+            }
+            echo "</url>\n";
+        }
+    }
+    echo '</urlset>';
+}
+
+function site_robots(): void
+{
+    header('Content-Type: text/plain; charset=utf-8');
+    echo "User-agent: *\nDisallow: /admin/\nDisallow: /install/\nDisallow: /app/\n";
+    foreach (ROUTE_SEGMENTS as $l => $segs) {
+        $s = array_search('search', $segs, true);
+        echo 'Disallow: ' . base_path() . lang_prefix($l) . '/' . $s . "\n";
+    }
+    echo "\nSitemap: " . site_url('sitemap.xml') . "\n";
+}

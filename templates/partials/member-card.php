@@ -1,0 +1,14 @@
+<?php
+defined('ROOT') || exit;
+/** @var array $m */
+?>
+<figure class="member reveal">
+  <div class="member__photo">
+    <?php if ($m['photo']): ?><img src="<?= e(media_url($m['photo'])) ?>" alt="<?= e(tr($m, 'name')) ?>" loading="lazy"><?php else: ?><span><?= icon('user') ?></span><?php endif; ?>
+  </div>
+  <figcaption>
+    <b><?= e(tr($m, 'name')) ?></b>
+    <?php if (tr($m, 'position')): ?><span><?= e(tr($m, 'position')) ?></span><?php endif; ?>
+    <?php if (tr($m, 'bio')): ?><p><?= e(tr($m, 'bio')) ?></p><?php endif; ?>
+  </figcaption>
+</figure>

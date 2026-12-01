@@ -1,2 +1,7 @@
-i18n_missing.txt
 __pycache__/
+config.php
+app/data/
+uploads/*
+!uploads/.htaccess
+!uploads/seed/
+dist/
