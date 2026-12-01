@@ -617,6 +617,9 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
   .hide-sm { display: none !important; }
   .topbar__info { gap: 14px; font-size: .78rem; }
   .topbar__info { display: none; }
+  .topbar__right { gap: 6px; width: 100%; justify-content: space-between; }
+  .topbar__results { padding: 5px 9px; font-size: .78rem; gap: 5px; }
+  .topbar__soc a { width: 26px; }
   .topbar__in { justify-content: flex-end; }
   .header__in { gap: 10px; }
   .header__actions { gap: 6px; }
