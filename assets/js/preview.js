@@ -71,6 +71,8 @@
     if (!q || !form) return;
     var input = form.querySelector('input[name="q"]');
     if (input) input.value = q;
+    var cat = form.parentNode.querySelector('.tcat');
+    if (cat) cat.hidden = true;
     data().then(function (D) {
       var r = search(D, q, 50), seg = D.seg[L] || D.seg.az;
       var anchor = form.parentNode.querySelector('.note-line') || form.parentNode.querySelector('.tsearch__hint') || form;
