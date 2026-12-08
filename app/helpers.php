@@ -235,6 +235,9 @@ function resolve_link(?string $link, ?string $lang = null): string
     if (isset(EXTERNAL_LINKS[$ref])) {
         return setting(EXTERNAL_LINKS[$ref]) ?: '#';
     }
+    if ($ref === 'catalog') {
+        return url('tests', null, $lang);
+    }
     if ($ref === 'appointment') {
         return setting('booking_url') ?: url('appointment', null, $lang);
     }
@@ -249,7 +252,7 @@ function link_choices(): array
         '@blog' => 'Xəbərlər', '@team' => 'Komandamız', '@branches' => 'Filiallar', '@gallery' => 'Qalereya',
         '@partners' => 'Tərəfdaşlar', '@faq' => 'Suallar', '@contact' => 'Əlaqə', '@appointment' => 'Randevu forması',
         '@results' => 'Onlayn nəticə (parametrlərdəki link)', '@results_org' => 'Təşkilatlar üçün nəticə (parametrlərdəki link)',
-        '@tests' => 'Analiz axtarışı (saytda)', '@catalog' => 'Test kataloqu (xarici sayt, parametrlərdəki link)', '@bulletin' => 'E-bülleten (parametrlərdəki link)',
+        '@tests' => 'Analiz axtarışı (saytda)', '@catalog' => 'Tam test kataloqu (saytda)', '@bulletin' => 'E-bülleten (parametrlərdəki link)',
     ];
     foreach (DB::all('SELECT id, name_az FROM categories ORDER BY sort, id') as $c) {
         $out['@cat:' . $c['id']] = 'Xəbər kateqoriyası: ' . $c['name_az'];
@@ -263,7 +266,7 @@ function link_choices(): array
 }
 
 /** Parametrlərdə saxlanılan xarici xidmət linkləri (@results, @tests və s.) */
-const EXTERNAL_LINKS = ['results' => 'results_url', 'results_org' => 'results_org_url', 'catalog' => 'tests_url', 'bulletin' => 'bulletin_url'];
+const EXTERNAL_LINKS = ['results' => 'results_url', 'results_org' => 'results_org_url', 'bulletin' => 'bulletin_url'];
 
 /** Randevu linki: xarici sistem varsa ora, yoxdursa saytdakı forma */
 function booking_url(): string

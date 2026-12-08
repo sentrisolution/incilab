@@ -41,14 +41,23 @@ $examples = ['TSH', 'Ferritin', 'hs-CRP', 'Vitamin D', 'HbA1c'];
       </ul>
     <?php endif; ?>
 
-    <div class="note-box reveal">
-      <span class="note-box__icon"><?= icon('clipboard') ?></span>
-      <div>
-        <h3><?= e(t('tests_catalog_title')) ?></h3>
-        <p><?= e(sprintf(t('tests_catalog_text'), count($catalog['items']))) ?></p>
+    <?php if ($q === ''): $groups = catalog_groups(); ?>
+      <div class="tcat">
+        <h2 class="tcat__title"><?= e(t('tests_catalog_title')) ?></h2>
+        <p class="tcat__text"><?= e(sprintf(t('tests_catalog_text'), count($catalog['items']))) ?></p>
+        <nav class="tcat__abc" aria-label="<?= e(t('tests_catalog_title')) ?>">
+          <?php $gi = 0; foreach ($groups as $l => $_): ?><a href="#t-<?= ++$gi ?>"><?= e($l) ?></a><?php endforeach; ?>
+        </nav>
+        <?php $gi = 0; foreach ($groups as $l => $items): ?>
+          <section class="tcat__group" id="t-<?= ++$gi ?>">
+            <h3 class="tcat__letter"><?= e($l) ?></h3>
+            <ul class="tcat__list">
+              <?php foreach ($items as $it): ?><li><a href="<?= e(url('tests', $it['slug'])) ?>"><?= e($it['name']) ?></a></li><?php endforeach; ?>
+            </ul>
+          </section>
+        <?php endforeach; ?>
       </div>
-      <?php if (setting('tests_url')): ?><a class="btn btn--line" href="<?= e(setting('tests_url')) ?>" target="_blank" rel="noopener" data-track="catalog_external"><?= e(preg_replace('#^https?://#', '', setting('tests_url'))) ?><?= icon('external') ?></a><?php endif; ?>
-    </div>
+    <?php endif; ?>
     <?php require ROOT . '/templates/partials/catalog-source.php'; ?>
   </div>
 </section>

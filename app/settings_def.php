@@ -36,7 +36,7 @@ return [
             ['name' => 'results_url', 'label' => 'Onlayn nəticə (fərdi)', 'type' => 'url'],
             ['name' => 'results_org_url', 'label' => 'Onlayn nəticə (təşkilatlar üçün)', 'type' => 'url'],
             ['name' => 'booking_url', 'label' => 'Xarici E-randevu sistemi (boş qalsa saytdakı randevu forması işləyir)', 'type' => 'url'],
-            ['name' => 'tests_url', 'label' => 'Test bələdçisi', 'type' => 'url'],
+            ['name' => 'tests_url', 'label' => 'Test kataloqunun mənbəyi (sinxronizasiya üçün)', 'type' => 'url'],
             ['name' => 'bulletin_url', 'label' => 'E-bülleten', 'type' => 'url'],
         ],
     ],

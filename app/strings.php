@@ -94,7 +94,7 @@ return [
     'tests_nothing'     => ['az' => 'Bu sorğu ilə analiz tapılmadı. Başqa yazılışı yoxlayın və ya qaynar xəttə zəng edin.', 'en' => 'No test matched your search. Try another spelling or call our hotline.', 'ru' => 'Анализ не найден. Попробуйте другое написание или позвоните на горячую линию.'],
     'tests_type'        => ['az' => 'Analiz', 'en' => 'Test', 'ru' => 'Анализ'],
     'tests_catalog_title' => ['az' => 'Tam test kataloqu', 'en' => 'Full test catalogue', 'ru' => 'Полный каталог тестов'],
-    'tests_catalog_text'=> ['az' => 'Axtarış ayrıca saytda yerləşən test kataloqunun %d analizi üzrə aparılır. Kataloqun özünü də aça bilərsiniz.', 'en' => 'The search covers %d tests from our test catalogue, which is hosted on a separate site. You can also open the catalogue itself.', 'ru' => 'Поиск ведётся по %d анализам каталога тестов, который размещён на отдельном сайте. Можно открыть и сам каталог.'],
+    'tests_catalog_text'=> ['az' => 'Kataloqdakı bütün %d analiz aşağıdadır. Hərfə klikləyin və ya yuxarıdakı axtarışdan istifadə edin.', 'en' => 'All %d tests of the catalogue are listed below. Pick a letter or use the search above.', 'ru' => 'Ниже приведены все %d анализов каталога. Выберите букву или воспользуйтесь поиском выше.'],
     'catalog_source'    => ['az' => 'Mənbə', 'en' => 'Source', 'ru' => 'Источник'],
     'catalog_synced'    => ['az' => 'yenilənib', 'en' => 'updated', 'ru' => 'обновлено'],
     'catalog_owner'     => ['az' => 'məlumat sahibi', 'en' => 'data owner', 'ru' => 'ответственный'],

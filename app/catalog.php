@@ -127,6 +127,24 @@ function catalog_search(string $q, int $limit = 50): array
     return array_slice($res, 0, $limit);
 }
 
+/**
+ * Tam kataloq: testlər Azərbaycan əlifbası sırası ilə hərflərə bölünür.
+ * @return array<string, array> hərf => testlər
+ */
+function catalog_groups(): array
+{
+    $order = ['0-9', 'A', 'B', 'C', 'Ç', 'D', 'E', 'Ə', 'F', 'G', 'Ğ', 'H', 'X', 'I', 'İ', 'J', 'K', 'Q', 'L', 'M', 'N', 'O', 'Ö', 'P', 'R', 'S', 'Ş', 'T', 'U', 'Ü', 'V', 'W', 'Y', 'Z'];
+    $groups = array_fill_keys($order, []);
+    foreach (catalog_data()['items'] as $it) {
+        $name = preg_replace('/^[^\p{L}\p{N}]+/u', '', $it['name']);
+        $c = mb_substr($name, 0, 1, 'UTF-8');
+        if (preg_match('/^\p{N}$/u', $c)) $c = '0-9';
+        else $c = $c === 'i' ? 'İ' : mb_strtoupper($c, 'UTF-8');
+        $groups[$c][] = $it;
+    }
+    return array_filter($groups);
+}
+
 /* ---------- Sinxronizasiya ---------- */
 
 /** Kataloq səhifəsinin HTML hissəsindən testləri çıxarır */
