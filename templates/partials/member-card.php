@@ -8,7 +8,9 @@ defined('ROOT') || exit;
   </div>
   <figcaption>
     <b><?= e(tr($m, 'name')) ?></b>
+    <?php if (tr($m, 'degree')): ?><em class="member__degree"><?= e(tr($m, 'degree')) ?></em><?php endif; ?>
     <?php if (tr($m, 'position')): ?><span><?= e(tr($m, 'position')) ?></span><?php endif; ?>
+    <?php if (tr($m, 'branch')): ?><small class="member__branch"><?= icon('pin', 'ic ic--xs') ?><?= e(tr($m, 'branch')) ?></small><?php endif; ?>
     <?php if (tr($m, 'bio')): ?><p><?= e(tr($m, 'bio')) ?></p><?php endif; ?>
   </figcaption>
 </figure>

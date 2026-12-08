@@ -11,6 +11,26 @@ $file = $page['attachment'];
     <article class="prose reveal">
       <?php if ($page['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($page['image'])) ?>" alt="<?= e(tr($page, 'title')) ?>"></figure><?php endif; ?>
       <?= tr($page, 'content') ?>
+      <?php if ($tpl === 'doctors'): ?>
+        <div class="pro-box">
+          <h2 id="katalog"><?= e(t('tests_title')) ?></h2>
+          <?php $tsId = 'ts-doc'; $q = ''; require ROOT . '/templates/partials/test-search.php'; ?>
+          <?php if (setting('results_org_url')): ?>
+          <div class="note-box">
+            <span class="note-box__icon"><?= icon('results') ?></span>
+            <div><h3><?= e(t('org_portal')) ?></h3><p><?= e(t('org_portal_text')) ?></p></div>
+            <a class="btn btn--primary" href="<?= e(setting('results_org_url')) ?>" target="_blank" rel="noopener" data-track="org_portal"><?= e(t('org_portal_btn')) ?><?= icon('external') ?></a>
+          </div>
+          <?php endif; ?>
+        </div>
+      <?php endif; ?>
+      <?php if ($tpl === 'home_sampling' || $tpl === 'doctors' || $tpl === 'companies'): ?>
+        <div class="panel-card page-form" id="muraciet">
+          <h2><?= e(t('form_title_' . $tpl)) ?></h2>
+          <?php if ($tpl === 'home_sampling'): $apptId = 'home'; $apptHome = true; require ROOT . '/templates/partials/appointment-form.php';
+                else: $formCompact = false; $formSubject = t('form_title_' . $tpl); $state = null; require ROOT . '/templates/partials/contact-form.php'; endif; ?>
+        </div>
+      <?php endif; ?>
       <?php if ($file): ?>
         <div class="download-card">
           <span><?= icon('file') ?></span>
@@ -20,9 +40,12 @@ $file = $page['attachment'];
       <?php endif; ?>
     </article>
     <aside class="aside">
-      <?php $sub = DB::all("SELECT * FROM pages WHERE status = 1 AND id <> ? AND template = ? ORDER BY sort, id", [$page['id'], $tpl === 'about' ? 'about' : 'default']); if ($sub): ?>
+      <?php $sub = $tpl === 'about'
+          ? DB::all("SELECT * FROM pages WHERE status = 1 AND id <> ? AND template = 'about' ORDER BY sort, id", [$page['id']])
+          : DB::all("SELECT * FROM pages WHERE status = 1 AND id <> ? AND template <> 'about' ORDER BY sort, id", [$page['id']]);
+        if ($sub): ?>
       <div class="aside__box">
-        <h3><?= e($tpl === 'about' ? t('about') : t('read_more')) ?></h3>
+        <h3><?= e($tpl === 'about' ? t('about') : t('other_pages')) ?></h3>
         <ul class="aside__links">
           <?php foreach ($sub as $o): ?><li><a href="<?= e(page_url($o)) ?>"><?= icon('file') ?><span><?= e(tr($o, 'title')) ?></span><?= icon('chevron-right', 'ic ic--xs') ?></a></li><?php endforeach; ?>
           <?php if ($tpl === 'about'): ?><li><a href="<?= e(url('team')) ?>"><?= icon('users') ?><span><?= e(t('team')) ?></span><?= icon('chevron-right', 'ic ic--xs') ?></a></li><?php endif; ?>

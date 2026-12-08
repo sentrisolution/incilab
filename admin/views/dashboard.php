@@ -33,6 +33,12 @@ $labels = ['posts' => ['Xəbərlər', 'pen'], 'services' => ['Xidmət sahələri
       <a href="<?= e(admin_url('translations')) ?>"><?= icon('translate') ?>İnterfeys mətnləri</a>
       <a href="<?= e(admin_url('edit', ['e' => 'team'])) ?>"><?= icon('users') ?>Yeni həkim</a>
     </div>
+    <div class="panel__head" style="margin-top:22px"><h2>Analiz kataloqu</h2></div>
+    <p class="muted">Mənbə: <b>test.incilab.az</b> · test sayı: <b><?= count($catalog['items']) ?></b> · son yenilənmə: <b><?= e($catalog['synced_at'] ? date('d.m.Y H:i', strtotime($catalog['synced_at'])) : 'heç vaxt') ?></b><br>
+      <small>Saytdakı analiz axtarışı bu məlumatla işləyir. Kataloqda dəyişiklik edildikdən sonra yeniləyin (1-2 dəqiqə çəkir) və ya serverdə cron qurun: <code>php app/catalog_sync.php</code></small></p>
+    <form method="post" action="<?= e(admin_url('catalog_sync')) ?>" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='Yenilənir...'">
+      <?= csrf_field() ?><button class="btn btn--sm" type="submit"><?= icon('refresh') ?>Kataloqu indi yenilə</button>
+    </form>
     <div class="panel__head" style="margin-top:22px"><h2>Tərcümə vəziyyəti (xəbərlər)</h2></div>
     <p class="muted">İngilis dilində tərcüməsi olmayan xəbər: <b><?= $missing['en'] ?></b> · Rus dilində: <b><?= $missing['ru'] ?></b><br><small>Tərcüməsi olmayan xəbərlər həmin dilin saytında göstərilmir.</small></p>
     <?php if ($popular): ?>

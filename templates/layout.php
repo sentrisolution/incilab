@@ -17,7 +17,7 @@ $phone2 = setting('phone2');
 $email = setting('email');
 $wa = preg_replace('/\D+/', '', setting('whatsapp'));
 $resultsUrl = setting('results_url');
-$testsUrl = setting('tests_url');
+$testsUrl = url('tests');
 $menu = menu_tree();
 $socials = array_filter(['instagram' => setting('instagram'), 'facebook' => setting('facebook'), 'youtube' => setting('youtube'), 'linkedin' => setting('linkedin'), 'tiktok' => setting('tiktok'), 'telegram' => setting('telegram')]);
 $isActive = function (string $href) use ($curPath): bool {
@@ -33,6 +33,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
 <title><?= e($meta['title'] ?: $siteName) ?></title>
 <?php if ($desc): ?><meta name="description" content="<?= e(str_limit($desc, 165)) ?>"><?php endif; ?>
 <?php if ($meta['noindex']): ?><meta name="robots" content="noindex, follow"><?php endif; ?>
@@ -55,6 +56,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<?php if (!empty($meta['preload'])): ?><link rel="preload" as="image" href="<?= e(media_url($meta['preload'])) ?>" fetchpriority="high"><?php endif; ?>
 <link rel="stylesheet" href="<?= asset('css/site.css') ?>">
 <script type="application/ld+json"><?= json_encode([
     '@context' => 'https://schema.org',
@@ -85,8 +87,8 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
       <?php if ($email): ?><a class="hide-sm" href="mailto:<?= e($email) ?>"><?= icon('mail') ?><?= e($email) ?></a><?php endif; ?>
     </div>
     <div class="topbar__right">
-      <?php if ($resultsUrl): ?><a class="topbar__results" href="<?= e($resultsUrl) ?>" target="_blank" rel="noopener"><?= icon('results') ?><?= e(t('online_results')) ?></a><?php endif; ?>
-      <?php if ($testsUrl): ?><a class="topbar__results" href="<?= e($testsUrl) ?>" target="_blank" rel="noopener"><?= icon('clipboard') ?><?= e(t('test_guide')) ?></a><?php endif; ?>
+      <?php if ($resultsUrl): ?><a class="topbar__results" href="<?= e($resultsUrl) ?>" target="_blank" rel="noopener" data-track="results_portal"><?= icon('results') ?><?= e(t('online_results')) ?><span class="sr-only"> (<?= e(t('new_window')) ?>)</span></a><?php endif; ?>
+      <a class="topbar__results" href="<?= e($testsUrl) ?>"><?= icon('clipboard') ?><?= e(t('test_guide')) ?></a>
       <span class="topbar__soc">
         <?php foreach ($socials as $net => $href): ?>
           <a href="<?= e($href) ?>" target="_blank" rel="noopener" aria-label="<?= e(ucfirst($net)) ?>"><?= icon($net) ?></a>
@@ -109,7 +111,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
           <li class="nav__item<?= $has ? ' has-sub' : '' ?><?= $act ? ' is-active' : '' ?>">
             <a href="<?= e($href) ?>"<?= $tgt($href, $m['new_tab']) ?>><?= e(tr($m, 'label')) ?><?php if ($has): ?><?= icon('chevron-down', 'ic ic--xs') ?><?php endif; ?></a>
             <?php if ($has): ?>
-              <button class="nav__toggle" type="button" aria-label="+" aria-expanded="false"><?= icon('chevron-down') ?></button>
+              <button class="nav__toggle" type="button" aria-label="<?= e(t('submenu') . ': ' . tr($m, 'label')) ?>" aria-expanded="false"><?= icon('chevron-down') ?></button>
               <ul class="nav__sub">
                 <?php foreach ($m['children'] as $c): $ch = resolve_link($c['link']); ?>
                   <li><a href="<?= e($ch) ?>"<?= $tgt($ch, $c['new_tab']) ?><?= $isActive($ch) ? ' class="is-active"' : '' ?>><?= e(tr($c, 'label')) ?><?php if (is_external($ch)): ?><?= icon('external', 'ic ic--xs') ?><?php endif; ?></a></li>
@@ -121,8 +123,8 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
       </ul>
       <div class="nav__mobile-extra">
         <a class="btn btn--primary btn--block" href="<?= e(booking_url()) ?>"<?= $tgt(booking_url()) ?>><?= icon('calendar-check') ?><?= e(t('appointment')) ?></a>
-        <?php if ($resultsUrl): ?><a class="btn btn--line btn--block" href="<?= e($resultsUrl) ?>" target="_blank" rel="noopener"><?= icon('results') ?><?= e(t('online_results')) ?></a><?php endif; ?>
-        <?php if ($testsUrl): ?><a class="btn btn--line btn--block" href="<?= e($testsUrl) ?>" target="_blank" rel="noopener"><?= icon('clipboard') ?><?= e(t('test_guide')) ?></a><?php endif; ?>
+        <?php if ($resultsUrl): ?><a class="btn btn--line btn--block" href="<?= e($resultsUrl) ?>" target="_blank" rel="noopener" data-track="results_portal"><?= icon('results') ?><?= e(t('online_results')) ?><?= icon('external', 'ic ic--xs') ?></a><?php endif; ?>
+        <a class="btn btn--line btn--block" href="<?= e($testsUrl) ?>"><?= icon('clipboard') ?><?= e(t('test_guide')) ?></a>
         <?php if ($hotline): ?><a class="btn btn--line btn--block" href="<?= e(tel_href($hotline)) ?>"><?= icon('phone') ?><?= e($hotline) ?></a><?php endif; ?>
       </div>
     </nav>
@@ -155,6 +157,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 </main>
 
 <footer class="footer">
+  <?php if (empty($GLOBALS['aside_cta'])): ?>
   <div class="footer__cta">
     <div class="container footer__cta-in">
       <div>
@@ -167,6 +170,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
       </div>
     </div>
   </div>
+  <?php endif; ?>
   <div class="container footer__grid">
     <div class="footer__about">
       <a class="brand brand--footer" href="<?= e(url('home')) ?>">
@@ -226,10 +230,10 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 <?php endif; ?>
 <button class="to-top" type="button" id="toTop" aria-label="↑"><?= icon('arrow-up') ?></button>
 
-<div class="lightbox" id="lightbox" hidden>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="<?= e(t('gallery')) ?>" hidden>
   <button class="lightbox__close" type="button" aria-label="<?= e(t('close')) ?>"><?= icon('x') ?></button>
   <button class="lightbox__nav lightbox__prev" type="button" aria-label="<?= e(t('prev')) ?>"><?= icon('arrow-left') ?></button>
-  <img alt="">
+  <figure class="lightbox__fig"><img alt=""><figcaption class="lightbox__cap" aria-live="polite"></figcaption></figure>
   <button class="lightbox__nav lightbox__next" type="button" aria-label="<?= e(t('next')) ?>"><?= icon('arrow-right') ?></button>
 </div>
 

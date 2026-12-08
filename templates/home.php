@@ -10,52 +10,60 @@ $vid = setting('show_video') === '1' ? youtube_id(setting('video_url')) : '';
 $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 1 ORDER BY sort, id LIMIT 1");
 ?>
 
-<!-- MANŞET: dəyişən şəkillər -->
-<section class="hero">
-  <div class="hero__slides" data-slider aria-roledescription="carousel">
+<!-- MANŞET: dəyişən şəkillər + sabit əməliyyat paneli -->
+<section class="hero" aria-label="<?= e(setting('site_name', true)) ?>">
+  <div class="hero__slides" data-slider aria-roledescription="carousel" aria-label="<?= e(t('banner')) ?>">
     <?php foreach ($slides as $k => $s): ?>
       <div class="hero__slide<?= $k === 0 ? ' is-active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $k + 1 ?>/<?= count($slides) ?>">
-        <?php if ($s['image']): ?><img class="hero__bg" src="<?= e(media_url($s['image'])) ?>" alt="" <?= $k === 0 ? 'fetchpriority="high"' : 'loading="lazy"' ?>><?php endif; ?>
+        <?php if ($s['image']): ?><img class="hero__bg" src="<?= e(media_url($s['image'])) ?>" alt="" width="1600" height="900" <?= $k === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>><?php endif; ?>
       </div>
     <?php endforeach; ?>
   </div>
   <div class="container hero__in">
     <div class="hero__texts">
       <?php foreach ($slides as $k => $s): ?>
-        <div class="hero__text<?= $k === 0 ? ' is-active' : '' ?>" data-slide-text="<?= $k ?>">
+        <div class="hero__text<?= $k === 0 ? ' is-active' : '' ?>" data-slide-text="<?= $k ?>"<?= $k ? ' aria-hidden="true"' : '' ?>>
           <?php if (tr($s, 'kicker')): ?><span class="kicker kicker--light"><?= e(up(tr($s, 'kicker'))) ?></span><?php endif; ?>
-          <?php if ($k === 0): ?><h1><?= e(tr($s, 'title')) ?></h1><?php else: ?><h2 class="h1"><?= e(tr($s, 'title')) ?></h2><?php endif; ?>
+          <?php if ($k === 0): ?><h1><?= e(tr($s, 'title')) ?></h1><?php else: ?><p class="h1"><?= e(tr($s, 'title')) ?></p><?php endif; ?>
           <?php if (tr($s, 'subtitle')): ?><p><?= e(tr($s, 'subtitle')) ?></p><?php endif; ?>
           <?php if (tr($s, 'button_text')): $bh = resolve_link($s['button_link']); ?>
-            <div class="hero__btns"><a class="btn btn--white btn--lg" href="<?= e($bh) ?>"<?= is_external($bh) ? ' target="_blank" rel="noopener"' : '' ?>><?= e(tr($s, 'button_text')) ?><?= icon('arrow-right') ?></a></div>
+            <div class="hero__btns"><a class="btn btn--outline-light" href="<?= e($bh) ?>"<?= is_external($bh) ? ' target="_blank" rel="noopener"' : '' ?><?= $k ? ' tabindex="-1"' : '' ?>><?= e(tr($s, 'button_text')) ?><?= icon('arrow-right') ?></a></div>
           <?php endif; ?>
         </div>
       <?php endforeach; ?>
       <?php if (count($slides) > 1): ?>
       <div class="hero__ctrl">
         <button type="button" class="hero__arrow" data-slide="prev" aria-label="<?= e(t('prev')) ?>"><?= icon('arrow-left') ?></button>
-        <div class="hero__dots"><?php foreach ($slides as $k => $s): ?><button type="button" class="<?= $k === 0 ? 'is-active' : '' ?>" aria-label="<?= $k + 1 ?>"></button><?php endforeach; ?></div>
+        <div class="hero__dots"><?php foreach ($slides as $k => $s): ?><button type="button" class="<?= $k === 0 ? 'is-active' : '' ?>" aria-label="<?= e(t('banner')) ?> <?= $k + 1 ?>"<?= $k === 0 ? ' aria-current="true"' : '' ?>></button><?php endforeach; ?></div>
         <button type="button" class="hero__arrow" data-slide="next" aria-label="<?= e(t('next')) ?>"><?= icon('arrow-right') ?></button>
+        <button type="button" class="hero__arrow hero__pause" data-slide-pause aria-pressed="false" aria-label="<?= e(t('pause_banner')) ?>" data-label-play="<?= e(t('play_banner')) ?>" data-label-pause="<?= e(t('pause_banner')) ?>"><?= icon('pause') ?><?= icon('play', 'ic hero__play') ?></button>
       </div>
       <?php endif; ?>
     </div>
   </div>
-</section>
-
-<!-- SÜRƏTLİ KEÇİDLƏR -->
-<?php if ($quicklinks && $on('show_quicklinks')): ?>
-<section class="qlinks">
-  <div class="container qlinks__grid">
-    <?php foreach ($quicklinks as $q): $qh = resolve_link($q['link']); ?>
-      <a class="qlink reveal" href="<?= e($qh) ?>"<?= ($q['new_tab'] || is_external($qh)) ? ' target="_blank" rel="noopener"' : '' ?>>
-        <span class="qlink__icon"><?= icon($q['icon'] ?: 'check-circle') ?></span>
-        <span><b><?= e(tr($q, 'title')) ?></b><?php if (tr($q, 'text')): ?><small><?= e(tr($q, 'text')) ?></small><?php endif; ?></span>
-        <?= icon('arrow-right', 'ic qlink__arrow') ?>
-      </a>
-    <?php endforeach; ?>
+  <!-- Sabit panel: banner dəyişəndə yerini dəyişmir -->
+  <div class="container hero__panel-wrap">
+    <div class="hero__panel">
+      <div class="hero__search">
+        <h2 class="hero__panel-title"><?= icon('search', 'ic') ?><?= e(t('tests_search_label')) ?></h2>
+        <?php $tsId = 'ts-home'; $q = ''; require ROOT . '/templates/partials/test-search.php'; ?>
+        <p class="tsearch__hint"><?= e(t('tests_examples')) ?>:
+          <?php foreach (['TSH', 'Ferritin', 'hs-CRP', 'HbA1c'] as $ex): ?><a href="<?= e(url('tests', null, null, ['q' => $ex])) ?>"><?= e($ex) ?></a><?php endforeach; ?>
+        </p>
+      </div>
+      <?php if ($quicklinks): ?>
+      <ul class="hero__actions">
+        <?php foreach ($quicklinks as $ql): $qh = resolve_link($ql['link']); $nt = $ql['new_tab'] || is_external($qh); ?>
+          <li><a class="hero__action" href="<?= e($qh) ?>"<?= $nt ? ' target="_blank" rel="noopener"' : '' ?> data-track="home_<?= e(slugify(tr($ql, 'title', true, 'az'))) ?>">
+            <span class="hero__action-icon"><?= icon($ql['icon'] ?: 'check-circle') ?></span>
+            <span><b><?= e(tr($ql, 'title')) ?><?php if ($nt): ?><?= icon('external', 'ic ic--xs') ?><span class="sr-only"> (<?= e(t('new_window')) ?>)</span><?php endif; ?></b><?php if (tr($ql, 'text')): ?><small><?= e(tr($ql, 'text')) ?></small><?php endif; ?></span>
+          </a></li>
+        <?php endforeach; ?>
+      </ul>
+      <?php endif; ?>
+    </div>
   </div>
 </section>
-<?php endif; ?>
 
 <!-- XİDMƏT SAHƏLƏRİ -->
 <?php if ($services && $on('show_services')): ?>
@@ -172,8 +180,8 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
     <?php if ($gallery): ?>
     <div class="lab-photos">
       <?php foreach ($gallery as $i => $g): ?>
-        <a class="lab-photo lab-photo--<?= $i + 1 ?> reveal" href="<?= e(media_url($g['image'])) ?>" data-lightbox="lab">
-          <img src="<?= e(media_url($g['image'])) ?>" alt="<?= e(tr($g, 'caption')) ?>" loading="lazy">
+        <a class="lab-photo lab-photo--<?= $i + 1 ?> reveal" href="<?= e(media_url($g['image'])) ?>" data-lightbox="lab" data-caption="<?= e(tr($g, 'caption')) ?>">
+          <img src="<?= e(media_url($g['image'])) ?>" alt="<?= e(tr($g, 'alt') ?: tr($g, 'caption')) ?>" loading="lazy" decoding="async">
           <?php if (tr($g, 'caption')): ?><span><?= e(tr($g, 'caption')) ?></span><?php endif; ?>
         </a>
       <?php endforeach; ?>

@@ -1,0 +1,252 @@
+<?php
+/**
+ * Analiz kataloqu: məlumatın yeganə mənbəyi test.incilab.az kataloqudur.
+ * Sayt kataloqu sıfırdan yaratmır: sinxronizasiya zamanı kataloqdakı testləri oxuyub
+ * app/data/catalog.json faylında saxlayır və axtarışı (ad, sinonim, qısaltma, diakritikasız yazılış,
+ * kiril yazılışı) bu fayl üzərində aparır. Kataloqda dəyişiklik edildikdə admin paneldən
+ * "Kataloqu yenilə" düyməsi və ya cron (php app/catalog_sync.php) ilə yenilənir.
+ */
+defined('ROOT') || exit;
+
+const CATALOG_FILE = ROOT . '/app/data/catalog.json';
+const CATALOG_SNAPSHOT = ROOT . '/app/catalog.snapshot.json';
+
+/** Kataloq sahələrinin qrupları: pasiyent üçün və həkim/tərəfdaş üçün */
+const CATALOG_PATIENT_FIELDS = ['Nümunə növü', 'Xəstənin hazırlanması', 'Nümunənin alınma qaydası', 'Nəticə vermə zamanı', 'Lazımi məlumatlar'];
+const CATALOG_DOCTOR_FIELDS = ['İş prinsipi', 'Nümunə qabı', 'Nümunə miqdarı', 'Nümunədən imtina səbəbləri', 'Referens', 'Testin tərkibi'];
+
+function catalog_data(): array
+{
+    static $data = null;
+    if ($data !== null) return $data;
+    $file = is_file(CATALOG_FILE) ? CATALOG_FILE : (is_file(CATALOG_SNAPSHOT) ? CATALOG_SNAPSHOT : '');
+    $data = $file ? (json_decode((string)file_get_contents($file), true) ?: []) : [];
+    $data += ['synced_at' => null, 'source' => '', 'items' => []];
+    return $data;
+}
+
+/** Axtarış üçün normallaşdırma: kiçik hərf, diakritikasız, kiril latına, q=g */
+function catalog_norm(string $s): string
+{
+    $s = str_replace(["\u{00AD}", "\u{00A0}"], ['', ' '], $s);
+    $s = strtr($s, ['İ' => 'i', 'I' => 'i']);
+    $s = mb_strtolower($s, 'UTF-8');
+    static $map = [
+        'ə' => 'e', 'ı' => 'i', 'ö' => 'o', 'ü' => 'u', 'ş' => 's', 'ç' => 'c', 'ğ' => 'g', 'q' => 'g', 'i̇' => 'i',
+        'а' => 'a', 'б' => 'b', 'в' => 'v', 'г' => 'g', 'д' => 'd', 'е' => 'e', 'ё' => 'e', 'ж' => 'j', 'з' => 'z',
+        'и' => 'i', 'й' => 'y', 'к' => 'k', 'л' => 'l', 'м' => 'm', 'н' => 'n', 'о' => 'o', 'п' => 'p', 'р' => 'r',
+        'с' => 's', 'т' => 't', 'у' => 'u', 'ф' => 'f', 'х' => 'x', 'ц' => 's', 'ч' => 'c', 'ш' => 's', 'щ' => 's',
+        'ъ' => '', 'ы' => 'i', 'ь' => '', 'э' => 'e', 'ю' => 'yu', 'я' => 'ya',
+        'α' => 'alfa', 'β' => 'beta', 'γ' => 'gamma', 'δ' => 'delta', 'κ' => 'kappa', 'λ' => 'lambda', 'μ' => 'm',
+        'â' => 'a', 'é' => 'e', 'è' => 'e', 'ä' => 'a',
+    ];
+    $s = strtr($s, $map);
+    $s = preg_replace('/[^a-z0-9]+/', ' ', $s);
+    return trim($s);
+}
+
+function catalog_compact(string $s): string
+{
+    return str_replace(' ', '', catalog_norm($s));
+}
+
+/** Admin paneldə təsdiqlənmiş əlavə sinonimlər: "TTQ, ТТГ = TSH" */
+function catalog_synonyms(): array
+{
+    $out = [];
+    foreach (lines_to_array(setting('test_synonyms')) as $line) {
+        if (strpos($line, '=') === false) continue;
+        [$aliases, $target] = array_map('trim', explode('=', $line, 2));
+        if ($target === '') continue;
+        foreach (preg_split('/[,;]+/', $aliases) as $a) {
+            $a = catalog_compact($a);
+            if ($a !== '') $out[$a][] = $target;
+        }
+    }
+    return $out;
+}
+
+/** Admin paneldə siyahı ilə işarələnən testlər (kənar laboratoriya, xüsusi qəbul şərti) */
+function catalog_flagged(string $key): array
+{
+    return array_map('catalog_compact', lines_to_array(setting($key)));
+}
+
+function catalog_item(string $slug): ?array
+{
+    foreach (catalog_data()['items'] as $it) {
+        if ($it['slug'] === $slug) return $it;
+    }
+    return null;
+}
+
+/**
+ * Axtarış. Sıralama: dəqiq ad / qısaltma > adın əvvəli > adda > sinonimdə > istifadə mətnində.
+ * @return array<int, array> testlər (score açarı ilə)
+ */
+function catalog_search(string $q, int $limit = 50): array
+{
+    $qn = catalog_norm($q);
+    $qc = str_replace(' ', '', $qn);
+    if (mb_strlen($qc) < 2) return [];
+    $terms = [$qc];
+    $syn = catalog_synonyms();
+    foreach ($syn[$qc] ?? [] as $t) $terms[] = catalog_compact($t);
+    foreach (explode(' ', $qn) as $w) {
+        foreach ($syn[$w] ?? [] as $t) $terms[] = catalog_compact(str_replace($w, $t, $qn));
+    }
+    $terms = array_values(array_unique(array_filter($terms)));
+    $qw = array_values(array_filter(array_map('catalog_compact', explode(' ', $qn)), fn($w) => strlen($w) >= 2));
+    $res = [];
+    foreach (catalog_data()['items'] as $it) {
+        $best = 0;
+        $words = null;
+        foreach ($terms as $i => $t) {
+            $pen = $i === 0 ? 0 : 2; // sinonim üzrə tapılan bir az aşağı
+            $score = 0;
+            $short = strlen($t) <= 3; // qısa sorğu (INR, ALT) yalnız sözün əvvəlində axtarılır
+            if ($short && $words === null) $words = ' ' . catalog_norm($it['name'] . ' ' . implode(' ', $it['syn']));
+            if ($it['k_name'] === $t || in_array($t, $it['k_abbr'], true)) $score = 100;
+            elseif (strpos($it['k_name'], $t) === 0) $score = 85;
+            elseif (in_array($t, $it['k_syn'], true)) $score = 80;
+            elseif ($short ? strpos($words, ' ' . $t) !== false : strpos($it['k_name'], $t) !== false) $score = 70;
+            elseif (!$short && strpos(implode('|', $it['k_syn']), $t) !== false) $score = 55;
+            elseif (strlen($t) >= 4 && strpos($it['k_text'], $t) !== false) $score = 15;
+            if ($score) $best = max($best, $score - $pen);
+        }
+        // Çoxsözlü sorğu: bütün sözlər adda və ya sinonimlərdə (istənilən sırada) olarsa
+        if ($best < 60 && count($qw) > 1) {
+            $hay = $it['k_name'] . '|' . implode('|', $it['k_syn']);
+            $all = true;
+            foreach ($qw as $w) { if (strpos($hay, $w) === false) { $all = false; break; } }
+            if ($all) $best = 60;
+        }
+        if ($best) $res[] = $it + ['score' => $best];
+    }
+    usort($res, fn($a, $b) => [$b['score'], mb_strlen($a['name'])] <=> [$a['score'], mb_strlen($b['name'])]);
+    return array_slice($res, 0, $limit);
+}
+
+/* ---------- Sinxronizasiya ---------- */
+
+/** Kataloq səhifəsinin HTML hissəsindən testləri çıxarır */
+function catalog_parse(string $pv): array
+{
+    $items = [];
+    if (!preg_match_all('#card-link[^>]*>\s*(.*?)\s*</a>.*?card-body">(.*?)</div>\s*</div>\s*</div>#s', $pv, $mm, PREG_SET_ORDER)) {
+        return [];
+    }
+    foreach ($mm as $m) {
+        $name = catalog_nodash(trim(html_entity_decode(strip_tags($m[1]), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+        $body = $m[2];
+        $fields = [];
+        foreach (preg_split('#(?=<p[^>]*>\s*<strong>)#', $body) as $chunk) {
+            if (!preg_match('#^<p[^>]*>\s*<strong>(.*?)</strong>(.*)$#s', trim($chunk), $f)) continue;
+            $label = trim(html_entity_decode(strip_tags($f[1]), ENT_QUOTES | ENT_HTML5, 'UTF-8'), " :\u{00A0}\t\n");
+            $label = str_replace(["\u{00AD}", 'Lazimi'], ['', 'Lazımı'], $label);
+            if ($label === '' || mb_strlen($label) > 40) {
+                if ($fields) $fields[count($fields) - 1][1] .= $chunk;
+                continue;
+            }
+            $label = preg_replace('/^Nümunə alınma qaydası$/u', 'Nümunənin alınma qaydası', $label);
+            $label = preg_replace('/^(Test tərkibi|Test içeriği|Test işeriği)$/u', 'Testin tərkibi', $label);
+            $label = preg_replace('/^Istifadəsi$/u', 'İstifadəsi', $label);
+            $html = catalog_clean('<p>' . ltrim($f[2], " :\u{00A0}"));
+            $fields[] = [$label, $html];
+        }
+        $syn = [];
+        foreach ($fields as [$lb, $h]) {
+            if ($lb === 'Sinonim') {
+                foreach (preg_split('/[;,]+/', html_entity_decode(strip_tags($h), ENT_QUOTES | ENT_HTML5, 'UTF-8')) as $s) {
+                    $s = catalog_nodash(trim(str_replace("\u{00AD}", '', $s), " \u{00A0}."));
+                    if ($s !== '') $syn[] = $s;
+                }
+            }
+        }
+        $abbr = [];
+        if (preg_match('/^([^()]+?)\s*\(([^()]+)\)\s*$/u', $name, $pm)) {
+            $abbr = [trim($pm[1]), trim($pm[2])];
+        }
+        $items[] = ['name' => $name, 'syn' => $syn, 'abbr' => $abbr, 'fields' => array_values(array_filter($fields, fn($f) => $f[0] !== 'Sinonim'))];
+    }
+    return $items;
+}
+
+/** Saytın yazı qaydası: uzun tire işlədilmir */
+function catalog_nodash(string $s): string
+{
+    $s = preg_replace('/\s+[\x{2013}\x{2014}]\s+/u', ': ', $s);
+    return str_replace(["\u{2013}", "\u{2014}"], '-', $s);
+}
+
+/** Kataloqdan gələn HTML-i təhlükəsiz teqlərə endirir */
+function catalog_clean(string $html): string
+{
+    $html = catalog_nodash(str_replace("\u{00AD}", '', $html));
+    $html = strip_tags($html, '<p><br><b><strong><i><em><sub><sup><ul><ol><li><table><thead><tbody><tr><td><th>');
+    $html = preg_replace('#<(\w+)\s[^>]*>#', '<$1>', $html);
+    $html = preg_replace('#<p>\s*</p>#', '', $html);
+    return trim($html);
+}
+
+/** Bütün kataloqu oxuyub app/data/catalog.json faylına yazır. @return int test sayı */
+function catalog_sync(?callable $log = null): int
+{
+    $base = rtrim(setting('tests_url', false, 'https://test.incilab.az'), '/');
+    @set_time_limit(600);
+    $all = [];
+    for ($page = 1; $page <= 400; $page++) {
+        $json = catalog_http($base . '/az/home/search?page=' . $page, ['text' => '']);
+        $d = json_decode((string)$json, true);
+        $pv = $d['data']['partialView'] ?? null;
+        if ($pv === null) throw new RuntimeException('Kataloq cavab vermədi (səhifə ' . $page . ').');
+        $items = catalog_parse($pv);
+        if (!$items) break;
+        array_push($all, ...$items);
+        if ($log) $log($page, count($all));
+        usleep(150000);
+    }
+    if (count($all) < 50) throw new RuntimeException('Kataloqdan çox az test gəldi (' . count($all) . '), köhnə məlumat saxlanıldı.');
+    $used = [];
+    foreach ($all as &$it) {
+        $slug = slugify($it['name']) ?: 'test';
+        $s = $slug;
+        for ($n = 2; isset($used[$s]); $n++) $s = $slug . '-' . $n;
+        $used[$s] = 1;
+        $it['slug'] = $s;
+        $it['k_name'] = catalog_compact($it['name']);
+        $it['k_abbr'] = array_values(array_filter(array_map('catalog_compact', $it['abbr'])));
+        $it['k_syn'] = array_values(array_filter(array_map('catalog_compact', $it['syn'])));
+        $use = '';
+        foreach ($it['fields'] as [$lb, $h]) if ($lb === 'İstifadəsi') $use = strip_tags($h);
+        $it['k_text'] = catalog_compact(mb_substr($use, 0, 400));
+    }
+    unset($it);
+    $out = ['synced_at' => date('Y-m-d H:i:s'), 'source' => $base, 'count' => count($all), 'items' => $all];
+    if (!is_dir(dirname(CATALOG_FILE))) mkdir(dirname(CATALOG_FILE), 0775, true);
+    $tmp = CATALOG_FILE . '.tmp';
+    file_put_contents($tmp, json_encode($out, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+    rename($tmp, CATALOG_FILE);
+    return count($all);
+}
+
+function catalog_http(string $url, array $post): string
+{
+    if (function_exists('curl_init')) {
+        $ch = curl_init($url);
+        curl_setopt_array($ch, [
+            CURLOPT_POST => true, CURLOPT_POSTFIELDS => http_build_query($post), CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_TIMEOUT => 40, CURLOPT_FOLLOWLOCATION => true, CURLOPT_USERAGENT => 'incilab.az catalog sync',
+        ]);
+        for ($i = 0; $i < 3; $i++) {
+            $r = curl_exec($ch);
+            if ($r !== false && curl_getinfo($ch, CURLINFO_HTTP_CODE) === 200) return $r;
+            sleep(2);
+        }
+        throw new RuntimeException('Kataloqa qoşulmaq olmadı: ' . curl_error($ch));
+    }
+    $ctx = stream_context_create(['http' => ['method' => 'POST', 'timeout' => 40, 'header' => "Content-Type: application/x-www-form-urlencoded\r\nUser-Agent: incilab.az catalog sync\r\n", 'content' => http_build_query($post)]]);
+    $r = @file_get_contents($url, false, $ctx);
+    if ($r === false) throw new RuntimeException('Kataloqa qoşulmaq olmadı.');
+    return $r;
+}

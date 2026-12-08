@@ -1,4 +1,4 @@
-<?php defined('ROOT') || exit; $hl = setting('hotline'); ?>
+<?php defined('ROOT') || exit; $hl = setting('hotline'); $GLOBALS['aside_cta'] = true; /* footer-dəki eyni blok bu səhifədə təkrarlanmır */ ?>
 <div class="aside__box aside__box--brand">
   <span class="aside__icon"><?= icon('phone') ?></span>
   <h3><?= e(t('cta_title')) ?></h3>

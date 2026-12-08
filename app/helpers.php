@@ -213,14 +213,24 @@ function resolve_link(?string $link, ?string $lang = null): string
         return $link;
     }
     $ref = substr($link, 1);
+    $hash = '';
+    if (($hp = strpos($ref, '#')) !== false) {
+        $hash = substr($ref, $hp);
+        $ref = substr($ref, 0, $hp);
+    }
     if (strpos($ref, ':') !== false) {
         [$type, $id] = explode(':', $ref, 2);
+        if ($type === 'cat') {
+            $c = DB::row('SELECT * FROM categories WHERE id = ?', [(int)$id]);
+            if (!$c) return url('blog', null, $lang);
+            return url('blog', null, $lang) . '/' . CAT_SEGMENT[$lang] . '/' . rawurlencode($c['slug_' . $lang] ?: $c['slug_az']) . $hash;
+        }
         $map = ['page' => 'pages', 'service' => 'services', 'post' => 'posts'];
         if (!isset($map[$type])) return '#';
         $row = DB::row('SELECT * FROM ' . $map[$type] . ' WHERE id = ?', [(int)$id]);
         if (!$row) return '#';
-        if ($type === 'page') return page_url($row, $lang);
-        return item_url($type === 'post' ? 'blog' : $type . 's', $row, $lang);
+        if ($type === 'page') return page_url($row, $lang) . $hash;
+        return item_url($type === 'post' ? 'blog' : $type . 's', $row, $lang) . $hash;
     }
     if (isset(EXTERNAL_LINKS[$ref])) {
         return setting(EXTERNAL_LINKS[$ref]) ?: '#';
@@ -239,8 +249,11 @@ function link_choices(): array
         '@blog' => 'Xəbərlər', '@team' => 'Komandamız', '@branches' => 'Filiallar', '@gallery' => 'Qalereya',
         '@partners' => 'Tərəfdaşlar', '@faq' => 'Suallar', '@contact' => 'Əlaqə', '@appointment' => 'Randevu forması',
         '@results' => 'Onlayn nəticə (parametrlərdəki link)', '@results_org' => 'Təşkilatlar üçün nəticə (parametrlərdəki link)',
-        '@tests' => 'Test bələdçisi (parametrlərdəki link)', '@bulletin' => 'E-bülleten (parametrlərdəki link)',
+        '@tests' => 'Analiz axtarışı (saytda)', '@catalog' => 'Test kataloqu (xarici sayt, parametrlərdəki link)', '@bulletin' => 'E-bülleten (parametrlərdəki link)',
     ];
+    foreach (DB::all('SELECT id, name_az FROM categories ORDER BY sort, id') as $c) {
+        $out['@cat:' . $c['id']] = 'Xəbər kateqoriyası: ' . $c['name_az'];
+    }
     foreach (['pages' => ['page', 'Səhifə'], 'services' => ['service', 'Xidmət']] as $t => [$k, $lbl]) {
         foreach (DB::all("SELECT id, title_az FROM $t ORDER BY sort, id") as $r) {
             $out['@' . $k . ':' . $r['id']] = $lbl . ': ' . $r['title_az'];
@@ -250,7 +263,7 @@ function link_choices(): array
 }
 
 /** Parametrlərdə saxlanılan xarici xidmət linkləri (@results, @tests və s.) */
-const EXTERNAL_LINKS = ['results' => 'results_url', 'results_org' => 'results_org_url', 'tests' => 'tests_url', 'bulletin' => 'bulletin_url'];
+const EXTERNAL_LINKS = ['results' => 'results_url', 'results_org' => 'results_org_url', 'catalog' => 'tests_url', 'bulletin' => 'bulletin_url'];
 
 /** Randevu linki: xarici sistem varsa ora, yoxdursa saytdakı forma */
 function booking_url(): string

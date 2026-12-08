@@ -27,7 +27,7 @@ $fid = !empty($formCompact) ? 'cf-m' : 'cf';
     <?php if (empty($formCompact)): ?>
     <label class="field">
       <span><?= e(t('form_subject')) ?></span>
-      <input type="text" name="subject" id="<?= $fid ?>-subject" maxlength="250" value="<?= e($old['subject'] ?? ($_GET['subject'] ?? '')) ?>">
+      <input type="text" name="subject" id="<?= $fid ?>-subject" maxlength="250" value="<?= e($old['subject'] ?? ($_GET['subject'] ?? ($formSubject ?? ''))) ?>">
     </label>
     <?php else: ?>
     <input type="hidden" name="subject" value="<?= e(t('contact')) ?>">
@@ -37,6 +37,7 @@ $fid = !empty($formCompact) ? 'cf-m' : 'cf';
       <textarea name="message" id="<?= $fid ?>-message" rows="<?= !empty($formCompact) ? 3 : 5 ?>" maxlength="5000"><?= e($old['message'] ?? '') ?></textarea>
     </label>
   </div>
+  <p class="form__warn"><?= icon('alert', 'ic ic--xs') ?> <?= e(t('form_no_medical')) ?></p>
   <div class="form__foot">
     <small class="muted"><?= icon('lock', 'ic ic--xs') ?> <?= e(t('form_privacy')) ?></small>
     <button class="btn btn--primary" type="submit"><?= e(t('form_send')) ?><?= icon('arrow-right') ?></button>

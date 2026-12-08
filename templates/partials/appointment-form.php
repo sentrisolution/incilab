@@ -5,6 +5,8 @@ $fid = $apptId ?? 'ap';
 $branchRows = DB::all('SELECT * FROM branches WHERE status = 1 ORDER BY sort, id');
 $svcRows = DB::all('SELECT * FROM services WHERE status = 1 ORDER BY sort, id');
 $preset = $apptPreset ?? '';
+$presetTest = trim(mb_substr((string)($_GET['test'] ?? ''), 0, 150));
+$homeOn = !empty($apptHome) || !empty($_GET['home']);
 ?>
 <form class="form form--appt js-ajax-form" method="post" action="<?= e(url('contact')) ?>" novalidate>
   <?= csrf_field() ?>
@@ -23,6 +25,12 @@ $preset = $apptPreset ?? '';
       <input type="tel" name="phone" id="<?= $fid ?>-phone" maxlength="40" autocomplete="tel" placeholder="+994" required>
     </label>
     <input type="hidden" name="email" value="">
+    <?php if ($presetTest !== ''): ?>
+    <label class="field field--full">
+      <span><?= e(t('appt_test')) ?></span>
+      <input type="text" name="appt_test" id="<?= $fid ?>-test" maxlength="150" value="<?= e($presetTest) ?>">
+    </label>
+    <?php endif; ?>
     <?php if ($branchRows): ?>
     <label class="field">
       <span><?= e(t('appt_branch')) ?></span>
@@ -45,8 +53,12 @@ $preset = $apptPreset ?? '';
         </optgroup><?php endif; ?>
       </select>
     </label>
-    <label class="check field--full"><input type="checkbox" name="appt_home" value="1"> <span><?= e(t('appt_home')) ?></span></label>
+    <label class="check field--full"><input type="checkbox" name="appt_home" value="1" data-home-toggle<?= $homeOn ? ' checked' : '' ?>> <span><?= e(t('appt_home')) ?></span></label>
+    <label class="field field--full" data-home-field<?= $homeOn ? '' : ' hidden' ?>>
+      <span><?= e(t('appt_address')) ?></span>
+      <input type="text" name="appt_address" id="<?= $fid ?>-address" maxlength="150" autocomplete="street-address">
+    </label>
   </div>
   <button class="btn btn--primary btn--block" type="submit"><?= icon('calendar-check') ?><?= e(t('appt_send')) ?></button>
-  <small class="form__note"><?= icon('lock', 'ic ic--xs') ?> <?= e(t('form_privacy')) ?></small>
+  <small class="form__note"><?= icon('lock', 'ic ic--xs') ?> <?= e(t('form_privacy')) ?> <?= e(t('form_no_medical')) ?></small>
 </form>

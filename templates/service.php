@@ -3,15 +3,26 @@ defined('ROOT') || exit;
 /** @var array $s @var array $others */
 $heroTitle = tr($s, 'title'); $heroText = tr($s, 'excerpt'); $crumbs = [t('services') => url('services'), tr($s, 'title') => null];
 require ROOT . '/templates/partials/page-hero.php';
+$branchRows = DB::all('SELECT * FROM branches WHERE status = 1 ORDER BY sort, id');
+$cq = trim((string)$s['catalog_query']);
 ?>
 <section class="section">
   <div class="container with-aside">
     <article class="prose reveal">
-      <?php if ($s['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($s['image'])) ?>" alt="<?= e(tr($s, 'title')) ?>"></figure><?php endif; ?>
+      <?php if ($s['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($s['image'])) ?>" alt="" width="1200" height="675" decoding="async"></figure><?php endif; ?>
       <?= tr($s, 'content') ?>
+      <?php if ($branchRows): ?>
+      <h2><?= e(t('where_to_apply')) ?></h2>
+      <ul class="br-mini">
+        <?php foreach ($branchRows as $b): ?>
+          <li><b><?= e(tr($b, 'name')) ?></b><span><?= e(trim(tr($b, 'address') . (tr($b, 'address') && tr($b, 'city') ? ', ' : '') . tr($b, 'city'))) ?></span><?php if (tr($b, 'hours')): ?><small><?= e(tr($b, 'hours')) ?></small><?php endif; ?></li>
+        <?php endforeach; ?>
+      </ul>
+      <p><a class="link-arrow" href="<?= e(url('branches')) ?>"><?= e(t('branches')) ?><?= icon('arrow-right') ?></a></p>
+      <?php endif; ?>
       <div class="btn-row">
-        <a class="btn btn--primary" href="<?= e(url('appointment', null, null, ['s' => tr($s, 'title')])) ?>"><?= icon('calendar-check') ?><?= e(t('appointment')) ?></a>
-        <?php if (setting('tests_url')): ?><a class="btn btn--line" href="<?= e(setting('tests_url')) ?>" target="_blank" rel="noopener"><?= e(t('view_tests')) ?><?= icon('external') ?></a><?php endif; ?>
+        <a class="btn btn--primary" href="<?= e(url('tests', null, null, $cq !== '' ? ['q' => $cq] : [])) ?>"><?= icon('clipboard') ?><?= e(t('service_tests')) ?></a>
+        <a class="btn btn--line" href="<?= e(url('appointment', null, null, ['s' => tr($s, 'title')])) ?>"><?= icon('calendar-check') ?><?= e(t('appointment')) ?></a>
       </div>
     </article>
     <aside class="aside">

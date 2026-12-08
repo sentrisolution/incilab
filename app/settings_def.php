@@ -40,6 +40,18 @@ return [
             ['name' => 'bulletin_url', 'label' => 'E-bülleten', 'type' => 'url'],
         ],
     ],
+    'catalog' => [
+        'label' => 'Analiz kataloqu',
+        'fields' => [
+            ['name' => 'catalog_owner', 'label' => 'Kataloq məlumatlarının sahibi (məs. Keyfiyyət şöbəsi)', 'type' => 'text'],
+            ['name' => 'catalog_reviewed', 'label' => 'Kataloqa son tibbi baxış tarixi (məs. 2026-12-08)', 'type' => 'text'],
+            ['name' => 'test_synonyms', 'label' => 'Əlavə sinonimlər, yalnız laboratoriyanın təsdiqlədikləri (hər sətir: "TTQ, ТТГ = TSH")', 'type' => 'lines'],
+            ['name' => 'tests_external', 'label' => 'Kənar laboratoriyada icra edilən testlər (hər sətir bir test adı, kataloqdakı kimi)', 'type' => 'lines'],
+            ['name' => 'tests_special', 'label' => 'Xüsusi qəbul şərti olan testlər (hər sətir bir test adı)', 'type' => 'lines'],
+            ['name' => 'catalog_branch_note', 'label' => 'Test kartında "Qəbul edən filial" mətni', 'type' => 'textarea', 'i18n' => true],
+            ['name' => 'catalog_tat_note', 'label' => 'Test kartında "Nəticə müddəti" mətni (kataloqda müddət yoxdursa)', 'type' => 'textarea', 'i18n' => true],
+        ],
+    ],
     'social' => [
         'label' => 'Sosial şəbəkələr',
         'fields' => [
@@ -76,7 +88,6 @@ return [
             ['name' => 'lab_title', 'label' => 'Laboratoriyamız bloku: başlıq', 'type' => 'text', 'i18n' => true],
             ['name' => 'lab_text', 'label' => 'Laboratoriyamız bloku: mətn', 'type' => 'textarea', 'i18n' => true],
             ['name' => 'video_url', 'label' => 'Tanıtım videosu (YouTube linki)', 'type' => 'url'],
-            ['name' => 'show_quicklinks', 'label' => 'Bölmə: Sürətli keçidlər', 'type' => 'bool', 'default' => 1],
             ['name' => 'show_services', 'label' => 'Bölmə: Xidmət sahələri', 'type' => 'bool', 'default' => 1],
             ['name' => 'show_about', 'label' => 'Bölmə: Haqqımızda + statistika', 'type' => 'bool', 'default' => 1],
             ['name' => 'show_team', 'label' => 'Bölmə: Komandamız', 'type' => 'bool', 'default' => 1],

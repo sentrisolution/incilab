@@ -1,0 +1,65 @@
+# İnci Laboratoriyaları: dəyişikliklərin təhvil yoxlaması
+
+Tarix: 08.12.2026 · Hazırlayan: Sentri Solutions
+
+Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratoriyanın təsdiqi lazımdır) · **Gözləyir** (kənar tərəfdən asılıdır)
+
+## 1. Tapşırıqlar
+
+| # | Tapşırıq | Səhifə | Prioritet | Sahib | Status | Yoxlama nəticəsi |
+|---|---|---|---|---|---|---|
+| 08 | İlk ekranda sabit "Analiz axtar", "Nəticəmə bax", "Filial tap", "Evdə nümunə üçün müraciət" | Ana səhifə | Yüksək | Sentri | Hazır | Slayd dəyişəndə panel yerində qalır |
+| 08 | "Bir damladan dəqiq cavaba" əvəzinə "Analizlər və laborator müayinələr" | Ana səhifə | Orta | Sentri | Hazır | Slayd və bölmə başlığı dəyişib |
+| 08 | "Sağlamlığınıza bu gün diqqət edin" bloku səhifədə bir dəfə | Daxili səhifələr | Orta | Sentri | Hazır | Yan blok olan səhifədə footer bloku gizlənir |
+| 09 | Analiz axtarışı saytın daxilində, kataloq vahid mənbədən | /analizler | Yüksək | Sentri | Hazır | 1059 test, test.incilab.az ilə sinxron |
+| 09 | Ad, abreviatura, sinonim, AZ/EN/RU, diakritiksiz yazılışla axtarış | /analizler | Yüksək | Sentri | Hazır | TSH, ttq, ТТГ, ferritin, ферритин, hs-CRP, hscrp, glukoza, ümumi qan |
+| 09 | TTQ / ТТГ sinonimi | Admin: Parametrlər, Analiz kataloqu | Yüksək | Laboratoriya | Təsdiq | Sinonim əlavə edilib, laboratoriya təsdiqləməlidir |
+| 09 | Pasiyent kartı və "Həkim və tərəfdaşlar üçün" hissəsi | Analiz kartı | Yüksək | Sentri | Hazır | Nümunə, hazırlıq, filial, müddət, müraciət düyməsi |
+| 09 | Kənar laboratoriya / xüsusi şərtli testlərin işarələnməsi | Admin: Parametrlər | Orta | Laboratoriya | Təsdiq | Siyahılar boşdur, laboratoriya doldurmalıdır |
+| 09 | Məlumat sahibi və son yoxlama tarixi | Admin: Parametrlər | Orta | Laboratoriya | Təsdiq | Sahələr var, doldurulmalıdır |
+| 09 | Qiymət | Analiz kartı | Aşağı | Rəhbərlik | Gözləyir | Açıqlanma təsdiqi olmadan göstərilmir |
+| 10 | 11 xidmət səhifəsi: "Nəyi müayinə edirik?", "Əsas analizlər", "Harada müraciət etmək olar?", kataloq keçidi | /xidmetler | Yüksək | Sentri | Hazır | 78 analiz keçidinin hamısı nəticə qaytarır |
+| 10 | Tibbi mətnlər (terminlər, təhlükəsizlik qeydləri) | /xidmetler | Yüksək | Tibbi redaktor | Təsdiq | anticisim, kultural müayinə, PZR; yoxlanmalıdır |
+| 10 | Tibbi genetika ayrıca bölmə | /xidmetler/tibbi-genetika | Orta | Laboratoriya | Təsdiq | Xidmətin ayrıca olduğu təsdiqlənməlidir |
+| 10 | Patologiya: material qəbul yeri, həkim əlaqəsi, IHC / ikinci rəy | /xidmetler/patologiya | Orta | Laboratoriya | Təsdiq | IHC və ikinci rəy təsdiqlənənə qədər yazılmayıb |
+| 11 | Evdə nümunə alma səhifəsi və müraciət forması | /evde-numune | Yüksək | Sentri | Hazır | Ünvan sahəsi ilə forma |
+| 11 | Ərazi, saatlar, tarif | /evde-numune | Yüksək | Laboratoriya | Təsdiq | Konkret məlumat verilsə mətnə əlavə ediləcək |
+| 11 | FAQ: gecikən nəticə, başqa filial, uşaqlar, ödəniş, şikayət | /suallar | Orta | Sentri | Hazır | Hər cavabda keçid var |
+| 12 | "Həkimlər və laboratoriyalar üçün" | /hekimler-ve-laboratoriyalar-ucun | Orta | Sentri | Hazır | Kataloq, tərəfdaşlıq, konsultasiya, təşkilat portalı |
+| 12 | "Şirkətlər üçün" (köhnə Korporativ) | /sirketler-ucun | Orta | Sentri | Hazır | Köhnə URL yönləndirilir |
+| 12 | Açıq formada tibbi sənəd göndərilməməsi | Bütün formalar | Yüksək | Sentri | Hazır | Fayl sahəsi yoxdur, xəbərdarlıq var |
+| 13 | Missiya və baxış yerləri dəyişdirildi, dəyərlər bloku | /baxisimiz-ve-missiyamiz | Orta | Sentri | Hazır | |
+| 13 | Komanda: vahid format, "Mütəxəssislərimiz" | /komandamiz | Orta | Sentri | Hazır | Dərəcə və filial ayrıca sahədə |
+| 13 | Komanda üzvlərinin dərəcə, filial və qısa profilləri | /komandamiz | Orta | Laboratoriya | Təsdiq | Yalnız məlum olanlar doldurulub |
+| 13 | Xəbərlər / Məlumatlar filtri, "0 baxış" silindi, konfrans keçmiş zamanda | /xeberler | Orta | Sentri | Hazır | Filtr URL ilə işləyir |
+| 13 | Elmi məqalələrdə tibbi redaktor, mənbələr, yoxlama tarixi | Xəbər redaktoru | Orta | Tibbi redaktor | Təsdiq | Sahələr var, doldurulmalıdır |
+| 13 | Qalereya: albom filtri, URL, alternativ mətn, kontekst | /qalereya | Orta | Sentri | Hazır | Barkodlu foto deaktiv edilib |
+| 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
+| 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
+| 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
+
+## 2. Üç dildə yoxlama ssenariləri
+
+| Ssenari | AZ | EN | RU |
+|---|---|---|---|
+| Analiz tap, hazırlığa və filiala bax | /analizler?q=TSH | /en/tests?q=TSH | /ru/analizy?q=ТТГ |
+| Filialın ünvanı və iş saatları | /filiallar | /en/branches | /ru/filialy |
+| Randevu göndər, təsdiq mesajını gör | /randevu | /en/appointment | /ru/zapis |
+| Düzgün portala keç (pasiyent / təşkilat) | Yuxarı zolaq, "Həkimlər üçün" səhifəsi | eyni | eyni |
+| Xəbər filtri | /xeberler/kateqoriya/melumatlar | /en/news/category/health-info | /ru/novosti/kategoriya/polezno-znat |
+| Qalereya filtri | /qalereya/tedbirler | /en/gallery/events | /ru/galereya/meropriyatiya |
+| Dil dəyişmə eyni səhifəyə aparır | hər səhifədə | | |
+| Köhnə URL yönləndirmələri | /korporativ-xidmetler, /ferdi-xidmetler, ?cat=, ?album= | | |
+
+## 3. Kənar komandalara bildiriş
+
+- **Kataloq komandası (test.incilab.az):** səhifə `lang="en"` elan edir, mətn isə azərbaycancadır. Ekran oxuyucular mətni səhv tələffüz edir; `lang="az"` olmalıdır. EN/RU sorğuları da AZ mətn qaytarır.
+- **Kataloqda olmayan məlumat:** test kodu, kateqoriya, qiymət, qəbul edən filial, əksər testlər üçün nəticə müddəti. Bunlar əlavə edilsə sayt avtomatik göstərəcək; hazırda admin paneldəki ümumi qeydlər işlədilir.
+- **Kataloqda tapılmayan testlər:** anti-dsDNA, sidik / qan / nəcis kulturası, HE4, vankomisin, ikili / üçlü test, sitoloji və histopatoloji müayinə. Bu testlər varsa kataloqa əlavə edilməlidir.
+
+## 4. Canlıya çıxmazdan əvvəl
+
+1. Serverdə `php app/catalog_sync.php` gündəlik cron kimi qurulsun.
+2. Admin paneldə Parametrlər, Analiz kataloqu bölməsi doldurulsun (sahib, yoxlama tarixi, sinonimlər, işarələnmiş testlər).
+3. Tibbi mətnlər tibbi redaktorun təsdiqindən keçsin.
+4. Canlıda LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1 ölçülsün.

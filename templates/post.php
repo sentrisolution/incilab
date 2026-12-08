@@ -9,13 +9,12 @@ $shareUrl = site_url(ltrim(substr(item_url('blog', $post), strlen(base_path())),
     <nav class="crumbs" aria-label="breadcrumb">
       <a href="<?= e(url('home')) ?>"><?= e(t('home')) ?></a><?= icon('chevron-right', 'ic ic--xs') ?>
       <a href="<?= e(url('blog')) ?>"><?= e(t('blog')) ?></a>
-      <?php if ($cat): ?><?= icon('chevron-right', 'ic ic--xs') ?><a href="<?= e(url('blog', null, null, ['cat' => $cat['slug_' . lang()] ?: $cat['slug_az']])) ?>"><?= e(tr($cat, 'name')) ?></a><?php endif; ?>
+      <?php if ($cat): ?><?= icon('chevron-right', 'ic ic--xs') ?><a href="<?= e(cat_url($cat)) ?>"><?= e(tr($cat, 'name')) ?></a><?php endif; ?>
     </nav>
     <h1><?= e($title) ?></h1>
     <div class="post-meta">
       <span><?= icon('calendar', 'ic ic--xs') ?><time datetime="<?= e(substr((string)$post['published_at'], 0, 10)) ?>"><?= e(format_date($post['published_at'])) ?></time></span>
       <span><?= icon('clock', 'ic ic--xs') ?><?= reading_time($html) ?> <?= e(t('min_read')) ?></span>
-      <span><?= icon('eye', 'ic ic--xs') ?><?= (int)$post['views'] ?> <?= e(t('views')) ?></span>
     </div>
   </div>
 </section>
@@ -24,6 +23,13 @@ $shareUrl = site_url(ltrim(substr(item_url('blog', $post), strlen(base_path())),
     <article class="prose prose--article">
       <?php if ($post['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($post['image'])) ?>" alt="<?= e($title) ?>"></figure><?php endif; ?>
       <?= $html ?>
+      <?php $editor = tr($post, 'medical_editor', false); $src = tr($post, 'sources', false); if ($editor || $src || $post['reviewed_at']): ?>
+      <aside class="med-review">
+        <?php if ($editor): ?><p><?= icon('stethoscope', 'ic ic--xs') ?><b><?= e(t('medical_editor')) ?>:</b> <?= e($editor) ?></p><?php endif; ?>
+        <?php if ($post['reviewed_at']): ?><p><?= icon('calendar', 'ic ic--xs') ?><b><?= e(t('reviewed_at')) ?>:</b> <time datetime="<?= e(substr((string)$post['reviewed_at'], 0, 10)) ?>"><?= e(format_date($post['reviewed_at'])) ?></time></p><?php endif; ?>
+        <?php if ($src): ?><div class="med-review__src"><b><?= e(t('sources')) ?></b><?= $src ?></div><?php endif; ?>
+      </aside>
+      <?php endif; ?>
       <div class="share">
         <span><?= icon('share', 'ic ic--xs') ?><?= e(t('share')) ?>:</span>
         <a href="https://www.facebook.com/sharer/sharer.php?u=<?= rawurlencode($shareUrl) ?>" target="_blank" rel="noopener" aria-label="Facebook"><?= icon('facebook') ?></a>

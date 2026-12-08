@@ -18,6 +18,7 @@ function render(string $tpl, array $data = [], array $meta = []): void
         'noindex' => false,
         'body_class' => 'page-' . $tpl,
         'schema' => [],
+        'preload' => '',
     ];
     if ($meta['alt'] === null) {
         $meta['alt'] = [];
@@ -142,6 +143,7 @@ function site_home(): void
         'title' => setting('meta_title', true) ?: setting('site_name', true, 'İnci Laboratoriyaları'),
         'desc' => setting('meta_desc', true),
         'body_class' => 'page-home',
+        'preload' => $data['slides'][0]['image'] ?? '',
     ]);
 }
 
@@ -171,32 +173,46 @@ function site_service(string $slug): void
     ]);
 }
 
-function site_blog(): void
+function site_blog(?string $catSlug = null): void
 {
     $l = lang();
+    // Köhnə ?cat= parametri yol əsaslı URL-ə yönləndirilir (statik önizləmədə də işləsin)
+    if ($catSlug === null && !empty($_GET['cat'])) {
+        $c = DB::row("SELECT * FROM categories WHERE slug_$l = ? OR slug_az = ? LIMIT 1", [(string)$_GET['cat'], (string)$_GET['cat']]);
+        redirect($c ? cat_url($c) : url('blog'), 301);
+    }
     $per = 9;
     $pg = max(1, (int)($_GET['page'] ?? 1));
     $where = post_visibility();
     $params = [];
     $cat = null;
-    if (!empty($_GET['cat'])) {
-        $cat = DB::row("SELECT * FROM categories WHERE slug_$l = ? OR slug_az = ? LIMIT 1", [(string)$_GET['cat'], (string)$_GET['cat']]);
-        if ($cat) {
-            $where .= ' AND category_id = ?';
-            $params[] = $cat['id'];
-        }
+    if ($catSlug !== null) {
+        $cat = DB::row("SELECT * FROM categories WHERE slug_$l = ? OR slug_az = ? LIMIT 1", [$catSlug, $catSlug]);
+        if (!$cat) { site_404(); return; }
+        $where .= ' AND category_id = ?';
+        $params[] = $cat['id'];
     }
     $total = (int)DB::val("SELECT COUNT(*) FROM posts WHERE $where", $params);
     $pages = max(1, (int)ceil($total / $per));
     $pg = min($pg, $pages);
     $offset = ($pg - 1) * $per;
     $posts = DB::all("SELECT * FROM posts WHERE $where ORDER BY published_at DESC, id DESC LIMIT $per OFFSET $offset", $params);
-    $cats = DB::all("SELECT c.*, (SELECT COUNT(*) FROM posts p WHERE p.category_id = c.id AND p.status = 1 AND p.title_$l <> '') AS cnt FROM categories c ORDER BY c.sort, c.id");
-    render('blog', compact('posts', 'cats', 'cat', 'pg', 'pages', 'total'), [
-        'title' => page_title(t('blog') . ($pg > 1 ? ' | ' . $pg : '')),
+    $now = date('Y-m-d H:i:s');
+    $cats = DB::all("SELECT c.*, (SELECT COUNT(*) FROM posts p WHERE p.category_id = c.id AND p.status = 1 AND p.title_$l <> '' AND (p.published_at IS NULL OR p.published_at <= ?)) AS cnt FROM categories c ORDER BY c.sort, c.id", [$now]);
+    $allCnt = (int)DB::val('SELECT COUNT(*) FROM posts WHERE ' . post_visibility());
+    $alt = [];
+    foreach (LANGS as $al => $_) $alt[$al] = $cat ? cat_url($cat, $al) : url('blog', null, $al);
+    render('blog', compact('posts', 'cats', 'cat', 'pg', 'pages', 'total', 'allCnt'), [
+        'title' => page_title(($cat ? tr($cat, 'name') : t('blog')) . ($pg > 1 ? ' | ' . $pg : '')),
         'desc' => t('blog_title'),
-        'alt' => alt_route('blog'),
+        'alt' => $alt,
     ]);
+}
+
+function cat_url(array $cat, ?string $lang = null): string
+{
+    $lang = $lang ?? lang();
+    return url('blog', null, $lang) . '/' . CAT_SEGMENT[$lang] . '/' . rawurlencode($cat['slug_' . $lang] ?: $cat['slug_az']);
 }
 
 function site_post(string $slug): void
@@ -270,13 +286,77 @@ function site_appointment(): void
     ]);
 }
 
-function site_gallery(): void
+function gallery_url(string $album = '', ?string $lang = null): string
 {
-    $album = in_array($_GET['album'] ?? '', ['lab', 'equipment', 'events'], true) ? $_GET['album'] : '';
+    $lang = $lang ?? lang();
+    return url('gallery', $album !== '' ? GALLERY_ALBUMS[$album][$lang] : null, $lang);
+}
+
+function site_gallery(?string $seg = null): void
+{
+    $l = lang();
+    if ($seg === null && isset($_GET['album'])) {
+        redirect(gallery_url(isset(GALLERY_ALBUMS[$_GET['album']]) ? $_GET['album'] : ''), 301);
+    }
+    $album = '';
+    if ($seg !== null) {
+        foreach (GALLERY_ALBUMS as $k => $segs) {
+            if ($segs[$l] === $seg || in_array($seg, $segs, true)) { $album = $k; break; }
+        }
+        if ($album === '') { site_404(); return; }
+        if (GALLERY_ALBUMS[$album][$l] !== $seg) redirect(gallery_url($album), 301);
+    }
     $items = $album ? active_rows('gallery', 'AND album = ?', [$album], 'sort ASC, id DESC') : active_rows('gallery', '', [], 'sort ASC, id DESC');
-    render('gallery', ['items' => $items, 'album' => $album], [
-        'title' => page_title(t('gallery')),
-        'alt' => alt_route('gallery'),
+    $counts = ['' => 0];
+    foreach (DB::all('SELECT album, COUNT(*) AS n FROM gallery WHERE status = 1 GROUP BY album') as $r) {
+        $counts[$r['album']] = (int)$r['n'];
+        $counts[''] += (int)$r['n'];
+    }
+    $alt = [];
+    foreach (LANGS as $al => $_) $alt[$al] = gallery_url($album, $al);
+    render('gallery', ['items' => $items, 'album' => $album, 'counts' => $counts], [
+        'title' => page_title(t('gallery') . ($album ? ' | ' . t('album_' . $album) : '')),
+        'alt' => $alt,
+    ]);
+}
+
+function site_tests(): void
+{
+    require_once ROOT . '/app/catalog.php';
+    $q = trim(mb_substr((string)($_GET['q'] ?? ''), 0, 80));
+    $results = $q !== '' ? catalog_search($q, 60) : [];
+    if (($_GET['format'] ?? '') === 'json') {
+        header('Content-Type: application/json; charset=utf-8');
+        header('Cache-Control: public, max-age=600');
+        $out = [];
+        foreach (array_slice($results, 0, 8) as $r) {
+            $out[] = ['name' => $r['name'], 'url' => url('tests', $r['slug'])];
+        }
+        echo json_encode(['q' => $q, 'items' => $out, 'more' => count($results) > 8 ? url('tests', null, null, ['q' => $q]) : null], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        return;
+    }
+    render('tests', ['q' => $q, 'results' => $results, 'catalog' => catalog_data()], [
+        'title' => page_title(t('tests_title')),
+        'desc' => t('tests_text'),
+        'alt' => alt_route('tests'),
+        'noindex' => $q !== '',
+    ]);
+}
+
+function site_test(string $slug): void
+{
+    require_once ROOT . '/app/catalog.php';
+    $it = catalog_item($slug);
+    if (!$it) { site_404(); return; }
+    $alt = [];
+    foreach (LANGS as $al => $_) $alt[$al] = url('tests', $it['slug'], $al);
+    $use = '';
+    foreach ($it['fields'] as [$lb, $h]) if ($lb === 'İstifadəsi') $use = strip_tags($h);
+    render('test', ['it' => $it, 'catalog' => catalog_data()], [
+        'title' => page_title($it['name']),
+        'desc' => str_limit($use ?: $it['name'], 160),
+        'alt' => $alt,
+        'schema' => [breadcrumbs_schema([t('home') => url('home'), t('tests_title') => url('tests'), $it['name'] => url('tests', $it['slug'])])],
     ]);
 }
 
@@ -309,6 +389,12 @@ function site_search(): void
     $q = trim(mb_substr((string)($_GET['q'] ?? ''), 0, 100));
     $results = [];
     if (mb_strlen($q) >= 2) {
+        require_once ROOT . '/app/catalog.php';
+        foreach (catalog_search($q, 8) as $r) {
+            $use = '';
+            foreach ($r['fields'] as [$lb, $h]) if ($lb === 'İstifadəsi') $use = strip_tags($h);
+            $results[] = ['title' => $r['name'], 'url' => url('tests', $r['slug']), 'text' => str_limit($use, 160), 'type' => t('tests_type')];
+        }
         $like = '%' . str_replace(['%', '_'], ['\\%', '\\_'], $q) . '%';
         foreach (DB::all('SELECT * FROM posts WHERE ' . post_visibility() . " AND (title_$l LIKE ? OR content_$l LIKE ?) ORDER BY published_at DESC LIMIT 30", [$like, $like]) as $r) {
             $results[] = ['title' => tr($r, 'title'), 'url' => item_url('blog', $r), 'text' => tr($r, 'excerpt') ?: str_limit(tr($r, 'content')), 'type' => t('blog')];
@@ -363,7 +449,7 @@ function contact_submit(): array
     ];
     // Randevu formasının əlavə sahələri mesajın əvvəlinə yazılır
     $extra = [];
-    foreach (['appt_branch' => t('appt_branch'), 'appt_service' => t('appt_service'), 'appt_date' => t('appt_date')] as $k => $lbl) {
+    foreach (['appt_test' => t('appt_test'), 'appt_branch' => t('appt_branch'), 'appt_service' => t('appt_service'), 'appt_date' => t('appt_date'), 'appt_address' => t('appt_address')] as $k => $lbl) {
         $v = trim(mb_substr((string)($_POST[$k] ?? ''), 0, 150));
         if ($v !== '') $extra[] = $lbl . ': ' . $v;
     }
@@ -493,7 +579,7 @@ function site_sitemap(): void
         $urls[] = [$alts, $mod];
     };
     $add(alt_route('home'));
-    foreach (['services', 'blog', 'team', 'branches', 'gallery', 'faq', 'contact', 'appointment'] as $r) {
+    foreach (['services', 'tests', 'blog', 'team', 'branches', 'gallery', 'faq', 'contact', 'appointment'] as $r) {
         $add(alt_route($r));
     }
     foreach (DB::all('SELECT * FROM pages WHERE status = 1') as $p) {
@@ -503,6 +589,17 @@ function site_sitemap(): void
         foreach (DB::all("SELECT * FROM $t WHERE status = 1") as $r) {
             $add(alt_item($t, $r), $r['updated_at']);
         }
+    }
+    foreach (DB::all('SELECT * FROM categories ORDER BY sort, id') as $c) {
+        $add(array_combine(array_keys(LANGS), array_map(fn($l) => cat_url($c, $l), array_keys(LANGS))));
+    }
+    foreach (array_keys(GALLERY_ALBUMS) as $al) {
+        $add(array_combine(array_keys(LANGS), array_map(fn($l) => gallery_url($al, $l), array_keys(LANGS))));
+    }
+    require_once ROOT . '/app/catalog.php';
+    $cd = catalog_data();
+    foreach ($cd['items'] as $it) {
+        $add(array_combine(array_keys(LANGS), array_map(fn($l) => url('tests', $it['slug'], $l), array_keys(LANGS))), $cd['synced_at']);
     }
     $now = date('Y-m-d H:i:s');
     foreach (DB::all("SELECT * FROM posts WHERE status = 1 AND (published_at IS NULL OR published_at <= ?)", [$now]) as $r) {

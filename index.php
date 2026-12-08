@@ -34,16 +34,19 @@ $second = $seg[1] ?? null;
 try {
     if ($first === '') {
         site_home();
+    } elseif (isset($routes[$first]) && $routes[$first] === 'blog' && count($seg) === 3 && $second === CAT_SEGMENT[lang()]) {
+        site_blog($seg[2]);
     } elseif (isset($routes[$first]) && count($seg) <= 2) {
         $route = $routes[$first];
         switch ($route) {
             case 'services': $second === null ? site_services() : site_service($second); break;
             case 'blog':     $second === null ? site_blog() : site_post($second); break;
+            case 'tests':    $second === null ? site_tests() : site_test($second); break;
             case 'contact':  site_contact(); break;
             case 'team':     site_team(); break;
             case 'branches': site_branches(); break;
             case 'appointment': site_appointment(); break;
-            case 'gallery':  site_gallery(); break;
+            case 'gallery':  site_gallery($second); break;
             case 'partners': site_partners(); break;
             case 'faq':      site_faq(); break;
             case 'search':   site_search(); break;

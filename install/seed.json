@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 20:51:42",
+ "generated": "2026-12-08 10:24:54",
  "source": "incilab (statik sayt) + incilab.az",
  "tables": {
   "pages": [
@@ -21,73 +21,116 @@
     "content_az": "<p>İnci Laboratoriyaları klinik laborator diaqnostikanın bütün sahələrində, biokimya, mikrobiologiya, immunologiya və molekulyar genetika üzrə xidmət göstərir. Laboratoriyamızda tam avtomatlaşdırılmış biokimyəvi, mikrobioloji, immunoloji və genetik analizatorlardan istifadə olunur.</p><p>Xidmətlərimizdə EUCAST, CLSI və ISO kimi müstəqil qurumların keyfiyyət standartları əsas istiqamət götürülür. Laboratoriyamız fəaliyyətini ISO 15189 akkreditasiyasının tələblərinə uyğunlaşdırır.</p><h2>Tariximiz</h2><ul class=\"timeline\"><li><b>2017</b>Bakıda, HB Güven Klinikasının daxilində ilk laboratoriya fəaliyyətə başladı.</li><li><b>2018</b>Payızda Tovuz laboratoriyası açıldı. İlin sonunda Bakıda Mərkəzi Laboratoriya istifadəyə verildi.</li><li><b>2019</b>2002-ci ildən fəaliyyət göstərən Acıbadem Labmed laboratoriyası ilə əməkdaşlıq müqaviləsi imzalandı.</li><li><b>2020</b>Sumqayıt laboratoriyası fəaliyyətə başladı.</li></ul><h2>Etibar edilən standartlar</h2><ul><li><strong>ISO 15189</strong>: Tibbi laboratoriyalar üçün akkreditasiya tələblərinə uyğunlaşma</li><li><strong>EUCAST</strong>: Antimikrob həssaslıq testləri üzrə Avropa standartları</li><li><strong>CLSI</strong>: Klinik və laborator standartlar institutu</li><li><strong>Acıbadem Labmed</strong>: 2019-cu ildən əməkdaşlıq</li></ul>",
     "content_en": "<p>İnci Laboratories provides services in every field of clinical laboratory diagnostics: biochemistry, microbiology, immunology and molecular genetics. Our laboratory uses fully automated biochemical, microbiological, immunological and genetic analysers.</p><p>Our services are guided by the quality standards of independent bodies such as EUCAST, CLSI and ISO. The laboratory is aligning its work with the requirements of ISO 15189 accreditation.</p><h2>Our history</h2><ul class=\"timeline\"><li><b>2017</b>Our first laboratory opened in Baku, inside HB Güven Clinic.</li><li><b>2018</b>The Tovuz laboratory opened in the autumn, and the Central Laboratory in Baku opened at the end of the year.</li><li><b>2019</b>A partnership agreement was signed with Acıbadem Labmed, a laboratory operating since 2002.</li><li><b>2020</b>The Sumgait laboratory opened.</li></ul><h2>Standards you can trust</h2><ul><li><strong>ISO 15189</strong>: Alignment with accreditation requirements for medical laboratories</li><li><strong>EUCAST</strong>: European standards for antimicrobial susceptibility testing</li><li><strong>CLSI</strong>: Clinical and Laboratory Standards Institute</li><li><strong>Acıbadem Labmed</strong>: Partners since 2019</li></ul>",
     "content_ru": "<p>Лаборатории İnci оказывают услуги во всех областях клинической лабораторной диагностики: биохимии, микробиологии, иммунологии и молекулярной генетике. В нашей лаборатории используются полностью автоматизированные биохимические, микробиологические, иммунологические и генетические анализаторы.</p><p>В своей работе мы ориентируемся на стандарты качества независимых организаций: EUCAST, CLSI и ISO. Лаборатория приводит свою деятельность в соответствие с требованиями аккредитации ISO 15189.</p><h2>Наша история</h2><ul class=\"timeline\"><li><b>2017</b>В Баку, на базе клиники HB Güven, открылась первая лаборатория.</li><li><b>2018</b>Осенью открылась лаборатория в Товузе. В конце года в Баку заработала Центральная лаборатория.</li><li><b>2019</b>Подписан договор о сотрудничестве с лабораторией Acıbadem Labmed, работающей с 2002 года.</li><li><b>2020</b>Начала работу лаборатория в Сумгайыте.</li></ul><h2>Стандарты, которым доверяют</h2><ul><li><strong>ISO 15189</strong>: Соответствие требованиям аккредитации медицинских лабораторий</li><li><strong>EUCAST</strong>: Европейские стандарты тестов на антимикробную чувствительность</li><li><strong>CLSI</strong>: Институт клинических и лабораторных стандартов</li><li><strong>Acıbadem Labmed</strong>: Сотрудничество с 2019 года</li></ul>",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 2,
     "template": "about",
     "sort": 2,
     "status": 1,
-    "title_az": "Baxışımız və missiyamız",
-    "title_en": "Our vision and mission",
-    "title_ru": "Наше видение и миссия",
+    "title_az": "Missiyamız və baxışımız",
+    "title_en": "Our mission and vision",
+    "title_ru": "Наша миссия и видение",
     "slug_az": "baxisimiz-ve-missiyamiz",
     "slug_en": "our-vision-and-mission",
     "slug_ru": "nashe-videnie-i-missiya",
-    "content_az": "<h2>Baxışımız</h2><p>Qabaqcıl klinik laboratoriya xidmətləri göstərərək tərəfdaş səhiyyə müəssisələrində xəstə baxımı və təhlükəsizliyində mükəmməlliyi təmin etməyə töhfə vermək və pasiyentlərin etimadını qazanmaq.</p><h2>Missiyamız</h2><p>Yüksək keyfiyyətli və etibarlı laboratoriya xidmətləri əsasında Azərbaycanda və regionda ən çox seçilən istinad klinik laboratoriyası olmaq.</p>",
-    "content_en": "<h2>Our vision</h2><p>To help partner healthcare providers achieve excellence in patient care and safety through advanced clinical laboratory services, and to earn the trust of patients.</p><h2>Our mission</h2><p>To become the most trusted reference clinical laboratory in Azerbaijan and the region through high-quality, reliable services.</p>",
-    "content_ru": "<h2>Наше видение</h2><p>Предоставляя передовые клинические лабораторные услуги, способствовать высокому качеству ухода и безопасности пациентов в партнёрских медицинских учреждениях и завоёвывать доверие пациентов.</p><h2>Наша миссия</h2><p>Стать самой востребованной референс-лабораторией в Азербайджане и регионе благодаря качественным и надёжным услугам.</p>",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "content_az": "<h2>Missiyamız</h2><p>Qabaqcıl klinik laboratoriya xidmətləri göstərərək tərəfdaş səhiyyə müəssisələrində xəstə baxımı və təhlükəsizliyində mükəmməlliyi təmin etməyə töhfə vermək və pasiyentlərin etimadını qazanmaq.</p><h2>Baxışımız</h2><p>Yüksək keyfiyyətli və etibarlı laboratoriya xidmətləri əsasında Azərbaycanda və regionda ən çox seçilən istinad klinik laboratoriyası olmaq.</p><h2>Dəyərlərimiz</h2><ul class=\"values\"><li><strong>Qayğı</strong>: Hər pasiyentə və hər nümunəyə eyni diqqətlə yanaşırıq.</li><li><strong>Dəqiqlik</strong>: Nəticələrin etibarlılığını daxili və xarici keyfiyyət nəzarəti ilə qoruyuruq.</li><li><strong>Təhlükəsizlik</strong>: Pasiyent, əməkdaş və məlumat təhlükəsizliyini prioritet sayırıq.</li><li><strong>Cavabdehlik</strong>: Gördüyümüz işə və verdiyimiz nəticəyə görə məsuliyyət daşıyırıq.</li></ul>",
+    "content_en": "<h2>Our mission</h2><p>To help partner healthcare providers achieve excellence in patient care and safety through advanced clinical laboratory services, and to earn the trust of patients.</p><h2>Our vision</h2><p>To become the most trusted reference clinical laboratory in Azerbaijan and the region through high-quality, reliable services.</p><h2>Our values</h2><ul class=\"values\"><li><strong>Care</strong>: We treat every patient and every sample with the same attention.</li><li><strong>Accuracy</strong>: We protect the reliability of results with internal and external quality control.</li><li><strong>Safety</strong>: We put the safety of patients, staff and data first.</li><li><strong>Accountability</strong>: We take responsibility for our work and the results we issue.</li></ul>",
+    "content_ru": "<h2>Наша миссия</h2><p>Предоставляя передовые клинические лабораторные услуги, способствовать высокому качеству ухода и безопасности пациентов в партнёрских медицинских учреждениях и завоёвывать доверие пациентов.</p><h2>Наше видение</h2><p>Стать самой востребованной референс-лабораторией в Азербайджане и регионе благодаря качественным и надёжным услугам.</p><h2>Наши ценности</h2><ul class=\"values\"><li><strong>Забота</strong>: Мы одинаково внимательно относимся к каждому пациенту и каждому образцу.</li><li><strong>Точность</strong>: Мы обеспечиваем надёжность результатов внутренним и внешним контролем качества.</li><li><strong>Безопасность</strong>: Безопасность пациентов, сотрудников и данных для нас приоритет.</li><li><strong>Ответственность</strong>: Мы несём ответственность за свою работу и выдаваемые результаты.</li></ul>",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 3,
     "template": "default",
-    "image": "uploads/seed/lab/lab-5.jpg",
+    "image": "uploads/seed/lab/lab-1.jpg",
     "sort": 3,
     "status": 1,
-    "title_az": "Fərdi xidmətlər",
-    "title_en": "Individual services",
-    "title_ru": "Индивидуальные услуги",
-    "slug_az": "ferdi-xidmetler",
-    "slug_en": "individual-services",
-    "slug_ru": "individualnye-uslugi",
-    "excerpt_az": "Rahatlığınız üçün düşünülmüş xidmətlər.",
-    "excerpt_en": "Services designed around your convenience.",
-    "excerpt_ru": "Услуги, продуманные для вашего удобства.",
-    "content_az": "<p>Rahatlığınız üçün düşünülmüş xidmətlər.</p><h3>Test məsləhət xidməti</h3><p>Hansı analizi verməli olduğunuzu bilmirsiniz? Mütəxəssislərimiz sizə düzgün testi seçməyə kömək edir.</p><h3>Evdə / ünvanda nümunə alma</h3><p>Laboratoriyaya gəlməyə vaxtınız yoxdursa, nümunəni evinizdə və ya iş yerinizdə götürürük.</p><h3>Karqo ilə nümunə göndərmə</h3><p>Bakıdan kənarda olsanız belə, nümunənizi karqo ilə göndərib nəticəni onlayn ala bilərsiniz.</p>",
-    "content_en": "<p>Services designed around your convenience.</p><h3>Test advice</h3><p>Not sure which test you need? Our specialists will help you choose the right one.</p><h3>Sampling at home or at your address</h3><p>No time to visit the lab? We will take your sample at home or at work.</p><h3>Sending samples by courier</h3><p>Even outside Baku, you can send your sample by courier and get your result online.</p>",
-    "content_ru": "<p>Услуги, продуманные для вашего удобства.</p><h3>Консультация по тестам</h3><p>Не знаете, какой анализ сдать? Наши специалисты помогут выбрать нужный тест.</p><h3>Забор образцов на дому / по адресу</h3><p>Если у вас нет времени приехать в лабораторию, мы возьмём образец дома или на работе.</p><h3>Отправка образцов курьером</h3><p>Даже за пределами Баку вы можете отправить образец курьером и получить результат онлайн.</p>",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "title_az": "Pasiyentlər üçün",
+    "title_en": "For patients",
+    "title_ru": "Для пациентов",
+    "slug_az": "pasiyentler-ucun",
+    "slug_en": "for-patients",
+    "slug_ru": "dlya-patsientov",
+    "excerpt_az": "Analiz seçimində məsləhət, evdə nümunə alma və onlayn nəticə.",
+    "excerpt_en": "Help choosing a test, home sampling and online results.",
+    "excerpt_ru": "Помощь в выборе анализа, забор на дому и результаты онлайн.",
+    "content_az": "<h2>Test məsləhət xidməti</h2><p>Hansı analizi verməli olduğunuzu bilmirsiniz? Həkiminizin göndərişi ilə və ya qaynar xətt vasitəsilə mütəxəssislərimiz düzgün testi və hazırlıq qaydasını tapmağa kömək edir. Analizi <a href=\"{{BASE}}/analizler\">analiz axtarışında</a> da tapa bilərsiniz.</p><h2>Evdə nümunə alma</h2><p>Laboratoriyaya gəlməyə imkanınız yoxdursa, nümunəni ünvanınızda götürürük. <a href=\"{{BASE}}/evde-numune\">Ətraflı və müraciət</a></p><h2>Karqo ilə nümunə göndərmə</h2><p>Bakıdan kənarda olsanız belə, nümunənizi karqo ilə göndərib nəticəni onlayn ala bilərsiniz. Qablaşdırma və göndərmə qaydasını əvvəlcədən qaynar xətt vasitəsilə dəqiqləşdirin.</p><h2>Onlayn nəticə</h2><p>Nəticəniz hazır olduqda onu saytın yuxarısındakı \"Onlayn nəticə\" bölməsindən, nümunə verərkən sizə təqdim olunan məlumatlarla yoxlaya bilərsiniz.</p>",
+    "content_en": "<h2>Test advice</h2><p>Not sure which test you need? With your doctor's referral or through our hotline, our specialists help you find the right test and preparation. You can also find a test in our <a href=\"{{BASE}}/en/tests\">test search</a>.</p><h2>Home sampling</h2><p>If you cannot come to the laboratory, we collect the sample at your address. <a href=\"{{BASE}}/en/home-sampling\">Details and booking</a></p><h2>Sending samples by courier</h2><p>Even if you are outside Baku, you can send your sample by courier and get the result online. Check packing and shipping rules with our hotline in advance.</p><h2>Online results</h2><p>When your result is ready, check it under \"Online results\" at the top of the site with the details you received when giving the sample.</p>",
+    "content_ru": "<h2>Консультация по анализам</h2><p>Не знаете, какой анализ сдать? По направлению врача или по горячей линии наши специалисты помогут подобрать тест и правила подготовки. Анализ можно найти и в <a href=\"{{BASE}}/ru/analizy\">поиске анализов</a>.</p><h2>Забор на дому</h2><p>Если вы не можете приехать в лабораторию, мы возьмём образец по вашему адресу. <a href=\"{{BASE}}/ru/zabor-na-domu\">Подробнее и заявка</a></p><h2>Отправка образца курьером</h2><p>Даже если вы находитесь за пределами Баку, можно отправить образец курьером и получить результат онлайн. Правила упаковки и отправки уточните заранее по горячей линии.</p><h2>Результаты онлайн</h2><p>Когда результат готов, проверьте его в разделе «Результаты онлайн» вверху сайта по данным, полученным при сдаче образца.</p>",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 4,
-    "template": "default",
+    "template": "companies",
     "image": "uploads/seed/svc/svc-biokimya.jpg",
+    "sort": 6,
+    "status": 1,
+    "title_az": "Şirkətlər üçün",
+    "title_en": "For companies",
+    "title_ru": "Для компаний",
+    "slug_az": "sirketler-ucun",
+    "slug_en": "for-companies",
+    "slug_ru": "dlya-kompaniy",
+    "excerpt_az": "Müqavilə əsasında işçi müayinələri və korporativ laborator xidmətlər.",
+    "excerpt_en": "Employee testing and corporate laboratory services under contract.",
+    "excerpt_ru": "Обследования сотрудников и корпоративные лабораторные услуги по договору.",
+    "content_az": "<p>Şirkət və təşkilatlarla müqavilə əsasında işçilərin laborator müayinələrini təşkil edirik.</p><h2>Müqaviləli xidmətlər</h2><ul><li>İşə qəbul və dövri işçi müayinələri</li><li>Peşə xəstəliklərinin laborator skrininqi</li><li>Müayinələrin iş yerində və ya filiallarda təşkili</li></ul><h2>Korporativ əlaqə</h2><p>Təklif almaq üçün aşağıdakı formanı doldurun: şirkətin adı, işçi sayı və maraqlandığınız müayinələri qeyd edin. Korporativ menecerimiz sizinlə əlaqə saxlayacaq.</p>",
+    "content_en": "<p>We organise laboratory testing for employees under contract with companies and organisations.</p><h2>Contract services</h2><ul><li>Pre-employment and periodic employee testing</li><li>Laboratory screening for occupational diseases</li><li>Testing at your workplace or at our branches</li></ul><h2>Corporate contact</h2><p>To get an offer, fill in the form below with your company name, number of employees and the tests you are interested in. Our corporate manager will contact you.</p>",
+    "content_ru": "<p>Мы организуем лабораторные обследования сотрудников по договору с компаниями и организациями.</p><h2>Услуги по договору</h2><ul><li>Обследования при приёме на работу и периодические</li><li>Лабораторный скрининг профессиональных заболеваний</li><li>Проведение обследований на рабочем месте или в филиалах</li></ul><h2>Корпоративный контакт</h2><p>Чтобы получить предложение, заполните форму ниже: укажите название компании, число сотрудников и интересующие исследования. Наш корпоративный менеджер свяжется с вами.</p>",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "id": 5,
+    "template": "home_sampling",
+    "image": "uploads/seed/lab/lab-4.jpg",
     "sort": 4,
     "status": 1,
-    "title_az": "Korporativ xidmətlər",
-    "title_en": "Corporate services",
-    "title_ru": "Корпоративные услуги",
-    "slug_az": "korporativ-xidmetler",
-    "slug_en": "corporate-services",
-    "slug_ru": "korporativnye-uslugi",
-    "excerpt_az": "Tibb müəssisələri, laboratoriyalar və şirkətlər üçün etibarlı tərəfdaş.",
-    "excerpt_en": "A trusted partner for healthcare providers, laboratories and companies.",
-    "excerpt_ru": "Надёжный партнёр для медицинских учреждений, лабораторий и компаний.",
-    "content_az": "<p>Tibb müəssisələri, laboratoriyalar və şirkətlər üçün etibarlı tərəfdaş.</p><h3>Kənar laboratoriyalara xidmət</h3><p>Digər laboratoriya və klinikalar üçün istinad laboratoriyası kimi geniş test bazası.</p><h3>Əməkdaşlıq etdiyimiz təşkilatlar</h3><p>Tibb müəssisələri və şirkətlərlə uzunmüddətli tərəfdaşlıq və onlayn nəticə sistemi.</p><h3>Peşə xəstəliklərinin skrininqi</h3><p>İş yerlərində aparılan müayinələr və işçilərin sağlamlığının mütəmadi nəzarəti.</p><h3>Daşıyıcı müayinəsi</h3><p>İrsi xəstəliklərin daşıyıcılığının laborator müayinəsi.</p><h3>Təşkilatlar üçün onlayn nəticə</h3><p>Tərəfdaş səhiyyə müəssisələri nəticələri xüsusi portal vasitəsilə əldə edir. <a href=\"https://his.origo.az\" target=\"_blank\" rel=\"noopener\">Portala daxil ol</a></p>",
-    "content_en": "<p>A trusted partner for healthcare providers, laboratories and companies.</p><h3>Services for other laboratories</h3><p>A wide test range as a reference laboratory for other labs and clinics.</p><h3>Partner organisations</h3><p>Long-term partnerships with healthcare providers and companies, with online results.</p><h3>Occupational disease screening</h3><p>Workplace screening and regular monitoring of employee health.</p><h3>Carrier screening</h3><p>Laboratory testing for carriers of inherited diseases.</p><h3>Online results for organisations</h3><p>Partner healthcare providers receive results through a dedicated portal. <a href=\"https://his.origo.az\" target=\"_blank\" rel=\"noopener\">Go to portal</a></p>",
-    "content_ru": "<p>Надёжный партнёр для медицинских учреждений, лабораторий и компаний.</p><h3>Услуги для сторонних лабораторий</h3><p>Широкий спектр тестов в качестве референс-лаборатории для других лабораторий и клиник.</p><h3>Организации-партнёры</h3><p>Долгосрочное партнёрство с медицинскими учреждениями и компаниями и система онлайн-результатов.</p><h3>Скрининг профессиональных заболеваний</h3><p>Обследования на рабочих местах и регулярный контроль здоровья сотрудников.</p><h3>Обследование на носительство</h3><p>Лабораторное обследование на носительство наследственных заболеваний.</p><h3>Онлайн-результаты для организаций</h3><p>Партнёрские медицинские учреждения получают результаты через специальный портал. <a href=\"https://his.origo.az\" target=\"_blank\" rel=\"noopener\">Войти в портал</a></p>",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "title_az": "Evdə nümunə alma",
+    "title_en": "Home sampling",
+    "title_ru": "Забор анализов на дому",
+    "slug_az": "evde-numune",
+    "slug_en": "home-sampling",
+    "slug_ru": "zabor-na-domu",
+    "excerpt_az": "Laboratoriyaya gəlməyə imkanınız yoxdursa, nümunəni evinizdə və ya iş yerinizdə götürürük.",
+    "excerpt_en": "If you cannot come to the laboratory, we collect your sample at home or at work.",
+    "excerpt_ru": "Если вы не можете приехать в лабораторию, мы возьмём образец у вас дома или на работе.",
+    "content_az": "<p>Mütəxəssisimiz razılaşdırılmış vaxtda ünvanınıza gəlir, nümunəni götürür və laboratoriyaya çatdırır. Nəticəni onlayn və ya filialda əldə edə bilərsiniz.</p><h2>Necə işləyir?</h2><ol><li>Aşağıdakı formanı doldurun və ya qaynar xəttə zəng edin.</li><li>Operator analizləri, ünvanı, vaxtı və hazırlıq qaydalarını sizinlə dəqiqləşdirir.</li><li>Mütəxəssis razılaşdırılmış vaxtda gəlib nümunəni götürür.</li><li>Nəticə hazır olduqda onu onlayn yoxlayırsınız.</li></ol><h2>Xidmət ərazisi və saatlar</h2><p>Xidmət göstərilən ərazi və gəliş saatları filialların iş qrafikinə uyğun olaraq müraciət zamanı operator tərəfindən dəqiqləşdirilir.</p><h2>Əvvəlcədən müraciət</h2><p>Gəliş vaxtını planlaşdırmaq üçün müraciəti əvvəlcədən edin. Aclıq tələb edən analizlər üçün səhər saatları seçilir.</p><h2>Tarif</h2><p>Evdə nümunə alma xidmətinin tarifi ünvana və analizlərin sayına görə müraciət zamanı bildirilir.</p><h2>Xidmətin mümkün olmadığı hallar</h2><ul><li>Bəzi analizlər üçün nümunə yalnız laboratoriyada götürülə bilər; bu halda operator sizə xəbər verəcək.</li><li>Təcili tibbi yardım tələb edən vəziyyətlərdə evdə nümunə alma xidməti əvəzinə 103 nömrəsinə zəng edin.</li></ul>",
+    "content_en": "<p>Our specialist comes to your address at the agreed time, takes the sample and brings it to the laboratory. You can get your result online or at a branch.</p><h2>How it works</h2><ol><li>Fill in the form below or call our hotline.</li><li>Our operator confirms the tests, address, time and preparation with you.</li><li>The specialist arrives at the agreed time and takes the sample.</li><li>You check your result online when it is ready.</li></ol><h2>Area and hours</h2><p>The service area and visiting hours are confirmed by the operator when you apply, in line with our branches' working hours.</p><h2>Book in advance</h2><p>Please apply in advance so we can plan the visit. Morning slots are used for tests that require fasting.</p><h2>Price</h2><p>The price of home sampling depends on the address and the number of tests and is given when you apply.</p><h2>When the service is not available</h2><ul><li>For some tests the sample can only be taken at the laboratory; the operator will tell you if this applies.</li><li>In an emergency, call 103 instead of booking home sampling.</li></ul>",
+    "content_ru": "<p>Наш специалист приезжает по вашему адресу в согласованное время, берёт образец и доставляет его в лабораторию. Результат можно получить онлайн или в филиале.</p><h2>Как это работает</h2><ol><li>Заполните форму ниже или позвоните на горячую линию.</li><li>Оператор уточнит анализы, адрес, время и правила подготовки.</li><li>Специалист приезжает в согласованное время и берёт образец.</li><li>Когда результат готов, вы проверяете его онлайн.</li></ol><h2>Зона обслуживания и часы</h2><p>Зону обслуживания и часы выезда оператор уточняет при обращении в соответствии с графиком работы филиалов.</p><h2>Предварительная запись</h2><p>Оформите заявку заранее, чтобы мы могли запланировать выезд. Для анализов натощак выбираются утренние часы.</p><h2>Стоимость</h2><p>Стоимость выезда зависит от адреса и количества анализов и сообщается при обращении.</p><h2>Когда услуга недоступна</h2><ul><li>Для некоторых анализов образец можно взять только в лаборатории; оператор предупредит вас об этом.</li><li>В экстренной ситуации звоните 103, а не оформляйте выезд.</li></ul>",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "id": 6,
+    "template": "doctors",
+    "image": "uploads/seed/lab/lab-2.jpg",
+    "sort": 5,
+    "status": 1,
+    "title_az": "Həkimlər və laboratoriyalar üçün",
+    "title_en": "For doctors and laboratories",
+    "title_ru": "Для врачей и лабораторий",
+    "slug_az": "hekimler-ve-laboratoriyalar-ucun",
+    "slug_en": "for-doctors-and-laboratories",
+    "slug_ru": "dlya-vrachey-i-laboratoriy",
+    "excerpt_az": "Klinikalar, həkimlər və laboratoriyalar üçün istinad laboratoriyası xidmətləri, test kataloqu və nəticə portalı.",
+    "excerpt_en": "Reference laboratory services, test catalogue and results portal for clinics, doctors and laboratories.",
+    "excerpt_ru": "Услуги референс-лаборатории, каталог тестов и портал результатов для клиник, врачей и лабораторий.",
+    "content_az": "<p>İnci Laboratoriyaları digər laboratoriya və klinikalar üçün istinad laboratoriyası kimi geniş test bazası təqdim edir.</p><h2>Test kataloqu</h2><p>Hər test üçün nümunə növü, qabı, miqdarı, metod, nümunədən imtina meyarları və referens intervalları kataloqda göstərilir. Aşağıdakı axtarışdan istifadə edin.</p><h2>Tərəfdaşlığa qoşulma</h2><p>Klinika və laboratoriyalar müqavilə əsasında nümunə göndərə və nəticələri təşkilat portalı vasitəsilə ala bilər. Tərəfdaşlıq üçün aşağıdakı sorğu formasını doldurun.</p><h2>Laborator konsultasiya</h2><p>Testin seçilməsi, nümunənin hazırlanması və nəticənin şərhi ilə bağlı klinik suallar üçün laboratoriya mütəxəssislərimizlə əlaqə saxlayın. Pasiyentə aid tibbi məlumatı açıq formada göndərməyin; lazım olduqda təhlükəsiz kanal ayrıca razılaşdırılır.</p><h2>Daşıyıcılıq müayinəsi</h2><p>İrsi xəstəliklərin daşıyıcılığının laborator müayinəsi \"Tibbi genetika\" bölməsində təqdim olunur.</p>",
+    "content_en": "<p>İnci Laboratories offers a wide range of tests as a reference laboratory for other laboratories and clinics.</p><h2>Test catalogue</h2><p>For each test the catalogue lists sample type, container, volume, method, rejection criteria and reference ranges. Use the search below.</p><h2>Becoming a partner</h2><p>Clinics and laboratories can send samples under contract and receive results through the organisation portal. Fill in the request form below to discuss a partnership.</p><h2>Laboratory consultation</h2><p>For clinical questions on test selection, sample preparation and interpretation, contact our laboratory specialists. Do not send patient medical data through an open form; a secure channel is agreed separately where needed.</p><h2>Carrier testing</h2><p>Laboratory testing for carrier status of inherited conditions is provided under \"Medical genetics\".</p>",
+    "content_ru": "<p>Лаборатории İnci предлагают широкий спектр тестов как референс-лаборатория для других лабораторий и клиник.</p><h2>Каталог тестов</h2><p>Для каждого теста в каталоге указаны вид образца, контейнер, объём, метод, критерии отказа и референсные интервалы. Воспользуйтесь поиском ниже.</p><h2>Партнёрство</h2><p>Клиники и лаборатории могут отправлять образцы по договору и получать результаты через портал для организаций. Для обсуждения партнёрства заполните форму запроса ниже.</p><h2>Лабораторная консультация</h2><p>По клиническим вопросам выбора теста, подготовки образца и интерпретации результатов свяжитесь с нашими специалистами. Не отправляйте медицинские данные пациентов через открытую форму; при необходимости защищённый канал согласуется отдельно.</p><h2>Исследование носительства</h2><p>Лабораторное исследование носительства наследственных заболеваний проводится в разделе «Медицинская генетика».</p>",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "services": [
    {
     "icon": "flask",
     "image": "uploads/seed/svc/svc-biokimya.jpg",
+    "catalog_query": "",
     "sort": 1,
     "status": 1,
     "title_az": "Tibbi biokimya",
@@ -96,19 +139,20 @@
     "slug_az": "tibbi-biokimya",
     "slug_en": "medical-biochemistry",
     "slug_ru": "meditsinskaya-biokhimiya",
-    "excerpt_az": "Qan və digər bioloji mayelərdə qlükoza, lipidlər, fermentlər, qaraciyər və böyrək göstəriciləri kimi biokimyəvi parametrlərin təyini.",
-    "excerpt_en": "Measurement of biochemical markers in blood and other body fluids, such as glucose, lipids, enzymes, and liver and kidney function.",
-    "excerpt_ru": "Определение биохимических показателей в крови и других биологических жидкостях: глюкоза, липиды, ферменты, печёночные и почечные показатели.",
-    "content_az": "<p>Qan və digər bioloji mayelərdə qlükoza, lipidlər, fermentlər, qaraciyər və böyrək göstəriciləri kimi biokimyəvi parametrlərin təyini.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Measurement of biochemical markers in blood and other body fluids, such as glucose, lipids, enzymes, and liver and kidney function.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Определение биохимических показателей в крови и других биологических жидкостях: глюкоза, липиды, ферменты, печёночные и почечные показатели.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "Qan, sidik və digər bioloji mayelərdə maddələr mübadiləsini və orqanların işini əks etdirən göstəricilərin təyini.",
+    "excerpt_en": "Measuring markers of metabolism and organ function in blood, urine and other body fluids.",
+    "excerpt_ru": "Определение показателей обмена веществ и работы органов в крови, моче и других биологических жидкостях.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Biokimyəvi analizlər qaraciyər, böyrək, mədəaltı vəzi və ürək-damar sisteminin vəziyyəti, karbohidrat və yağ mübadiləsi, mineral və vitamin balansı haqqında məlumat verir. Nəticələr həkimə diaqnozu dəqiqləşdirməyə və müalicənin təsirini izləməyə kömək edir.</p><h2>Əsas analizlər</h2><h3>Karbohidrat mübadiləsi</h3><ul><li><a href=\"{{BASE}}/analizler?q=ql%C3%BCkoza\">Qlükoza</a></li><li><a href=\"{{BASE}}/analizler?q=HbA1c\">HbA1c (qlikozilləşmiş hemoqlobin)</a></li></ul><h3>Lipid profili</h3><ul><li><a href=\"{{BASE}}/analizler?q=xolesterol\">Ümumi xolesterol</a></li><li><a href=\"{{BASE}}/analizler?q=LDL%20xolesterol\">LDL xolesterol</a></li><li><a href=\"{{BASE}}/analizler?q=HDL\">HDL xolesterol</a></li><li><a href=\"{{BASE}}/analizler?q=triqliserid\">Triqliseridlər</a></li></ul><h3>Qaraciyər və böyrək göstəriciləri</h3><ul><li><a href=\"{{BASE}}/analizler?q=ALT\">ALT</a></li><li><a href=\"{{BASE}}/analizler?q=AST\">AST</a></li><li><a href=\"{{BASE}}/analizler?q=GGT\">GGT</a></li><li><a href=\"{{BASE}}/analizler?q=bilirubin\">Bilirubin</a></li><li><a href=\"{{BASE}}/analizler?q=kreatinin\">Kreatinin</a></li><li><a href=\"{{BASE}}/analizler?q=urea\">Urea nitrogeni</a></li></ul><h3>Minerallar və vitaminlər</h3><ul><li><a href=\"{{BASE}}/analizler?q=d%C9%99mir\">Dəmir</a></li><li><a href=\"{{BASE}}/analizler?q=ferritin\">Ferritin</a></li><li><a href=\"{{BASE}}/analizler?q=vitamin%20D\">D vitamini</a></li><li><a href=\"{{BASE}}/analizler?q=B12\">B12 vitamini</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Əksər biokimyəvi analizlər üçün nümunə səhər, 8-12 saatlıq aclıqdan sonra verilir. Su içmək olar.</li><li>Hər analizin hazırlıq qaydası onun kartında göstərilir; qəbul etdiyiniz dərmanları nümunə verərkən bildirin.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>Biochemistry tests show how the liver, kidneys, pancreas and cardiovascular system are working, and give information on carbohydrate and fat metabolism and mineral and vitamin balance. Results help your doctor confirm a diagnosis and monitor treatment.</p><h2>Key tests</h2><h3>Carbohydrate metabolism</h3><ul><li><a href=\"{{BASE}}/en/tests?q=ql%C3%BCkoza\">Glucose</a></li><li><a href=\"{{BASE}}/en/tests?q=HbA1c\">HbA1c (glycated haemoglobin)</a></li></ul><h3>Lipid profile</h3><ul><li><a href=\"{{BASE}}/en/tests?q=xolesterol\">Total cholesterol</a></li><li><a href=\"{{BASE}}/en/tests?q=LDL%20xolesterol\">LDL cholesterol</a></li><li><a href=\"{{BASE}}/en/tests?q=HDL\">HDL cholesterol</a></li><li><a href=\"{{BASE}}/en/tests?q=triqliserid\">Triglycerides</a></li></ul><h3>Liver and kidney markers</h3><ul><li><a href=\"{{BASE}}/en/tests?q=ALT\">ALT</a></li><li><a href=\"{{BASE}}/en/tests?q=AST\">AST</a></li><li><a href=\"{{BASE}}/en/tests?q=GGT\">GGT</a></li><li><a href=\"{{BASE}}/en/tests?q=bilirubin\">Bilirubin</a></li><li><a href=\"{{BASE}}/en/tests?q=kreatinin\">Creatinine</a></li><li><a href=\"{{BASE}}/en/tests?q=urea\">Urea nitrogen</a></li></ul><h3>Minerals and vitamins</h3><ul><li><a href=\"{{BASE}}/en/tests?q=d%C9%99mir\">Iron</a></li><li><a href=\"{{BASE}}/en/tests?q=ferritin\">Ferritin</a></li><li><a href=\"{{BASE}}/en/tests?q=vitamin%20D\">Vitamin D</a></li><li><a href=\"{{BASE}}/en/tests?q=B12\">Vitamin B12</a></li></ul><h2>Good to know</h2><ul><li>For most biochemistry tests the sample is taken in the morning after 8 to 12 hours of fasting. You may drink water.</li><li>Preparation for each test is shown on its card; tell us about any medicines you take when giving the sample.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Биохимические анализы показывают состояние печени, почек, поджелудочной железы и сердечно-сосудистой системы, углеводный и жировой обмен, баланс минералов и витаминов. Результаты помогают врачу уточнить диагноз и следить за лечением.</p><h2>Основные анализы</h2><h3>Углеводный обмен</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=ql%C3%BCkoza\">Глюкоза</a></li><li><a href=\"{{BASE}}/ru/analizy?q=HbA1c\">HbA1c (гликированный гемоглобин)</a></li></ul><h3>Липидный профиль</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=xolesterol\">Общий холестерин</a></li><li><a href=\"{{BASE}}/ru/analizy?q=LDL%20xolesterol\">Холестерин ЛПНП</a></li><li><a href=\"{{BASE}}/ru/analizy?q=HDL\">Холестерин ЛПВП</a></li><li><a href=\"{{BASE}}/ru/analizy?q=triqliserid\">Триглицериды</a></li></ul><h3>Показатели печени и почек</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=ALT\">АЛТ</a></li><li><a href=\"{{BASE}}/ru/analizy?q=AST\">АСТ</a></li><li><a href=\"{{BASE}}/ru/analizy?q=GGT\">ГГТ</a></li><li><a href=\"{{BASE}}/ru/analizy?q=bilirubin\">Билирубин</a></li><li><a href=\"{{BASE}}/ru/analizy?q=kreatinin\">Креатинин</a></li><li><a href=\"{{BASE}}/ru/analizy?q=urea\">Азот мочевины</a></li></ul><h3>Минералы и витамины</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=d%C9%99mir\">Железо</a></li><li><a href=\"{{BASE}}/ru/analizy?q=ferritin\">Ферритин</a></li><li><a href=\"{{BASE}}/ru/analizy?q=vitamin%20D\">Витамин D</a></li><li><a href=\"{{BASE}}/ru/analizy?q=B12\">Витамин B12</a></li></ul><h2>Важно знать</h2><ul><li>Для большинства биохимических анализов образец сдают утром натощак, через 8-12 часов после еды. Воду пить можно.</li><li>Подготовка к каждому анализу указана в его карточке; сообщите о принимаемых лекарствах при сдаче образца.</li></ul>",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "shield",
     "image": "uploads/seed/svc/svc-immunologiya.jpg",
+    "catalog_query": "immunoqlobulin",
     "sort": 2,
     "status": 1,
     "title_az": "İmmunologiya",
@@ -117,19 +161,20 @@
     "slug_az": "i-mmunologiya",
     "slug_en": "immunology",
     "slug_ru": "immunologiya",
-    "excerpt_az": "İmmun sistemin vəziyyətinin, autoimmun xəstəliklərin və infeksiyalara qarşı antitellərin müayinəsi.",
-    "excerpt_en": "Testing of immune status, autoimmune diseases and antibodies to infections.",
-    "excerpt_ru": "Исследование состояния иммунной системы, аутоиммунных заболеваний и антител к инфекциям.",
-    "content_az": "<p>İmmun sistemin vəziyyətinin, autoimmun xəstəliklərin və infeksiyalara qarşı antitellərin müayinəsi.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Testing of immune status, autoimmune diseases and antibodies to infections.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Исследование состояния иммунной системы, аутоиммунных заболеваний и антител к инфекциям.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "İmmun sistemin vəziyyətinin, autoimmun xəstəliklərin və infeksiyalara qarşı anticisimlərin müayinəsi.",
+    "excerpt_en": "Testing immune status, autoimmune conditions and antibodies to infections.",
+    "excerpt_ru": "Исследование иммунного статуса, аутоиммунных заболеваний и антител к инфекциям.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>İmmunoloji müayinələr orqanizmin müdafiə sisteminin necə işlədiyini göstərir. Bu bölmədə üç qrup müayinə aparılır: autoanticisimlər (orqanizmin öz toxumalarına qarşı yaranan anticisimlər), immunoqlobulinlər (anticisim siniflərinin miqdarı) və infeksiyalara qarşı anticisimləri və antigenləri təyin edən seroloji müayinələr.</p><h2>Əsas analizlər</h2><h3>Autoanticisimlər</h3><ul><li><a href=\"{{BASE}}/analizler?q=ANA\">ANA (antinuklear anticisim)</a></li><li><a href=\"{{BASE}}/analizler?q=anti-CCP\">Anti-CCP</a></li><li><a href=\"{{BASE}}/analizler?q=ENA\">ENA paneli</a></li><li><a href=\"{{BASE}}/analizler?q=transql%C3%BCtaminaza\">Toxuma transqlütaminaza anticisimi IgA</a></li></ul><h3>İmmunoqlobulinlər</h3><ul><li><a href=\"{{BASE}}/analizler?q=IgA\">İmmunoqlobulin A (IgA)</a></li><li><a href=\"{{BASE}}/analizler?q=IgG\">İmmunoqlobulin G (IgG)</a></li><li><a href=\"{{BASE}}/analizler?q=IgM\">İmmunoqlobulin M (IgM)</a></li><li><a href=\"{{BASE}}/analizler?q=IgE\">Ümumi IgE</a></li></ul><h3>Seroloji müayinələr</h3><ul><li><a href=\"{{BASE}}/analizler?q=HBsAg\">HBsAg (hepatit B səthi antigeni)</a></li><li><a href=\"{{BASE}}/analizler?q=anti-HCV\">Anti-HCV</a></li><li><a href=\"{{BASE}}/analizler?q=rubella\">Rubella anticisimləri</a></li><li><a href=\"{{BASE}}/analizler?q=toksoplazma%20anticisiml%C9%99ri\">Toksoplazma anticisimləri</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Anticisimin aşkarlanması həmişə aktiv xəstəlik demək deyil. Nəticə şikayətlər və digər müayinələrlə birlikdə həkim tərəfindən qiymətləndirilir.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>Immunology tests show how the body's defence system is working. We carry out three groups of tests: autoantibodies (antibodies against the body's own tissues), immunoglobulins (levels of antibody classes) and serology tests that detect antibodies and antigens related to infections.</p><h2>Key tests</h2><h3>Autoantibodies</h3><ul><li><a href=\"{{BASE}}/en/tests?q=ANA\">ANA (antinuclear antibody)</a></li><li><a href=\"{{BASE}}/en/tests?q=anti-CCP\">Anti-CCP</a></li><li><a href=\"{{BASE}}/en/tests?q=ENA\">ENA panel</a></li><li><a href=\"{{BASE}}/en/tests?q=transql%C3%BCtaminaza\">Tissue transglutaminase antibody IgA</a></li></ul><h3>Immunoglobulins</h3><ul><li><a href=\"{{BASE}}/en/tests?q=IgA\">Immunoglobulin A (IgA)</a></li><li><a href=\"{{BASE}}/en/tests?q=IgG\">Immunoglobulin G (IgG)</a></li><li><a href=\"{{BASE}}/en/tests?q=IgM\">Immunoglobulin M (IgM)</a></li><li><a href=\"{{BASE}}/en/tests?q=IgE\">Total IgE</a></li></ul><h3>Serology</h3><ul><li><a href=\"{{BASE}}/en/tests?q=HBsAg\">HBsAg (hepatitis B surface antigen)</a></li><li><a href=\"{{BASE}}/en/tests?q=anti-HCV\">Anti-HCV</a></li><li><a href=\"{{BASE}}/en/tests?q=rubella\">Rubella antibodies</a></li><li><a href=\"{{BASE}}/en/tests?q=toksoplazma%20anticisiml%C9%99ri\">Toxoplasma antibodies</a></li></ul><h2>Good to know</h2><ul><li>A positive antibody result does not always mean active disease. Your doctor interprets the result together with your symptoms and other tests.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Иммунологические исследования показывают, как работает защитная система организма. Мы проводим три группы исследований: аутоантитела (антитела к собственным тканям организма), иммуноглобулины (уровень классов антител) и серологические исследования, выявляющие антитела и антигены, связанные с инфекциями.</p><h2>Основные анализы</h2><h3>Аутоантитела</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=ANA\">ANA (антинуклеарные антитела)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=anti-CCP\">Анти-CCP</a></li><li><a href=\"{{BASE}}/ru/analizy?q=ENA\">Панель ENA</a></li><li><a href=\"{{BASE}}/ru/analizy?q=transql%C3%BCtaminaza\">Антитела к тканевой трансглутаминазе IgA</a></li></ul><h3>Иммуноглобулины</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=IgA\">Иммуноглобулин A (IgA)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=IgG\">Иммуноглобулин G (IgG)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=IgM\">Иммуноглобулин M (IgM)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=IgE\">Общий IgE</a></li></ul><h3>Серологические исследования</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=HBsAg\">HBsAg (поверхностный антиген гепатита B)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=anti-HCV\">Анти-HCV</a></li><li><a href=\"{{BASE}}/ru/analizy?q=rubella\">Антитела к краснухе</a></li><li><a href=\"{{BASE}}/ru/analizy?q=toksoplazma%20anticisiml%C9%99ri\">Антитела к токсоплазме</a></li></ul><h2>Важно знать</h2><ul><li>Обнаружение антител не всегда означает активное заболевание. Врач оценивает результат вместе с жалобами и другими исследованиями.</li></ul>",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "microscope",
     "image": "uploads/seed/svc/svc-patologiya.webp",
+    "catalog_query": "",
     "sort": 3,
     "status": 1,
     "title_az": "Patologiya",
@@ -138,19 +183,20 @@
     "slug_az": "patologiya",
     "slug_en": "pathology",
     "slug_ru": "patologiya",
-    "excerpt_az": "Toxuma və hüceyrə nümunələrinin histoloji və sitoloji müayinəsi ilə dəqiq diaqnoz.",
-    "excerpt_en": "Accurate diagnosis through histological and cytological examination of tissue and cell samples.",
-    "excerpt_ru": "Точный диагноз на основе гистологического и цитологического исследования тканей и клеток.",
-    "content_az": "<p>Toxuma və hüceyrə nümunələrinin histoloji və sitoloji müayinəsi ilə dəqiq diaqnoz.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Accurate diagnosis through histological and cytological examination of tissue and cell samples.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Точный диагноз на основе гистологического и цитологического исследования тканей и клеток.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "Toxuma nümunələrinin histoloji və hüceyrə nümunələrinin sitoloji müayinəsi.",
+    "excerpt_en": "Histology of tissue samples and cytology of cell samples.",
+    "excerpt_ru": "Гистологическое исследование тканей и цитологическое исследование клеточного материала.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Patoloji müayinə həkimin göndərişi ilə götürülmüş materialın mikroskop altında öyrənilməsidir. Nəticə patoloq həkim tərəfindən hazırlanır və müalicə edən həkimə diaqnozun dəqiqləşdirilməsində kömək edir.</p><h2>Əsas analizlər</h2><h3>Histoloji müayinə</h3><p>Biopsiya və əməliyyat zamanı götürülmüş toxuma nümunələrinin mikroskopik müayinəsi.</p><h3>Sitoloji müayinə</h3><p>Yaxmalarda, punksiya materialında və bioloji mayelərdə hüceyrələrin müayinəsi.</p><h2>Bilməli olduqlarınız</h2><ul><li>Material həkimin göndərişi ilə və göndəriş vərəqəsi doldurulmuş halda təhvil verilir.</li><li>Materialın qəbul yeri, qabı və daşınma şərtlərini əvvəlcədən qaynar xətt vasitəsilə dəqiqləşdirin.</li><li>Həkimlər klinik suallar üçün \"Həkimlər və laboratoriyalar üçün\" səhifəsindəki əlaqə kanalından istifadə edə bilər.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>A pathology examination is the microscopic study of material taken on a doctor's referral. The report is prepared by a pathologist and helps the treating doctor confirm the diagnosis.</p><h2>Key tests</h2><h3>Histology</h3><p>Microscopic examination of tissue samples taken by biopsy or during surgery.</p><h3>Cytology</h3><p>Examination of cells in smears, fine needle aspirates and body fluids.</p><h2>Good to know</h2><ul><li>Material is accepted with a doctor's referral and a completed request form.</li><li>Please check the drop-off point, container and transport conditions with our hotline in advance.</li><li>Doctors can use the contact channel on the \"For doctors and laboratories\" page for clinical questions.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Патологическое исследование это изучение под микроскопом материала, взятого по направлению врача. Заключение готовит врач-патолог, оно помогает лечащему врачу уточнить диагноз.</p><h2>Основные анализы</h2><h3>Гистологическое исследование</h3><p>Микроскопическое исследование тканей, взятых при биопсии или операции.</p><h3>Цитологическое исследование</h3><p>Исследование клеток в мазках, пунктатах и биологических жидкостях.</p><h2>Важно знать</h2><ul><li>Материал принимается по направлению врача с заполненным бланком направления.</li><li>Место приёма, контейнер и условия доставки уточните заранее по горячей линии.</li><li>Врачи могут задать клинические вопросы через канал связи на странице «Для врачей и лабораторий».</li></ul>",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "droplet",
     "image": "uploads/seed/svc/svc-hematologiya.jpg",
+    "catalog_query": "tam qan",
     "sort": 4,
     "status": 1,
     "title_az": "Hematologiya və hemostaz",
@@ -159,19 +205,20 @@
     "slug_az": "hematologiya-ve-hemostaz",
     "slug_en": "haematology-and-haemostasis",
     "slug_ru": "gematologiya-i-gemostaz",
-    "excerpt_az": "Ümumi qan analizi, qan hüceyrələrinin morfologiyası və qanın laxtalanma sisteminin qiymətləndirilməsi.",
-    "excerpt_en": "Complete blood count, blood cell morphology and assessment of blood clotting.",
-    "excerpt_ru": "Общий анализ крови, морфология клеток крови и оценка системы свёртывания.",
-    "content_az": "<p>Ümumi qan analizi, qan hüceyrələrinin morfologiyası və qanın laxtalanma sisteminin qiymətləndirilməsi.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Complete blood count, blood cell morphology and assessment of blood clotting.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Общий анализ крови, морфология клеток крови и оценка системы свёртывания.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "Ümumi qan müayinələri və qanın laxtalanma sisteminin qiymətləndirilməsi.",
+    "excerpt_en": "Blood counts and assessment of the blood clotting system.",
+    "excerpt_ru": "Общие исследования крови и оценка системы свёртывания.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Hematoloji müayinələr qan hüceyrələrinin sayını və xüsusiyyətlərini, hemostaz müayinələri isə qanın laxtalanma qabiliyyətini qiymətləndirir. Bu analizlər anemiya, iltihab, qanaxma və tromboz meylinin araşdırılmasında, həmçinin qanı durulaşdıran müalicənin izlənməsində istifadə olunur.</p><h2>Əsas analizlər</h2><h3>Ümumi qan müayinələri</h3><ul><li><a href=\"{{BASE}}/analizler?q=tam%20qan%20say%C4%B1lmas%C4%B1\">Tam qan sayılması (hemoqram)</a></li><li><a href=\"{{BASE}}/analizler?q=hemoqlobin\">Hemoqlobin</a></li><li><a href=\"{{BASE}}/analizler?q=retikulosit\">Retikulosit sayı</a></li><li><a href=\"{{BASE}}/analizler?q=E%C3%87S\">Eritrositlərin çökmə sürəti (EÇS)</a></li></ul><h3>Laxtalanma (hemostaz) müayinələri</h3><ul><li><a href=\"{{BASE}}/analizler?q=protrombin%20zaman%C4%B1\">Protrombin zamanı (INR ilə)</a></li><li><a href=\"{{BASE}}/analizler?q=APTT\">aPTT</a></li><li><a href=\"{{BASE}}/analizler?q=fibrinogen\">Fibrinogen</a></li><li><a href=\"{{BASE}}/analizler?q=D-dimer\">D-dimer</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Qanı durulaşdıran və ya digər dərmanlar qəbul edirsinizsə, bunu nümunə verərkən bildirin.</li><li>Dərmanı həkiminizlə məsləhətləşmədən dayandırmayın və dozasını dəyişməyin.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>Haematology tests assess the number and features of blood cells, while haemostasis tests assess how well the blood clots. They are used to investigate anaemia, inflammation, bleeding and clotting tendencies, and to monitor anticoagulant treatment.</p><h2>Key tests</h2><h3>Blood counts</h3><ul><li><a href=\"{{BASE}}/en/tests?q=tam%20qan%20say%C4%B1lmas%C4%B1\">Complete blood count</a></li><li><a href=\"{{BASE}}/en/tests?q=hemoqlobin\">Haemoglobin</a></li><li><a href=\"{{BASE}}/en/tests?q=retikulosit\">Reticulocyte count</a></li><li><a href=\"{{BASE}}/en/tests?q=E%C3%87S\">Erythrocyte sedimentation rate (ESR)</a></li></ul><h3>Clotting (haemostasis) tests</h3><ul><li><a href=\"{{BASE}}/en/tests?q=protrombin%20zaman%C4%B1\">Prothrombin time (with INR)</a></li><li><a href=\"{{BASE}}/en/tests?q=APTT\">aPTT</a></li><li><a href=\"{{BASE}}/en/tests?q=fibrinogen\">Fibrinogen</a></li><li><a href=\"{{BASE}}/en/tests?q=D-dimer\">D-dimer</a></li></ul><h2>Good to know</h2><ul><li>Tell us if you take anticoagulants or other medicines when you give the sample.</li><li>Do not stop a medicine or change its dose without talking to your doctor.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Гематологические исследования оценивают количество и свойства клеток крови, а исследования гемостаза способность крови свёртываться. Они применяются при обследовании анемии, воспаления, кровоточивости и склонности к тромбозам, а также для контроля антикоагулянтной терапии.</p><h2>Основные анализы</h2><h3>Общие исследования крови</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=tam%20qan%20say%C4%B1lmas%C4%B1\">Общий анализ крови (гемограмма)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=hemoqlobin\">Гемоглобин</a></li><li><a href=\"{{BASE}}/ru/analizy?q=retikulosit\">Ретикулоциты</a></li><li><a href=\"{{BASE}}/ru/analizy?q=E%C3%87S\">СОЭ</a></li></ul><h3>Исследования свёртывания (гемостаз)</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=protrombin%20zaman%C4%B1\">Протромбиновое время (с МНО)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=APTT\">АЧТВ</a></li><li><a href=\"{{BASE}}/ru/analizy?q=fibrinogen\">Фибриноген</a></li><li><a href=\"{{BASE}}/ru/analizy?q=D-dimer\">D-димер</a></li></ul><h2>Важно знать</h2><ul><li>Если вы принимаете антикоагулянты или другие лекарства, сообщите об этом при сдаче образца.</li><li>Не прекращайте приём лекарства и не меняйте дозу без консультации с врачом.</li></ul>",
     "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "ribbon",
     "image": "uploads/seed/svc/svc-onkomarker.jpg",
+    "catalog_query": "kanser antigen",
     "sort": 5,
     "status": 1,
     "title_az": "Onkomarkerlər",
@@ -180,19 +227,20 @@
     "slug_az": "onkomarkerler",
     "slug_en": "tumour-markers",
     "slug_ru": "onkomarkery",
-    "excerpt_az": "Şiş markerlərinin təyini ilə onkoloji xəstəliklərin erkən aşkarlanması və müalicənin izlənməsi.",
-    "excerpt_en": "Early detection of cancer and treatment monitoring through tumour markers.",
-    "excerpt_ru": "Раннее выявление онкологических заболеваний и контроль лечения по онкомаркерам.",
-    "content_az": "<p>Şiş markerlərinin təyini ilə onkoloji xəstəliklərin erkən aşkarlanması və müalicənin izlənməsi.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Early detection of cancer and treatment monitoring through tumour markers.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Раннее выявление онкологических заболеваний и контроль лечения по онкомаркерам.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "Şiş markerlərinin təyini: əsasən diaqnozu qoyulmuş xəstəliyin müalicəsinin və gedişinin izlənməsi üçün.",
+    "excerpt_en": "Tumour marker tests, mainly used to monitor treatment and the course of a diagnosed disease.",
+    "excerpt_ru": "Определение онкомаркеров, в основном для контроля лечения и течения установленного заболевания.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Onkomarkerlər qanda ölçülən müəyyən zülallardır. Onlar həkimin göstərişi ilə, əsasən diaqnozu qoyulmuş xəstəliyin müalicəyə cavabının və təkrarlanma ehtimalının izlənməsində, bəzi hallarda isə digər müayinələrlə birlikdə diaqnostik araşdırmada istifadə olunur.</p><h2>Əsas analizlər</h2><h3>Əsas onkomarkerlər</h3><ul><li><a href=\"{{BASE}}/analizler?q=PSA\">PSA (prostat-spesifik antigen)</a></li><li><a href=\"{{BASE}}/analizler?q=CEA\">CEA</a></li><li><a href=\"{{BASE}}/analizler?q=CA%20125\">CA 125</a></li><li><a href=\"{{BASE}}/analizler?q=CA%2015-3\">CA 15-3</a></li><li><a href=\"{{BASE}}/analizler?q=CA%2019-9\">CA 19-9</a></li><li><a href=\"{{BASE}}/analizler?q=AFP\">AFP (alfa-fetoprotein)</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Onkomarkerin yüksək olması xərçəng diaqnozu deyil, normal olması isə xəstəliyi istisna etmir: səviyyə iltihab və digər səbəblərdən də dəyişə bilər.</li><li>Bu testlər həkimin göstərişi ilə aparılır və nəticə klinik müayinə ilə birlikdə qiymətləndirilir.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>Tumour markers are certain proteins measured in the blood. They are requested by a doctor, mainly to follow the response to treatment and possible recurrence of a diagnosed disease, and in some cases as part of a wider diagnostic work-up.</p><h2>Key tests</h2><h3>Common tumour markers</h3><ul><li><a href=\"{{BASE}}/en/tests?q=PSA\">PSA (prostate-specific antigen)</a></li><li><a href=\"{{BASE}}/en/tests?q=CEA\">CEA</a></li><li><a href=\"{{BASE}}/en/tests?q=CA%20125\">CA 125</a></li><li><a href=\"{{BASE}}/en/tests?q=CA%2015-3\">CA 15-3</a></li><li><a href=\"{{BASE}}/en/tests?q=CA%2019-9\">CA 19-9</a></li><li><a href=\"{{BASE}}/en/tests?q=AFP\">AFP (alpha-fetoprotein)</a></li></ul><h2>Good to know</h2><ul><li>A raised tumour marker is not a cancer diagnosis, and a normal result does not rule out disease: levels can also change because of inflammation and other causes.</li><li>These tests are requested by a doctor and the result is assessed together with a clinical examination.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Онкомаркеры это определённые белки, измеряемые в крови. Их назначает врач, в основном для контроля ответа на лечение и возможного рецидива установленного заболевания, а в ряде случаев в составе более широкого обследования.</p><h2>Основные анализы</h2><h3>Основные онкомаркеры</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=PSA\">ПСА (простатспецифический антиген)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=CEA\">РЭА (CEA)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=CA%20125\">CA 125</a></li><li><a href=\"{{BASE}}/ru/analizy?q=CA%2015-3\">CA 15-3</a></li><li><a href=\"{{BASE}}/ru/analizy?q=CA%2019-9\">CA 19-9</a></li><li><a href=\"{{BASE}}/ru/analizy?q=AFP\">АФП (альфа-фетопротеин)</a></li></ul><h2>Важно знать</h2><ul><li>Повышенный онкомаркер не является диагнозом рака, а нормальный результат не исключает заболевание: уровень может меняться и при воспалении, и по другим причинам.</li><li>Эти анализы назначает врач, результат оценивается вместе с клиническим обследованием.</li></ul>",
     "id": 5,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "allergy",
     "image": "uploads/seed/svc/svc-allerqologiya.jpg",
+    "catalog_query": "IgE",
     "sort": 6,
     "status": 1,
     "title_az": "Allerqologiya",
@@ -201,19 +249,20 @@
     "slug_az": "allerqologiya",
     "slug_en": "allergology",
     "slug_ru": "allergologiya",
-    "excerpt_az": "Qida, tozcuq, ev tozu və digər allergenlərə qarşı həssaslığın laborator təyini.",
-    "excerpt_en": "Laboratory testing for sensitivity to food, pollen, house dust and other allergens.",
-    "excerpt_ru": "Лабораторное определение чувствительности к пищевым, пыльцевым, бытовым и другим аллергенам.",
-    "content_az": "<p>Qida, tozcuq, ev tozu və digər allergenlərə qarşı həssaslığın laborator təyini.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Laboratory testing for sensitivity to food, pollen, house dust and other allergens.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Лабораторное определение чувствительности к пищевым, пыльцевым, бытовым и другим аллергенам.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "Qida, tozcuq, ev tozu və digər allergenlərə qarşı həssaslığın qanda IgE anticisimləri ilə təyini.",
+    "excerpt_en": "Testing sensitivity to food, pollen, house dust and other allergens through IgE antibodies in the blood.",
+    "excerpt_ru": "Определение чувствительности к пищевым, пыльцевым, бытовым и другим аллергенам по IgE-антителам в крови.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Allerqoloji müayinələrdə qanda ümumi IgE və konkret allergenlərə qarşı spesifik IgE anticisimləri ölçülür. Bu, şikayətlərə səbəb ola biləcək allergenləri müəyyənləşdirməyə kömək edir.</p><h2>Əsas analizlər</h2><h3>Allergiya testləri</h3><ul><li><a href=\"{{BASE}}/analizler?q=IgE\">Ümumi IgE</a></li><li><a href=\"{{BASE}}/analizler?q=spesifik%20IgE\">Spesifik IgE</a></li><li><a href=\"{{BASE}}/analizler?q=inhalyasion%20allergen\">İnhalyasion allergenlər paneli</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Spesifik IgE-nin aşkarlanması həmin allergenə həssaslığı göstərir, lakin təkbaşına klinik allergiya diaqnozu deyil. Nəticəni şikayətlərinizlə birlikdə həkim (allerqoloq) qiymətləndirir.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>Allergy tests measure total IgE and specific IgE antibodies to particular allergens in the blood. This helps identify allergens that may be causing symptoms.</p><h2>Key tests</h2><h3>Allergy tests</h3><ul><li><a href=\"{{BASE}}/en/tests?q=IgE\">Total IgE</a></li><li><a href=\"{{BASE}}/en/tests?q=spesifik%20IgE\">Specific IgE</a></li><li><a href=\"{{BASE}}/en/tests?q=inhalyasion%20allergen\">Inhalant allergen panel</a></li></ul><h2>Good to know</h2><ul><li>A positive specific IgE shows sensitisation to that allergen, but on its own it is not a clinical diagnosis of allergy. A doctor (allergist) interprets the result together with your symptoms.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>При аллергологических исследованиях в крови измеряют общий IgE и специфические IgE-антитела к конкретным аллергенам. Это помогает выявить аллергены, которые могут вызывать жалобы.</p><h2>Основные анализы</h2><h3>Аллергологические тесты</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=IgE\">Общий IgE</a></li><li><a href=\"{{BASE}}/ru/analizy?q=spesifik%20IgE\">Специфический IgE</a></li><li><a href=\"{{BASE}}/ru/analizy?q=inhalyasion%20allergen\">Панель ингаляционных аллергенов</a></li></ul><h2>Важно знать</h2><ul><li>Выявление специфического IgE говорит о сенсибилизации к аллергену, но само по себе не является клиническим диагнозом аллергии. Результат вместе с жалобами оценивает врач-аллерголог.</li></ul>",
     "id": 6,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "pill",
     "image": "uploads/seed/lab/lab-2.jpg",
+    "catalog_query": "",
     "sort": 7,
     "status": 1,
     "title_az": "Toksikologiya və dərman monitorinqi",
@@ -222,40 +271,42 @@
     "slug_az": "toksikologiya-ve-derman-monitorinqi",
     "slug_en": "toxicology-and-drug-monitoring",
     "slug_ru": "toksikologiya-i-lekarstvennyy-monitoring",
-    "excerpt_az": "Qanda dərman səviyyələrinin izlənməsi və toksik maddələrin təyini ilə təhlükəsiz müalicə.",
-    "excerpt_en": "Safer treatment by monitoring drug levels in the blood and detecting toxic substances.",
-    "excerpt_ru": "Безопасное лечение благодаря контролю уровня препаратов в крови и выявлению токсичных веществ.",
-    "content_az": "<p>Qanda dərman səviyyələrinin izlənməsi və toksik maddələrin təyini ilə təhlükəsiz müalicə.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Safer treatment by monitoring drug levels in the blood and detecting toxic substances.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Безопасное лечение благодаря контролю уровня препаратов в крови и выявлению токсичных веществ.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "İki ayrı xidmət: müalicə zamanı qanda dərman səviyyəsinin izlənməsi və toksik maddələrin təyini.",
+    "excerpt_en": "Two separate services: monitoring drug levels during treatment and testing for toxic substances.",
+    "excerpt_ru": "Две отдельные услуги: контроль уровня лекарств во время лечения и определение токсичных веществ.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p><b>Terapevtik dərman monitorinqi</b> müalicə alan pasiyentin qanında dərmanın səviyyəsini ölçür ki, həkim dozanın effektiv və təhlükəsiz olub-olmadığını qiymətləndirsin. <b>Toksikologiya</b> isə ağır metallar kimi orqanizmə zərərli maddələrin təyinidir.</p><h2>Əsas analizlər</h2><h3>Terapevtik dərman monitorinqi</h3><ul><li><a href=\"{{BASE}}/analizler?q=diqoksin\">Diqoksin</a></li><li><a href=\"{{BASE}}/analizler?q=valproy\">Valproy turşusu</a></li><li><a href=\"{{BASE}}/analizler?q=litium\">Litium</a></li><li><a href=\"{{BASE}}/analizler?q=fenobarbital\">Fenobarbital</a></li></ul><h3>Toksikologiya</h3><ul><li><a href=\"{{BASE}}/analizler?q=qur%C4%9Fu%C5%9Fun\">Qurğuşun</a></li><li><a href=\"{{BASE}}/analizler?q=civ%C9%99\">Civə</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Dərman monitorinqində nümunənin vaxtı (növbəti dozadan əvvəl və ya sonra) nəticəyə təsir edir; vaxtı həkiminizlə dəqiqləşdirin.</li><li>Dərmanın dozasını özbaşına dəyişməyin.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p><b>Therapeutic drug monitoring</b> measures the level of a medicine in the blood of a patient on treatment, so the doctor can check that the dose is effective and safe. <b>Toxicology</b> tests detect substances harmful to the body, such as heavy metals.</p><h2>Key tests</h2><h3>Therapeutic drug monitoring</h3><ul><li><a href=\"{{BASE}}/en/tests?q=diqoksin\">Digoxin</a></li><li><a href=\"{{BASE}}/en/tests?q=valproy\">Valproic acid</a></li><li><a href=\"{{BASE}}/en/tests?q=litium\">Lithium</a></li><li><a href=\"{{BASE}}/en/tests?q=fenobarbital\">Phenobarbital</a></li></ul><h3>Toxicology</h3><ul><li><a href=\"{{BASE}}/en/tests?q=qur%C4%9Fu%C5%9Fun\">Lead</a></li><li><a href=\"{{BASE}}/en/tests?q=civ%C9%99\">Mercury</a></li></ul><h2>Good to know</h2><ul><li>For drug monitoring, the timing of the sample (before or after the next dose) affects the result; agree the timing with your doctor.</li><li>Do not change the dose of your medicine on your own.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p><b>Терапевтический лекарственный мониторинг</b> измеряет уровень препарата в крови пациента во время лечения, чтобы врач оценил эффективность и безопасность дозы. <b>Токсикология</b> это определение вредных для организма веществ, например тяжёлых металлов.</p><h2>Основные анализы</h2><h3>Терапевтический лекарственный мониторинг</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=diqoksin\">Дигоксин</a></li><li><a href=\"{{BASE}}/ru/analizy?q=valproy\">Вальпроевая кислота</a></li><li><a href=\"{{BASE}}/ru/analizy?q=litium\">Литий</a></li><li><a href=\"{{BASE}}/ru/analizy?q=fenobarbital\">Фенобарбитал</a></li></ul><h3>Токсикология</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=qur%C4%9Fu%C5%9Fun\">Свинец</a></li><li><a href=\"{{BASE}}/ru/analizy?q=civ%C9%99\">Ртуть</a></li></ul><h2>Важно знать</h2><ul><li>При лекарственном мониторинге время взятия образца (до или после очередной дозы) влияет на результат; согласуйте его с врачом.</li><li>Не меняйте дозу препарата самостоятельно.</li></ul>",
     "id": 7,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "baby",
     "image": "uploads/seed/svc/svc-hamilelik.jpg",
+    "catalog_query": "prenatal",
     "sort": 8,
     "status": 1,
     "title_az": "Hamiləlik və neonatal skrininq",
     "title_en": "Pregnancy and newborn screening",
-    "title_ru": "Скрининг беременности и новорождённых",
+    "title_ru": "Скрининг беременных и новорождённых",
     "slug_az": "hamilelik-ve-neonatal-skrininq",
     "slug_en": "pregnancy-and-newborn-screening",
-    "slug_ru": "skrining-beremennosti-i-novorozhdennykh",
+    "slug_ru": "skrining-beremennykh-i-novorozhdennykh",
     "excerpt_az": "Hamiləlik dövründə ana və döl sağlamlığının, yenidoğulmuşlarda isə anadangəlmə xəstəliklərin skrininqi.",
-    "excerpt_en": "Screening of mother and baby during pregnancy, and of newborns for congenital conditions.",
+    "excerpt_en": "Screening for mother and baby during pregnancy, and for congenital conditions in newborns.",
     "excerpt_ru": "Скрининг здоровья матери и плода во время беременности и врождённых заболеваний у новорождённых.",
-    "content_az": "<p>Hamiləlik dövründə ana və döl sağlamlığının, yenidoğulmuşlarda isə anadangəlmə xəstəliklərin skrininqi.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Screening of mother and baby during pregnancy, and of newborns for congenital conditions.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Скрининг здоровья матери и плода во время беременности и врождённых заболеваний у новорождённых.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Bu bölmə iki ayrı istiqaməti əhatə edir: hamiləlik dövründə aparılan prenatal müayinələr və yenidoğulmuş körpələrdə aparılan neonatal skrininq.</p><h2>Əsas analizlər</h2><h3>Prenatal (hamiləlik dövründə)</h3><ul><li><a href=\"{{BASE}}/analizler?q=prenatal%20diaqnoz\">Prenatal diaqnoz</a></li><li><a href=\"{{BASE}}/analizler?q=alfa-fetoprotein\">Alfa-fetoprotein (hamiləlik)</a></li><li><a href=\"{{BASE}}/analizler?q=rubella\">Rubella anticisimləri</a></li><li><a href=\"{{BASE}}/analizler?q=toksoplazma%20anticisiml%C9%99ri\">Toksoplazma anticisimləri</a></li></ul><h3>Yenidoğulmuş (neonatal) skrininq</h3><ul><li><a href=\"{{BASE}}/analizler?q=neonatal%20TSH\">Neonatal TSH</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Skrininq testi xəstəlik ehtimalını qiymətləndirir, diaqnoz qoymur.</li><li>Riskli nəticə əlavə təsdiqedici müayinə və həkim məsləhəti tələb edir.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>This section covers two separate areas: prenatal tests during pregnancy and newborn screening for babies.</p><h2>Key tests</h2><h3>Prenatal (during pregnancy)</h3><ul><li><a href=\"{{BASE}}/en/tests?q=prenatal%20diaqnoz\">Prenatal diagnosis</a></li><li><a href=\"{{BASE}}/en/tests?q=alfa-fetoprotein\">Alpha-fetoprotein (pregnancy)</a></li><li><a href=\"{{BASE}}/en/tests?q=rubella\">Rubella antibodies</a></li><li><a href=\"{{BASE}}/en/tests?q=toksoplazma%20anticisiml%C9%99ri\">Toxoplasma antibodies</a></li></ul><h3>Newborn screening</h3><ul><li><a href=\"{{BASE}}/en/tests?q=neonatal%20TSH\">Neonatal TSH</a></li></ul><h2>Good to know</h2><ul><li>A screening test estimates the likelihood of a condition; it does not make a diagnosis.</li><li>A high-risk result needs further confirmatory testing and medical advice.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Раздел включает два отдельных направления: пренатальные исследования во время беременности и неонатальный скрининг новорождённых.</p><h2>Основные анализы</h2><h3>Пренатальные (во время беременности)</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=prenatal%20diaqnoz\">Пренатальная диагностика</a></li><li><a href=\"{{BASE}}/ru/analizy?q=alfa-fetoprotein\">Альфа-фетопротеин (беременность)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=rubella\">Антитела к краснухе</a></li><li><a href=\"{{BASE}}/ru/analizy?q=toksoplazma%20anticisiml%C9%99ri\">Антитела к токсоплазме</a></li></ul><h3>Неонатальный скрининг</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=neonatal%20TSH\">Неонатальный ТТГ</a></li></ul><h2>Важно знать</h2><ul><li>Скрининговый тест оценивает вероятность заболевания и не ставит диагноз.</li><li>Результат с повышенным риском требует подтверждающего исследования и консультации врача.</li></ul>",
     "id": 8,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "virus",
     "image": "uploads/seed/svc/svc-mikrobiologiya.jpg",
+    "catalog_query": "kultura",
     "sort": 9,
     "status": 1,
     "title_az": "Tibbi mikrobiologiya",
@@ -264,19 +315,20 @@
     "slug_az": "tibbi-mikrobiologiya",
     "slug_en": "medical-microbiology",
     "slug_ru": "meditsinskaya-mikrobiologiya",
-    "excerpt_az": "Bakterial və göbələk infeksiyalarının əkmə üsulu ilə aşkarlanması və antibiotiklərə həssaslığın təyini.",
-    "excerpt_en": "Culture-based detection of bacterial and fungal infections and antibiotic susceptibility testing.",
-    "excerpt_ru": "Выявление бактериальных и грибковых инфекций методом посева и определение чувствительности к антибиотикам.",
-    "content_az": "<p>Bakterial və göbələk infeksiyalarının əkmə üsulu ilə aşkarlanması və antibiotiklərə həssaslığın təyini.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Culture-based detection of bacterial and fungal infections and antibiotic susceptibility testing.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Выявление бактериальных и грибковых инфекций методом посева и определение чувствительности к антибиотикам.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "Bakterial və göbələk infeksiyalarının kultural müayinə (mikrobioloji əkmə) ilə aşkarlanması və antibiotiklərə həssaslığın təyini.",
+    "excerpt_en": "Detecting bacterial and fungal infections by culture and testing antibiotic susceptibility.",
+    "excerpt_ru": "Выявление бактериальных и грибковых инфекций культуральным методом (посев) и определение чувствительности к антибиотикам.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Kultural müayinədə (mikrobioloji əkmədə) nümunə xüsusi qidalı mühitə əkilir, törəyən mikroorqanizm müəyyənləşdirilir və lazım olduqda onun antibiotiklərə həssaslığı (antibioqram) təyin edilir. Bu, həkimə uyğun müalicəni seçməyə kömək edir.</p><h2>Əsas analizlər</h2><h3>Kultural müayinələr</h3><ul><li><a href=\"{{BASE}}/analizler?q=yara%20kulturas%C4%B1\">Yara kulturası</a></li><li><a href=\"{{BASE}}/analizler?q=b%C9%99l%C4%9F%C9%99m%20kulturas%C4%B1\">Bəlğəm kulturası</a></li><li><a href=\"{{BASE}}/analizler?q=vaginal%20kultura\">Vaginal kultura</a></li><li><a href=\"{{BASE}}/analizler?q=v%C9%99r%C9%99m%20kulturas%C4%B1\">Vərəm kulturası</a></li></ul><h3>Mikroskopiya və həssaslıq</h3><ul><li><a href=\"{{BASE}}/analizler?q=qram%20boyal%C4%B1\">Qram boyalı preparat</a></li><li><a href=\"{{BASE}}/analizler?q=antibioqram\">Antibioqram</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Mümkünsə, nümunə antibiotik qəbuluna başlamazdan əvvəl verilməlidir.</li><li>Antibiotiki həkimin göstərişi olmadan başlamayın və dayandırmayın.</li><li>Steril nümunə qabını və götürülmə qaydasını nümunə qəbul məntəqəsindən öyrənin.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>In a culture test the sample is placed on special growth media, any organism that grows is identified and, where needed, its antibiotic susceptibility (antibiogram) is tested. This helps the doctor choose the right treatment.</p><h2>Key tests</h2><h3>Cultures</h3><ul><li><a href=\"{{BASE}}/en/tests?q=yara%20kulturas%C4%B1\">Wound culture</a></li><li><a href=\"{{BASE}}/en/tests?q=b%C9%99l%C4%9F%C9%99m%20kulturas%C4%B1\">Sputum culture</a></li><li><a href=\"{{BASE}}/en/tests?q=vaginal%20kultura\">Vaginal culture</a></li><li><a href=\"{{BASE}}/en/tests?q=v%C9%99r%C9%99m%20kulturas%C4%B1\">Mycobacterial (TB) culture</a></li></ul><h3>Microscopy and susceptibility</h3><ul><li><a href=\"{{BASE}}/en/tests?q=qram%20boyal%C4%B1\">Gram stain</a></li><li><a href=\"{{BASE}}/en/tests?q=antibioqram\">Antibiogram</a></li></ul><h2>Good to know</h2><ul><li>Where possible, give the sample before starting antibiotics.</li><li>Do not start or stop antibiotics without your doctor's advice.</li><li>Ask at the collection point for a sterile container and how to collect the sample.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>При культуральном исследовании (посеве) образец помещают на питательную среду, выросший микроорганизм идентифицируют и при необходимости определяют его чувствительность к антибиотикам (антибиотикограмма). Это помогает врачу выбрать лечение.</p><h2>Основные анализы</h2><h3>Посевы</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=yara%20kulturas%C4%B1\">Посев из раны</a></li><li><a href=\"{{BASE}}/ru/analizy?q=b%C9%99l%C4%9F%C9%99m%20kulturas%C4%B1\">Посев мокроты</a></li><li><a href=\"{{BASE}}/ru/analizy?q=vaginal%20kultura\">Посев из влагалища</a></li><li><a href=\"{{BASE}}/ru/analizy?q=v%C9%99r%C9%99m%20kulturas%C4%B1\">Посев на микобактерии туберкулёза</a></li></ul><h3>Микроскопия и чувствительность</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=qram%20boyal%C4%B1\">Окраска по Граму</a></li><li><a href=\"{{BASE}}/ru/analizy?q=antibioqram\">Антибиотикограмма</a></li></ul><h2>Важно знать</h2><ul><li>По возможности сдайте образец до начала приёма антибиотиков.</li><li>Не начинайте и не прекращайте приём антибиотиков без назначения врача.</li><li>Стерильный контейнер и правила сбора уточните в пункте приёма.</li></ul>",
     "id": 9,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "dna",
     "image": "uploads/seed/svc/svc-molekulyar.jpg",
+    "catalog_query": "PZR",
     "sort": 10,
     "status": 1,
     "title_az": "Molekulyar mikrobiologiya",
@@ -285,15 +337,37 @@
     "slug_az": "molekulyar-mikrobiologiya",
     "slug_en": "molecular-microbiology",
     "slug_ru": "molekulyarnaya-mikrobiologiya",
-    "excerpt_az": "PZR və digər molekulyar üsullarla virus və bakteriyaların DNT/RNT səviyyəsində dəqiq təyini.",
-    "excerpt_en": "Precise DNA/RNA-level detection of viruses and bacteria by PCR and other molecular methods.",
-    "excerpt_ru": "Точное выявление вирусов и бактерий на уровне ДНК/РНК методом ПЦР и другими молекулярными методами.",
-    "content_az": "<p>PZR və digər molekulyar üsullarla virus və bakteriyaların DNT/RNT səviyyəsində dəqiq təyini.</p><p>Bu istiqamət üzrə testlərin tam siyahısı, hazırlıq qaydaları və nəticələrin hazır olma müddəti barədə məlumatı test bələdçisindən əldə edə və ya qaynar xətt *1113 vasitəsilə mütəxəssislərimizdən soruşa bilərsiniz.</p>",
-    "content_en": "<p>Precise DNA/RNA-level detection of viruses and bacteria by PCR and other molecular methods.</p><p>You can find the full list of tests in this field, preparation rules and turnaround times in our test guide, or ask our specialists via the *1113 hotline.</p>",
-    "content_ru": "<p>Точное выявление вирусов и бактерий на уровне ДНК/РНК методом ПЦР и другими молекулярными методами.</p><p>Полный список тестов по этому направлению, правила подготовки и сроки готовности результатов можно найти в справочнике тестов или уточнить у наших специалистов по горячей линии *1113.</p>",
+    "excerpt_az": "Polimeraza zəncir reaksiyası (PZR; PCR) ilə virus və bakteriyaların genetik materialının təyini.",
+    "excerpt_en": "Detecting the genetic material of viruses and bacteria by polymerase chain reaction (PCR).",
+    "excerpt_ru": "Определение генетического материала вирусов и бактерий методом полимеразной цепной реакции (ПЦР).",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Bu bölmədə polimeraza zəncir reaksiyası (PZR; PCR) və digər molekulyar üsullarla infeksiya törədicilərinin DNT və ya RNT-si aşkarlanır, bəzi hallarda isə onların miqdarı (virus yükü) və genotipi təyin edilir. Bölmə infeksiyaların molekulyar diaqnostikası ilə məhdudlaşır; irsi xəstəliklərin müayinəsi \"Tibbi genetika\" bölməsindədir.</p><h2>Əsas analizlər</h2><h3>Virus infeksiyaları</h3><ul><li><a href=\"{{BASE}}/analizler?q=HBV%20DNT\">HBV DNT (PZR)</a></li><li><a href=\"{{BASE}}/analizler?q=HCV%20RNT\">HCV RNT</a></li><li><a href=\"{{BASE}}/analizler?q=HPV\">HPV PZR və genotip təyini</a></li><li><a href=\"{{BASE}}/analizler?q=CMV%20PZR\">CMV PZR</a></li></ul><h3>Bakterial infeksiyalar</h3><ul><li><a href=\"{{BASE}}/analizler?q=chlamydia%20trachomatis\">Chlamydia trachomatis (PZR)</a></li><li><a href=\"{{BASE}}/analizler?q=v%C9%99r%C9%99min%20molekulyar\">Vərəmin molekulyar diaqnozu</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>PZR törədicinin genetik materialını aşkarlayır. O, mikrobun canlı olub-olmadığını və antibiotiklərə həssaslığını həmişə göstərmir; bunun üçün kultural müayinə lazım ola bilər.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>Here polymerase chain reaction (PCR) and other molecular methods are used to detect the DNA or RNA of infectious agents and, in some cases, to measure their amount (viral load) and genotype. This section covers the molecular diagnosis of infections only; tests for inherited conditions are in \"Medical genetics\".</p><h2>Key tests</h2><h3>Viral infections</h3><ul><li><a href=\"{{BASE}}/en/tests?q=HBV%20DNT\">HBV DNA (PCR)</a></li><li><a href=\"{{BASE}}/en/tests?q=HCV%20RNT\">HCV RNA</a></li><li><a href=\"{{BASE}}/en/tests?q=HPV\">HPV PCR and genotyping</a></li><li><a href=\"{{BASE}}/en/tests?q=CMV%20PZR\">CMV PCR</a></li></ul><h3>Bacterial infections</h3><ul><li><a href=\"{{BASE}}/en/tests?q=chlamydia%20trachomatis\">Chlamydia trachomatis (PCR)</a></li><li><a href=\"{{BASE}}/en/tests?q=v%C9%99r%C9%99min%20molekulyar\">Molecular TB test</a></li></ul><h2>Good to know</h2><ul><li>PCR detects the genetic material of an organism. It does not always show whether the organism is alive or which antibiotics will work; a culture may be needed for that.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Здесь методом полимеразной цепной реакции (ПЦР) и другими молекулярными методами выявляют ДНК или РНК возбудителей инфекций, а в ряде случаев определяют их количество (вирусную нагрузку) и генотип. Раздел охватывает только молекулярную диагностику инфекций; исследования наследственных заболеваний в разделе «Медицинская генетика».</p><h2>Основные анализы</h2><h3>Вирусные инфекции</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=HBV%20DNT\">ДНК HBV (ПЦР)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=HCV%20RNT\">РНК HCV</a></li><li><a href=\"{{BASE}}/ru/analizy?q=HPV\">ПЦР и генотипирование HPV</a></li><li><a href=\"{{BASE}}/ru/analizy?q=CMV%20PZR\">ПЦР CMV</a></li></ul><h3>Бактериальные инфекции</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=chlamydia%20trachomatis\">Chlamydia trachomatis (ПЦР)</a></li><li><a href=\"{{BASE}}/ru/analizy?q=v%C9%99r%C9%99min%20molekulyar\">Молекулярная диагностика туберкулёза</a></li></ul><h2>Важно знать</h2><ul><li>ПЦР выявляет генетический материал возбудителя. Он не всегда показывает, жив ли микроорганизм и к каким антибиотикам он чувствителен; для этого может понадобиться посев.</li></ul>",
     "id": 10,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "icon": "cells",
+    "image": "uploads/seed/lab/lab-4.jpg",
+    "catalog_query": "mutasiya",
+    "sort": 11,
+    "status": 1,
+    "title_az": "Tibbi genetika",
+    "title_en": "Medical genetics",
+    "title_ru": "Медицинская генетика",
+    "slug_az": "tibbi-genetika",
+    "slug_en": "medical-genetics",
+    "slug_ru": "meditsinskaya-genetika",
+    "excerpt_az": "İrsi xəstəliklərin və daşıyıcılığın, xromosom dəyişikliklərinin genetik müayinəsi.",
+    "excerpt_en": "Genetic testing for inherited conditions, carrier status and chromosome changes.",
+    "excerpt_ru": "Генетические исследования наследственных заболеваний, носительства и хромосомных изменений.",
+    "content_az": "<h2>Nəyi müayinə edirik?</h2><p>Genetik müayinələr irsi xəstəliklərə səbəb olan mutasiyaları, daşıyıcılığı və xromosom dəyişikliklərini aşkarlamağa kömək edir. Müayinə həkimin göstərişi ilə aparılır və nəticə genetik məsləhətlə birlikdə qiymətləndirilməlidir.</p><h2>Əsas analizlər</h2><h3>Mutasiya analizləri</h3><ul><li><a href=\"{{BASE}}/analizler?q=beta-talasemiya\">Beta-talasemiya mutasiya analizi</a></li><li><a href=\"{{BASE}}/analizler?q=kistik%20fibroz\">Kistik fibroz mutasiya analizi</a></li><li><a href=\"{{BASE}}/analizler?q=SMA%20mutasiya\">SMA mutasiya analizi</a></li><li><a href=\"{{BASE}}/analizler?q=faktor%20V%20leiden\">Faktor V Leiden mutasiya analizi</a></li><li><a href=\"{{BASE}}/analizler?q=protrombin%20gen\">Protrombin gen mutasiya analizi</a></li></ul><h3>Xromosom müayinələri</h3><ul><li><a href=\"{{BASE}}/analizler?q=kariotip\">Kariotip analizi</a></li></ul><h2>Bilməli olduqlarınız</h2><ul><li>Genetik nəticə yalnız müayinə olunan dəyişiklikləri göstərir. Nəticənin mənası, ailə üzvləri üçün əhəmiyyəti həkim və ya genetik məsləhətçi ilə müzakirə olunmalıdır.</li></ul>",
+    "content_en": "<h2>What do we test?</h2><p>Genetic tests help detect mutations that cause inherited conditions, carrier status and chromosome changes. Testing is done on a doctor's referral and the result should be discussed with genetic counselling.</p><h2>Key tests</h2><h3>Mutation analysis</h3><ul><li><a href=\"{{BASE}}/en/tests?q=beta-talasemiya\">Beta-thalassaemia mutation analysis</a></li><li><a href=\"{{BASE}}/en/tests?q=kistik%20fibroz\">Cystic fibrosis mutation analysis</a></li><li><a href=\"{{BASE}}/en/tests?q=SMA%20mutasiya\">SMA mutation analysis</a></li><li><a href=\"{{BASE}}/en/tests?q=faktor%20V%20leiden\">Factor V Leiden mutation analysis</a></li><li><a href=\"{{BASE}}/en/tests?q=protrombin%20gen\">Prothrombin gene mutation analysis</a></li></ul><h3>Chromosome tests</h3><ul><li><a href=\"{{BASE}}/en/tests?q=kariotip\">Karyotype analysis</a></li></ul><h2>Good to know</h2><ul><li>A genetic result only covers the changes that were tested. Discuss what it means for you and your family with a doctor or genetic counsellor.</li></ul>",
+    "content_ru": "<h2>Что мы исследуем?</h2><p>Генетические исследования помогают выявить мутации, вызывающие наследственные заболевания, носительство и хромосомные изменения. Исследование проводится по направлению врача, результат следует обсуждать на генетической консультации.</p><h2>Основные анализы</h2><h3>Анализ мутаций</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=beta-talasemiya\">Анализ мутаций бета-талассемии</a></li><li><a href=\"{{BASE}}/ru/analizy?q=kistik%20fibroz\">Анализ мутаций муковисцидоза</a></li><li><a href=\"{{BASE}}/ru/analizy?q=SMA%20mutasiya\">Анализ мутаций СМА</a></li><li><a href=\"{{BASE}}/ru/analizy?q=faktor%20V%20leiden\">Анализ мутации фактора V Лейден</a></li><li><a href=\"{{BASE}}/ru/analizy?q=protrombin%20gen\">Анализ мутации гена протромбина</a></li></ul><h3>Хромосомные исследования</h3><ul><li><a href=\"{{BASE}}/ru/analizy?q=kariotip\">Кариотипирование</a></li></ul><h2>Важно знать</h2><ul><li>Генетический результат касается только исследованных изменений. Его значение для вас и членов семьи обсудите с врачом или генетическим консультантом.</li></ul>",
+    "id": 11,
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "branches": [
@@ -317,8 +391,8 @@
     "hours_en": "Mon-Fri 08:00-20:00 · Sat 08:00-18:00",
     "hours_ru": "Пн-Пт 08:00-20:00 · Сб 08:00-18:00",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "phone": "*1113",
@@ -340,8 +414,8 @@
     "hours_en": "Mon-Fri 08:00-20:00 · Sat 08:00-18:00",
     "hours_ru": "Пн-Пт 08:00-20:00 · Сб 08:00-18:00",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "phone": "*1113",
@@ -363,8 +437,8 @@
     "hours_en": "Mon-Fri 08:00-20:00 · Sat 08:00-18:00",
     "hours_ru": "Пн-Пт 08:00-20:00 · Сб 08:00-18:00",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "phone": "*1113",
@@ -386,8 +460,8 @@
     "hours_en": "Mon-Fri 08:00-20:00 · Sat 08:00-18:00",
     "hours_ru": "Пн-Пт 08:00-20:00 · Сб 08:00-18:00",
     "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "team": [
@@ -396,15 +470,21 @@
     "home": 1,
     "sort": 1,
     "status": 1,
-    "name_az": "T.ü.f.d. Dr. Leyla Məmmədova",
-    "name_en": "PhD Dr. Leyla Mammadova",
-    "name_ru": "Д.ф.м. д-р Лейла Мамедова",
-    "position_az": "Mərkəz filialı şöbə müdiri",
-    "position_en": "Head of department, Central branch",
-    "position_ru": "Заведующая отделением, Центральный филиал",
+    "name_az": "Dr. Leyla Məmmədova",
+    "name_en": "Dr. Leyla Mammadova",
+    "name_ru": "Д-р Лейла Мамедова",
+    "position_az": "Şöbə müdiri",
+    "position_en": "Head of department",
+    "position_ru": "Заведующая отделением",
+    "degree_az": "Tibb üzrə fəlsəfə doktoru",
+    "degree_en": "PhD in Medicine",
+    "degree_ru": "Доктор философии по медицине",
+    "branch_az": "Mərkəzi Laboratoriya",
+    "branch_en": "Central Laboratory",
+    "branch_ru": "Центральная лаборатория",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/02.jpg",
@@ -414,12 +494,18 @@
     "name_az": "Dr. Lalə Qəhrəmanlı",
     "name_en": "Dr. Lala Gahramanli",
     "name_ru": "Д-р Лала Гахраманлы",
-    "position_az": "Gənclik filialı şöbə müdiri",
-    "position_en": "Head of department, Ganjlik branch",
-    "position_ru": "Заведующая отделением, филиал Гянджлик",
+    "position_az": "Şöbə müdiri",
+    "position_en": "Head of department",
+    "position_ru": "Заведующая отделением",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "Gənclik filialı",
+    "branch_en": "Ganjlik branch",
+    "branch_ru": "Филиал Гянджлик",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/03.jpg",
@@ -432,24 +518,36 @@
     "position_az": "Şöbə müdiri",
     "position_en": "Head of department",
     "position_ru": "Заведующий отделением",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/04.jpg",
     "home": 1,
     "sort": 4,
     "status": 1,
-    "name_az": "Uzm. Dr. Aynurə Zeynalova",
-    "name_en": "Spec. Dr. Aynura Zeynalova",
-    "name_ru": "Спец. д-р Айнура Зейналова",
+    "name_az": "Dr. Aynurə Zeynalova",
+    "name_en": "Dr. Aynura Zeynalova",
+    "name_ru": "Д-р Айнура Зейналова",
     "position_az": "Patoloq",
     "position_en": "Pathologist",
     "position_ru": "Патолог",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/05.jpg",
@@ -462,9 +560,15 @@
     "position_az": "Patoloq",
     "position_en": "Pathologist",
     "position_ru": "Патолог",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 5,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/06.jpg",
@@ -477,9 +581,15 @@
     "position_az": "Epidemioloq",
     "position_en": "Epidemiologist",
     "position_ru": "Эпидемиолог",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 6,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/07.png",
@@ -492,9 +602,15 @@
     "position_az": "Keyfiyyətə nəzarət koordinatoru",
     "position_en": "Quality control coordinator",
     "position_ru": "Координатор по контролю качества",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 7,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/08.jpg",
@@ -507,9 +623,15 @@
     "position_az": "Klinik biokimya mütəxəssisi",
     "position_en": "Clinical biochemistry specialist",
     "position_ru": "Специалист по клинической биохимии",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 8,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/09.jpeg",
@@ -522,9 +644,15 @@
     "position_az": "Klinik mikrobiologiya mütəxəssisi",
     "position_en": "Clinical microbiology specialist",
     "position_ru": "Специалист по клинической микробиологии",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 9,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/10.jpeg",
@@ -537,39 +665,57 @@
     "position_az": "Patoloq",
     "position_en": "Pathologist",
     "position_ru": "Патолог",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 10,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/11.jpeg",
     "home": 0,
     "sort": 11,
     "status": 1,
-    "name_az": "PhD. Ruqiyyə Səmədzadə",
-    "name_en": "PhD Rugiyya Samadzade",
-    "name_ru": "PhD Ругия Самедзаде",
+    "name_az": "Ruqiyyə Səmədzadə",
+    "name_en": "Rugiyya Samadzade",
+    "name_ru": "Ругия Самедзаде",
     "position_az": "Mikrobiologiya mütəxəssisi",
     "position_en": "Microbiology specialist",
     "position_ru": "Специалист по микробиологии",
+    "degree_az": "Fəlsəfə doktoru (PhD)",
+    "degree_en": "PhD",
+    "degree_ru": "Доктор философии (PhD)",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 11,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/12.jpg",
     "home": 0,
     "sort": 12,
     "status": 1,
-    "name_az": "Uzm. Dr. Leyla İbrahimxanlı",
-    "name_en": "Spec. Dr. Leyla Ibrahimkhanli",
-    "name_ru": "Спец. д-р Лейла Ибрагимханлы",
+    "name_az": "Dr. Leyla İbrahimxanlı",
+    "name_en": "Dr. Leyla Ibrahimkhanli",
+    "name_ru": "Д-р Лейла Ибрагимханлы",
     "position_az": "Klinik biokimya mütəxəssisi",
     "position_en": "Clinical biochemistry specialist",
     "position_ru": "Специалист по клинической биохимии",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 12,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/13.jpg",
@@ -582,9 +728,15 @@
     "position_az": "Klinik biokimya mütəxəssisi",
     "position_en": "Clinical biochemistry specialist",
     "position_ru": "Специалист по клинической биохимии",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 13,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/14.png",
@@ -597,9 +749,15 @@
     "position_az": "Həkim-laborant",
     "position_en": "Laboratory physician",
     "position_ru": "Врач-лаборант",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 14,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "photo": "uploads/seed/team/15.png",
@@ -612,9 +770,15 @@
     "position_az": "Klinik biokimya mütəxəssisi",
     "position_en": "Clinical biochemistry specialist",
     "position_ru": "Специалист по клинической биохимии",
+    "degree_az": "",
+    "degree_en": "",
+    "degree_ru": "",
+    "branch_az": "",
+    "branch_en": "",
+    "branch_ru": "",
     "id": 15,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "categories": [
@@ -627,8 +791,8 @@
     "slug_en": "news",
     "slug_ru": "novosti",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "sort": 2,
@@ -639,8 +803,8 @@
     "slug_en": "health-info",
     "slug_ru": "polezno-znat",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "sort": 3,
@@ -651,8 +815,8 @@
     "slug_en": "offers",
     "slug_ru": "aktsii",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "posts": [
@@ -675,8 +839,8 @@
     "content_en": "<p>Accurate laboratory diagnostics plays a decisive role in choosing the right treatment. Detecting onco-haematological and neurodegenerative diseases early in particular requires highly sensitive methods. İnci Laboratories has upgraded its technology in line with international standards and introduced the advanced <b>HYDRASYS 2 SCAN</b> system.</p><p>Thanks to this technology, specialised tests that used to be sent only to laboratories abroad are now performed entirely on site, quickly and with maximum accuracy.</p><h2>Which diseases does HYDRASYS 2 SCAN help diagnose?</h2><p>HYDRASYS 2 SCAN is an advanced analyser that automates electrophoresis and immunofixation. It is of particular diagnostic value in the following areas:</p><h3>1. Multiple myeloma and monoclonal gammopathies</h3><p>Detection of abnormal proteins (paraproteins and Bence Jones protein) in serum and urine:</p><ul><li>Serum protein electrophoresis (SPEP)</li><li>Serum and urine immunofixation (IFE)</li><li>Early differential diagnosis of monoclonal gammopathies (MGUS)</li></ul><h3>2. Multiple sclerosis (MS) and demyelinating diseases</h3><p><b>Oligoclonal bands</b> in cerebrospinal fluid and serum, the gold standard in diagnosing neurological conditions, are compared and analysed in parallel using isoelectric focusing.</p><h2>Why testing in the country matters</h2><p>Because protein fractions and oligoclonal samples used to be sent abroad, results took weeks. This change brings several benefits:</p><ul><li><b>No lost time:</b> results are ready within a few days, so treatment can start straight away.</li><li><b>Sample quality is preserved:</b> the risks of long transport and logistics are removed.</li><li><b>High sensitivity, international standard:</b> standardised gels and digital scanning detect even the smallest abnormal protein fractions.</li><li><b>Reliable clinical support for doctors:</b> neurologists, haematologists and oncologists receive a precise differential opinion in complex cases.</li></ul><h2>How to get tested</h2><p>You can give samples for protein electrophoresis, immunofixation and oligoclonal band tests prescribed by your doctor at any İnci Laboratories branch.</p>",
     "content_ru": "<p>Точная лабораторная диагностика играет решающую роль в выборе правильной тактики лечения. Особенно для раннего выявления онкогематологических и нейродегенеративных заболеваний нужны высокочувствительные методы. Лаборатории İnci модернизировали техническую базу в соответствии с международными стандартами и ввели в работу передовую систему <b>HYDRASYS 2 SCAN</b>.</p><p>Благодаря этой технологии специализированные анализы, которые раньше отправлялись только в зарубежные лаборатории, теперь полностью выполняются на месте, быстро и с максимальной точностью.</p><h2>Какие заболевания диагностируются с помощью HYDRASYS 2 SCAN?</h2><p>HYDRASYS 2 SCAN представляет собой современный анализатор, автоматизирующий электрофорез и иммунофиксацию. Он особенно ценен в следующих областях:</p><h3>1. Множественная миелома и моноклональные гаммапатии</h3><p>Определение патологических белков (парапротеинов и белка Бенс-Джонса) в сыворотке крови и моче:</p><ul><li>Электрофорез белков сыворотки (SPEP)</li><li>Иммунофиксация сыворотки и мочи (IFE)</li><li>Ранняя дифференциальная диагностика моноклональных гаммапатий (MGUS)</li></ul><h3>2. Рассеянный склероз (РС) и демиелинизирующие заболевания</h3><p>Проводится параллельное сравнение и анализ <b>олигоклональных полос</b> в ликворе и сыворотке крови методом изоэлектрического фокусирования, что считается золотым стандартом в диагностике неврологических заболеваний.</p><h2>Преимущества проведения анализов в стране</h2><p>Раньше образцы для анализа белковых фракций и олигоклональных полос отправляли за рубеж, и ответа приходилось ждать неделями. Нововведение даёт ряд преимуществ:</p><ul><li><b>Без потери времени:</b> результаты готовы в течение нескольких дней, и лечение можно начать сразу.</li><li><b>Сохранность образца:</b> исключаются риски длительной транспортировки.</li><li><b>Высокая чувствительность и международный стандарт:</b> стандартизированные гели и цифровое сканирование выявляют даже самые малые патологические фракции.</li><li><b>Надёжная клиническая поддержка врачей:</b> неврологи, гематологи и онкологи получают точное дифференциальное заключение в сложных случаях.</li></ul><h2>Как пройти обследование?</h2><p>Сдать назначенные врачом анализы на электрофорез белков, иммунофиксацию и олигоклональные полосы можно во всех филиалах Лабораторий İnci.</p>",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "category_id": 1,
@@ -690,15 +854,15 @@
     "slug_az": "i-nci-laboratoriyalari-beynelxalq-konfransda",
     "slug_en": "i-nci-laboratories-at-an-international-conference",
     "slug_ru": "laboratorii-i-nci-na-mezhdunarodnoy-konferentsii",
-    "excerpt_az": "Heydər Əliyev Mərkəzində keçirilən beynəlxalq konfransda İnci Laboratoriyaları xüsusi stendi ilə təmsil olunur.",
-    "excerpt_en": "İnci Laboratories is taking part with its own stand in an international conference at the Heydar Aliyev Centre.",
-    "excerpt_ru": "Лаборатории İnci представлены собственным стендом на международной конференции в Центре Гейдара Алиева.",
-    "content_az": "<p>Heydər Əliyev Mərkəzində Daxili Xəstəliklər Dərnəyinin və Türk Dövlətləri Nefroloji Federasiyasının birgə təşkilatçılığı ilə beynəlxalq konfrans öz işinə başlayıb. Ölkənin qabaqcıl laborator şəbəkələrindən olan İnci Laboratoriyaları da bu mühüm tədbirdə xüsusi stendi ilə təmsil olunur.</p><p>Üç gün davam edəcək konfrans çərçivəsində İnci Laboratoriyalarının peşəkar komandası ziyarətçilərə və tibb mütəxəssislərinə müasir laborator diaqnostika imkanları barədə ətraflı məlumat verir. Əsas hədəfimiz sadəcə analiz nəticələri təqdim etmək deyil, həm də həkimlərin klinik qərarlarında onlara ən doğru elmi dəstəyi göstərməkdir.</p><blockquote>“Biz bu mötəbər konfransda iştirak etməkdən böyük məmnunluq duyuruq. İnci Laboratoriyaları olaraq məqsədimiz laborator nəticələrin verilməsindən daha genişdir: biz klinik qərarların düzgün şərh olunmasına öz töhfəmizi veririk. Müasir texnologiyalarımız, beynəlxalq standartlara cavab verən keyfiyyətə nəzarət sistemlərimiz və peşəkar komandamızla həkimlərin ən etibarlı tərəfdaşı olmağa hazırıq.” <br><b>T.ü.f.d. Dr. Leyla Məmmədova</b></blockquote><p>Tibb sahəsindəki yeniliklərlə tanış olmaq, laboratoriya xidmətləri və yeni əməkdaşlıq imkanları barədə məlumat almaq istəyirsinizsə, Heydər Əliyev Mərkəzində qurulmuş İnci Laboratoriyaları stendinə yaxınlaşa bilərsiniz.</p>",
-    "content_en": "<p>An international conference jointly organised by the Society of Internal Medicine and the Nephrology Federation of Turkic States has opened at the Heydar Aliyev Centre. İnci Laboratories, one of the country's leading laboratory networks, is taking part with its own stand.</p><p>Over the three days of the conference, the İnci Laboratories team is telling visitors and medical professionals about modern laboratory diagnostics. Our goal is not only to deliver test results but also to give doctors the most accurate scientific support for their clinical decisions.</p><blockquote>\"We are delighted to take part in this distinguished conference. At İnci Laboratories our aim goes beyond delivering results: we help ensure clinical decisions are interpreted correctly. With our modern technology, quality control systems that meet international standards and our professional team, we are ready to be doctors' most reliable partner.\" <br><b>Dr. Leyla Mammadova, PhD</b></blockquote><p>If you would like to learn about the latest in medicine, our laboratory services and new partnership opportunities, visit the İnci Laboratories stand at the Heydar Aliyev Centre.</p>",
-    "content_ru": "<p>В Центре Гейдара Алиева начала работу международная конференция, организованная Обществом внутренних болезней и Нефрологической федерацией тюркских государств. Лаборатории İnci, одна из ведущих лабораторных сетей страны, представлены на мероприятии собственным стендом.</p><p>В течение трёх дней конференции команда Лабораторий İnci рассказывает посетителям и медицинским специалистам о возможностях современной лабораторной диагностики. Наша цель не только выдавать результаты анализов, но и оказывать врачам точную научную поддержку в клинических решениях.</p><blockquote>«Мы очень рады участвовать в этой авторитетной конференции. Цель Лабораторий İnci шире, чем выдача результатов: мы помогаем правильно интерпретировать данные для клинических решений. Благодаря современным технологиям, системам контроля качества по международным стандартам и профессиональной команде мы готовы быть самым надёжным партнёром врачей». <br><b>Д.ф.м. д-р Лейла Мамедова</b></blockquote><p>Если вы хотите познакомиться с новинками медицины, узнать о лабораторных услугах и возможностях сотрудничества, посетите стенд Лабораторий İnci в Центре Гейдара Алиева.</p>",
+    "excerpt_az": "Aprel ayında Heydər Əliyev Mərkəzində keçirilən beynəlxalq konfransda İnci Laboratoriyaları xüsusi stendi ilə təmsil olundu.",
+    "excerpt_en": "In April, İnci Laboratories took part with its own stand in an international conference at the Heydar Aliyev Centre.",
+    "excerpt_ru": "В апреле Лаборатории İnci были представлены собственным стендом на международной конференции в Центре Гейдара Алиева.",
+    "content_az": "<p>Heydər Əliyev Mərkəzində Daxili Xəstəliklər Dərnəyinin və Türk Dövlətləri Nefroloji Federasiyasının birgə təşkilatçılığı ilə beynəlxalq konfrans keçirildi. Ölkənin qabaqcıl laborator şəbəkələrindən olan İnci Laboratoriyaları da bu tədbirdə xüsusi stendi ilə təmsil olundu.</p><p>Üç gün davam edən konfrans çərçivəsində İnci Laboratoriyalarının komandası ziyarətçilərə və tibb mütəxəssislərinə müasir laborator diaqnostika imkanları barədə məlumat verdi. Əsas hədəfimiz sadəcə analiz nəticələri təqdim etmək deyil, həm də həkimlərin klinik qərarlarında onlara ən doğru elmi dəstəyi göstərməkdir.</p><blockquote>“Biz bu mötəbər konfransda iştirak etməkdən böyük məmnunluq duyuruq. İnci Laboratoriyaları olaraq məqsədimiz laborator nəticələrin verilməsindən daha genişdir: biz klinik qərarların düzgün şərh olunmasına öz töhfəmizi veririk. Müasir texnologiyalarımız, beynəlxalq standartlara cavab verən keyfiyyətə nəzarət sistemlərimiz və peşəkar komandamızla həkimlərin ən etibarlı tərəfdaşı olmağa hazırıq.” <br><b>Dr. Leyla Məmmədova, tibb üzrə fəlsəfə doktoru</b></blockquote><p>Konfrans çərçivəsində stendimizi ziyarət edən həkim və mütəxəssislərə təşəkkür edirik. Laboratoriya xidmətləri və əməkdaşlıq imkanları barədə suallarınız üçün bizimlə əlaqə saxlaya bilərsiniz.</p>",
+    "content_en": "<p>An international conference jointly organised by the Society of Internal Medicine and the Nephrology Federation of Turkic States was held at the Heydar Aliyev Centre. İnci Laboratories, one of the country's leading laboratory networks, took part with its own stand.</p><p>Over the three days of the conference, the İnci Laboratories team told visitors and medical professionals about modern laboratory diagnostics. Our goal is not only to deliver test results but also to give doctors the most accurate scientific support for their clinical decisions.</p><blockquote>\"We are delighted to take part in this distinguished conference. At İnci Laboratories our aim goes beyond delivering results: we help ensure clinical decisions are interpreted correctly. With our modern technology, quality control systems that meet international standards and our professional team, we are ready to be doctors' most reliable partner.\" <br><b>Dr. Leyla Mammadova, PhD in Medicine</b></blockquote><p>We thank the doctors and specialists who visited our stand. For questions about our laboratory services and partnership opportunities, please get in touch.</p>",
+    "content_ru": "<p>В Центре Гейдара Алиева прошла международная конференция, организованная Обществом внутренних болезней и Нефрологической федерацией тюркских государств. Лаборатории İnci, одна из ведущих лабораторных сетей страны, были представлены на мероприятии собственным стендом.</p><p>В течение трёх дней конференции команда Лабораторий İnci рассказывала посетителям и медицинским специалистам о возможностях современной лабораторной диагностики. Наша цель не только выдавать результаты анализов, но и оказывать врачам точную научную поддержку в клинических решениях.</p><blockquote>«Мы очень рады участвовать в этой авторитетной конференции. Цель Лабораторий İnci шире, чем выдача результатов: мы помогаем правильно интерпретировать данные для клинических решений. Благодаря современным технологиям, системам контроля качества по международным стандартам и профессиональной команде мы готовы быть самым надёжным партнёром врачей». <br><b>Д-р Лейла Мамедова, доктор философии по медицине</b></blockquote><p>Благодарим врачей и специалистов, посетивших наш стенд. По вопросам лабораторных услуг и сотрудничества свяжитесь с нами.</p>",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "category_id": 1,
@@ -719,8 +883,8 @@
     "content_en": "<p>Odlar Yurdu University and İnci Laboratories have signed a memorandum of cooperation. Its aim is to develop students' practical knowledge and skills in laboratory and clinical settings and to give them first-hand experience of real work.</p><p>Under the memorandum, the university's biology students will complete work placements at İnci Laboratories. Training sessions and seminars on laboratory processes, modern analytical methods and diagnostic procedures will be organised for them. Involving students in research and running joint scientific projects and events are also key areas of the cooperation.</p><p>The memorandum was signed by Professor Samir Valiyev, Chairman of the Board of Odlar Yurdu University, and Elnara Afandiyeva, Administrative Director of İnci Laboratories LLC.</p><p>Professor Samir Valiyev noted that gaining experience in a real working environment is of great importance for students' professional development and future careers.</p><blockquote>\"Working with the university matters to us too. Seeing real laboratory work up close will make an important contribution to students' professional development.\" <br><b>Elnara Afandiyeva, Administrative Director, İnci Laboratories LLC</b></blockquote><p>Founded in 2017, İnci Laboratories is one of Azerbaijan's leading clinical laboratory networks, offering a wide range of services including medical biochemistry, immunology, haematology, microbiology, molecular diagnostics and pathology.</p>",
     "content_ru": "<p>Университет Одлар Юрду и Лаборатории İnci подписали меморандум о сотрудничестве. Его цель: развитие практических знаний и навыков студентов в лабораторной и клинической среде и знакомство с реальным рабочим процессом.</p><p>Согласно меморандуму, студенты биологических специальностей университета будут проходить производственную практику в Лабораториях İnci. Для них будут организованы тренинги и семинары по лабораторным процессам, современным методикам анализа и диагностическим процедурам. Участие студентов в научно-исследовательской работе, совместные научные проекты и мероприятия также входят в основные направления сотрудничества.</p><p>Меморандум подписали председатель Правления Университета Одлар Юрду профессор Самир Велиев и административный директор ООО «Лаборатории İnci» Эльнара Эфендиева.</p><p>Профессор Самир Велиев отметил, что опыт работы в реальной среде очень важен для профессионального развития и будущей карьеры студентов.</p><blockquote>«Сотрудничество с университетом важно и для нас. Знакомство с реальной работой лаборатории внесёт значительный вклад в профессиональное становление студентов». <br><b>Эльнара Эфендиева, административный директор ООО «Лаборатории İnci»</b></blockquote><p>Лаборатории İnci, работающие с 2017 года, являются одной из ведущих сетей клинической лабораторной диагностики в Азербайджане. Они предлагают широкий спектр услуг, включая медицинскую биохимию, иммунологию, гематологию, микробиологию, молекулярную диагностику и патологию.</p>",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "category_id": 2,
@@ -741,8 +905,8 @@
     "content_en": "<p>Because iodine deficiency is a serious problem today, goitre is widespread in the country.</p><p>All patients with goitre should have their blood TSH, free T4 and T3 levels measured and an ultrasound scan. In many cases a test for anti-thyroid peroxidase antibodies may also be recommended, so it is important to see a doctor in good time.</p><p>These tests are carried out by specialists at every İnci Laboratories branch.</p><p><b>Stay one step ahead of the disease!</b></p>",
     "content_ru": "<p>Поскольку дефицит йода сегодня является серьёзной проблемой, зоб широко распространён в стране.</p><p>Всем пациентам с зобом необходимо определить уровень ТТГ, свободного Т4 и Т3 в крови и пройти УЗИ. Во многих случаях также рекомендуется анализ на антитела к тиреопероксидазе, поэтому важно вовремя обратиться к врачу.</p><p>Эти анализы выполняются специалистами во всех филиалах Лабораторий İnci.</p><p><b>Опередите болезнь!</b></p>",
     "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "category_id": 2,
@@ -763,8 +927,8 @@
     "content_en": "<p>Anaemia means a drop in haemoglobin and red blood cells. It is one of the most common conditions among children, including in Azerbaijan. If it is not detected and treated in time, it can cause serious problems. The diagnosis is based on clinical and laboratory findings.</p><p>With the anaemia panel at our Central branch you can keep an eye on your child's health. Besides iron deficiency, the panel looks at other causes such as vitamin B12 or folic acid deficiency.</p><h3>Tests in the anaemia panel</h3><ul><li>Complete blood count + reticulocytes</li><li>Iron</li><li>Ferritin</li><li>UIBC</li><li>TIBC</li><li>Vitamin B12</li><li>Folic acid</li><li>Peripheral blood smear</li></ul>",
     "content_ru": "<p>Анемия означает снижение уровня гемоглобина и эритроцитов в крови. Это одно из самых частых заболеваний у детей, в том числе в Азербайджане. Если не выявить и не лечить её вовремя, она может привести к серьёзным проблемам. Диагноз ставится на основе клинических и лабораторных данных.</p><p>С помощью панели на анемию в нашем Центральном филиале вы можете позаботиться о здоровье своих детей. Помимо дефицита железа, панель выявляет и другие причины, например дефицит витамина B12 или фолиевой кислоты.</p><h3>Тесты, входящие в панель</h3><ul><li>Общий анализ крови + ретикулоциты</li><li>Железо</li><li>Ферритин</li><li>НЖСС</li><li>ОЖСС</li><li>Витамин B12</li><li>Фолиевая кислота</li><li>Мазок периферической крови</li></ul>",
     "id": 5,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "category_id": 2,
@@ -785,8 +949,8 @@
     "content_en": "<p>If you often ask yourself this question, it is time to get checked.</p><p>Hair loss has become a common health problem. The main causes include heredity, immune and endocrine disorders, stress, vitamin deficiency, scalp conditions and poor nutrition.</p><p>If your hair is falling out quickly and you do not know why, we recommend seeing a trichologist. Hair reflects the body's overall condition, so the cause should always be investigated.</p><p>You can give the tests your doctor prescribes at any İnci Laboratories branch.</p>",
     "content_ru": "<p>Если вы часто задаёте себе этот вопрос, значит, пора пройти обследование.</p><p>Выпадение волос стало распространённой проблемой. Основные причины: наследственность, иммунные и эндокринные заболевания, стресс, дефицит витаминов, болезни кожи головы и неправильное питание.</p><p>Если волосы быстро выпадают и вы не знаете почему, рекомендуем обратиться к врачу-трихологу. Состояние волос отражает состояние организма, поэтому причину нужно обязательно выяснить.</p><p>Назначенные врачом анализы можно сдать во всех филиалах Лабораторий İnci.</p>",
     "id": 6,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "slides": [
@@ -808,8 +972,8 @@
     "button_text_en": "Online results",
     "button_text_ru": "Результаты онлайн",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "button_link": "@services",
@@ -819,21 +983,21 @@
     "kicker_az": "Xidmət sahələri",
     "kicker_en": "Fields of service",
     "kicker_ru": "Направления",
-    "title_az": "Bir damladan dəqiq cavaba",
-    "title_en": "From a single drop to a precise answer",
-    "title_ru": "От одной капли к точному ответу",
-    "subtitle_az": "Tibbi biokimyadan molekulyar mikrobiologiyaya qədər 10 laborator istiqamət bir ünvanda.",
-    "subtitle_en": "From medical biochemistry to molecular microbiology: 10 laboratory fields under one roof.",
-    "subtitle_ru": "От медицинской биохимии до молекулярной микробиологии: 10 лабораторных направлений в одном месте.",
+    "title_az": "Analizlər və laborator müayinələr",
+    "title_en": "Tests and laboratory examinations",
+    "title_ru": "Анализы и лабораторные исследования",
+    "subtitle_az": "Tibbi biokimyadan tibbi genetikaya qədər 11 laborator istiqamət bir ünvanda.",
+    "subtitle_en": "From medical biochemistry to medical genetics: 11 laboratory fields under one roof.",
+    "subtitle_ru": "От медицинской биохимии до медицинской генетики: 11 лабораторных направлений в одном месте.",
     "button_text_az": "Xidmət sahələri",
     "button_text_en": "Fields of service",
     "button_text_ru": "Направления",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
-    "button_link": "@page:3",
+    "button_link": "@page:5",
     "image": "uploads/seed/lab/lab-4.jpg",
     "sort": 3,
     "status": 1,
@@ -846,12 +1010,12 @@
     "subtitle_az": "Laboratoriyaya gəlməyə vaxtınız yoxdursa, nümunəni evinizdə və ya iş yerinizdə götürürük.",
     "subtitle_en": "No time to visit the lab? We will take your sample at home or at work.",
     "subtitle_ru": "Если у вас нет времени приехать в лабораторию, мы возьмём образец дома или на работе.",
-    "button_text_az": "Fərdi xidmətlər",
-    "button_text_en": "Individual services",
-    "button_text_ru": "Индивидуальные услуги",
+    "button_text_az": "Ətraflı",
+    "button_text_en": "Learn more",
+    "button_text_ru": "Подробнее",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "quicklinks": [
@@ -861,63 +1025,47 @@
     "new_tab": 1,
     "sort": 1,
     "status": 1,
-    "title_az": "Onlayn nəticə",
-    "title_en": "Online results",
-    "title_ru": "Результаты онлайн",
-    "text_az": "Analiz nəticənizi evdən yoxlayın",
-    "text_en": "Check your results from home",
-    "text_ru": "Проверьте результат анализа из дома",
+    "title_az": "Nəticəmə bax",
+    "title_en": "View my results",
+    "title_ru": "Мои результаты",
+    "text_az": "Analiz nəticənizi onlayn yoxlayın",
+    "text_en": "Check your test result online",
+    "text_ru": "Проверьте результат онлайн",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
-    "icon": "calendar-check",
-    "link": "@appointment",
+    "icon": "pin",
+    "link": "@branches",
     "new_tab": 0,
     "sort": 2,
     "status": 1,
-    "title_az": "Randevu al",
-    "title_en": "Book a visit",
-    "title_ru": "Записаться",
-    "text_az": "Növbə gözləmədən vaxt seçin",
-    "text_en": "Pick a time, skip the queue",
-    "text_ru": "Выберите время без очереди",
+    "title_az": "Filial tap",
+    "title_en": "Find a branch",
+    "title_ru": "Найти филиал",
+    "text_az": "Ünvan, iş saatları və xəritə",
+    "text_en": "Addresses, hours and map",
+    "text_ru": "Адреса, часы работы и карта",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
-   },
-   {
-    "icon": "clipboard",
-    "link": "@tests",
-    "new_tab": 1,
-    "sort": 3,
-    "status": 1,
-    "title_az": "Test bələdçisi",
-    "title_en": "Test guide",
-    "title_ru": "Справочник тестов",
-    "text_az": "4000+ test haqqında məlumat",
-    "text_en": "Details on 4000+ tests",
-    "text_ru": "Информация о 4000+ тестах",
-    "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "home",
-    "link": "@page:3",
+    "link": "@page:5#muraciet",
     "new_tab": 0,
-    "sort": 4,
+    "sort": 3,
     "status": 1,
-    "title_az": "Evdə nümunə",
-    "title_en": "Home sampling",
-    "title_ru": "Забор на дому",
+    "title_az": "Evdə nümunə üçün müraciət",
+    "title_en": "Request home sampling",
+    "title_ru": "Заявка на забор на дому",
     "text_az": "Nümunəni ünvanınızda götürək",
-    "text_en": "We collect samples at your address",
+    "text_en": "We collect the sample at your address",
     "text_ru": "Возьмём образец по вашему адресу",
-    "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "id": 3,
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "features": [
@@ -932,8 +1080,8 @@
     "text_en": "Modern equipment for biochemistry, immunology, microbiology and genetics keeps human error to a minimum.",
     "text_ru": "Современное оборудование для биохимии, иммунологии, микробиологии и генетики сводит к минимуму человеческие ошибки.",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "award",
@@ -946,8 +1094,8 @@
     "text_en": "Internal and external quality control based on EUCAST, CLSI and ISO 15189 requirements.",
     "text_ru": "Внутренний и внешний контроль качества по требованиям EUCAST, CLSI и ISO 15189.",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "flask",
@@ -960,8 +1108,8 @@
     "text_en": "A wide range of tests, from routine analyses to specialised molecular and pathology studies.",
     "text_ru": "Широкий спектр тестов: от рутинных анализов до специализированных молекулярных и патологических исследований.",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "users",
@@ -974,8 +1122,8 @@
     "text_en": "An experienced team of doctors in clinical biochemistry, microbiology and pathology.",
     "text_ru": "Опытная команда врачей по клинической биохимии, микробиологии и патологии.",
     "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "results",
@@ -988,8 +1136,8 @@
     "text_en": "Get your results online from anywhere, without visiting the laboratory.",
     "text_ru": "Получайте результаты онлайн из любой точки, не приезжая в лабораторию.",
     "id": 5,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "icon": "home",
@@ -1002,8 +1150,8 @@
     "text_en": "Our specialists collect your sample at home or at work.",
     "text_ru": "Наши специалисты возьмут образец у вас дома или на работе.",
     "id": 6,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "gallery": [
@@ -1016,22 +1164,34 @@
     "caption_az": "Analiz prosesi",
     "caption_en": "Analysis in progress",
     "caption_ru": "Процесс анализа",
+    "alt_az": "Qoruyucu eynəkli laborant mikroskopla nümunəni müayinə edir",
+    "alt_en": "A lab technician in safety glasses examines a sample under a microscope",
+    "alt_ru": "Лаборант в защитных очках исследует образец под микроскопом",
+    "context_az": "",
+    "context_en": "",
+    "context_ru": "",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "image": "uploads/seed/lab/lab-5.jpg",
     "album": "lab",
-    "home": 1,
+    "home": 0,
     "sort": 2,
-    "status": 1,
+    "status": 0,
     "caption_az": "Nümunələrin qəbulu",
     "caption_en": "Sample reception",
     "caption_ru": "Приём образцов",
+    "alt_az": "Ştativdə rəngli qapaqlı qan nümunəsi sınaq şüşələri",
+    "alt_en": "Blood sample tubes with coloured caps in a rack",
+    "alt_ru": "Пробирки с образцами крови с цветными крышками в штативе",
+    "context_az": "",
+    "context_en": "",
+    "context_ru": "",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "image": "uploads/seed/lab/lab-4.jpg",
@@ -1042,9 +1202,15 @@
     "caption_az": "Mikroskopik müayinə",
     "caption_en": "Microscopy",
     "caption_ru": "Микроскопическое исследование",
+    "alt_az": "Mikroskopun obyektivləri və işıqlandırılmış preparat masası",
+    "alt_en": "Microscope objectives over an illuminated slide stage",
+    "alt_ru": "Объективы микроскопа над освещённым предметным столиком",
+    "context_az": "",
+    "context_en": "",
+    "context_ru": "",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "image": "uploads/seed/lab/lab-2.jpg",
@@ -1055,9 +1221,15 @@
     "caption_az": "Laboratoriya avadanlıqları",
     "caption_en": "Laboratory equipment",
     "caption_ru": "Лабораторное оборудование",
+    "alt_az": "Laborant pipetka ilə plaşetə nümunə köçürür, yanında mikroskop",
+    "alt_en": "A technician pipettes into a well plate next to a microscope",
+    "alt_ru": "Лаборант переносит образец пипеткой в планшет рядом с микроскопом",
+    "context_az": "",
+    "context_en": "",
+    "context_ru": "",
     "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "image": "uploads/seed/svc/svc-biokimya.jpg",
@@ -1065,12 +1237,18 @@
     "home": 1,
     "sort": 5,
     "status": 1,
-    "caption_az": "Biokimya laboratoriyası",
-    "caption_en": "Biochemistry laboratory",
-    "caption_ru": "Биохимическая лаборатория",
+    "caption_az": "Mikrobioloji əkmə",
+    "caption_en": "Microbiological culture",
+    "caption_ru": "Микробиологический посев",
+    "alt_az": "Laborant Petri qabındakı mikrobioloji əkmə ilə işləyir",
+    "alt_en": "A technician works with a culture in a Petri dish",
+    "alt_ru": "Лаборант работает с посевом в чашке Петри",
+    "context_az": "",
+    "context_en": "",
+    "context_ru": "",
     "id": 5,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "image": "uploads/seed/svc/svc-hematologiya.jpg",
@@ -1078,12 +1256,18 @@
     "home": 0,
     "sort": 6,
     "status": 1,
-    "caption_az": "Hematologiya",
-    "caption_en": "Haematology",
-    "caption_ru": "Гематология",
+    "caption_az": "Mikroskopik müayinə",
+    "caption_en": "Microscopy",
+    "caption_ru": "Микроскопия",
+    "alt_az": "Qoruyucu kostyumlu mütəxəssis mikroskop arxasında qeyd aparır",
+    "alt_en": "A specialist in protective clothing takes notes at a microscope",
+    "alt_ru": "Специалист в защитном костюме делает записи у микроскопа",
+    "context_az": "",
+    "context_en": "",
+    "context_ru": "",
     "id": 6,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "image": "uploads/seed/news/konfrans.png",
@@ -1091,12 +1275,18 @@
     "home": 0,
     "sort": 7,
     "status": 1,
-    "caption_az": "Beynəlxalq konfrans, 2026",
-    "caption_en": "International conference, 2026",
-    "caption_ru": "Международная конференция, 2026",
+    "caption_az": "İnci Laboratoriyalarının stendi",
+    "caption_en": "The İnci Laboratories stand",
+    "caption_ru": "Стенд Лабораторий İnci",
+    "alt_az": "İnci Laboratoriyalarının əməkdaşı konfrans stendində ziyarətçi ilə danışır",
+    "alt_en": "An İnci Laboratories employee talks to a visitor at the conference stand",
+    "alt_ru": "Сотрудница Лабораторий İnci беседует с посетителем у стенда",
+    "context_az": "Beynəlxalq konfrans, Heydər Əliyev Mərkəzi, aprel 2026",
+    "context_en": "International conference, Heydar Aliyev Centre, April 2026",
+    "context_ru": "Международная конференция, Центр Гейдара Алиева, апрель 2026",
     "id": 7,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "image": "uploads/seed/news/odlar-yurdu-memorandum.jpg",
@@ -1104,12 +1294,18 @@
     "home": 0,
     "sort": 8,
     "status": 1,
-    "caption_az": "Odlar Yurdu Universiteti ilə memorandum",
-    "caption_en": "Memorandum with Odlar Yurdu University",
-    "caption_ru": "Меморандум с Университетом Одлар Юрду",
+    "caption_az": "Memorandumun imzalanması",
+    "caption_en": "Signing the memorandum",
+    "caption_ru": "Подписание меморандума",
+    "alt_az": "İnci Laboratoriyaları və Odlar Yurdu Universitetinin nümayəndələri görüş masası arxasında",
+    "alt_en": "Representatives of İnci Laboratories and Odlar Yurdu University at a meeting table",
+    "alt_ru": "Представители Лабораторий İnci и Университета Одлар Юрду за столом переговоров",
+    "context_az": "Odlar Yurdu Universiteti ilə memorandum, mart 2026",
+    "context_en": "Memorandum with Odlar Yurdu University, March 2026",
+    "context_ru": "Меморандум с Университетом Одлар Юрду, март 2026",
     "id": 8,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "faqs": [
@@ -1119,12 +1315,12 @@
     "question_az": "Analiz verməzdən əvvəl necə hazırlaşmalıyam?",
     "question_en": "How should I prepare before a test?",
     "question_ru": "Как подготовиться к сдаче анализов?",
-    "answer_az": "<p>Əksər qan analizləri üçün səhər saatlarında, 8-12 saatlıq aclıqdan sonra gəlmək tövsiyə olunur. Su içmək olar. Hər testin xüsusi hazırlıq qaydalarını test bələdçisindən və ya qaynar xətt *1113-dən öyrənə bilərsiniz.</p>",
-    "answer_en": "<p>For most blood tests we recommend coming in the morning after 8-12 hours of fasting. You may drink water. Specific preparation rules for each test are in the test guide or available via the *1113 hotline.</p>",
-    "answer_ru": "<p>Для большинства анализов крови рекомендуется приходить утром натощак (8-12 часов без еды). Воду пить можно. Правила подготовки к каждому тесту есть в справочнике тестов или на горячей линии *1113.</p>",
+    "answer_az": "<p>Əksər qan analizləri üçün səhər saatlarında, 8-12 saatlıq aclıqdan sonra gəlmək tövsiyə olunur. Su içmək olar. Hər testin xüsusi hazırlıq qaydalarını analiz axtarışında testin kartından və ya qaynar xətt *1113-dən öyrənə bilərsiniz.</p><p><a href=\"{{BASE}}/analizler\">Analiz axtarışı</a></p>",
+    "answer_en": "<p>For most blood tests we recommend coming in the morning after 8-12 hours of fasting. You may drink water. Specific preparation rules for each test are on its card in the test search or available via the *1113 hotline.</p><p><a href=\"{{BASE}}/en/tests\">Find a test</a></p>",
+    "answer_ru": "<p>Для большинства анализов крови рекомендуется приходить утром натощак (8-12 часов без еды). Воду пить можно. Правила подготовки к каждому тесту есть в справочнике тестов или на горячей линии *1113.</p><p><a href=\"{{BASE}}/ru/analizy\">Поиск анализов</a></p>",
     "id": 1,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "sort": 2,
@@ -1132,12 +1328,12 @@
     "question_az": "Nəticələr nə vaxt hazır olur?",
     "question_en": "When will my results be ready?",
     "question_ru": "Когда будут готовы результаты?",
-    "answer_az": "<p>Rutin analizlərin nəticələri adətən həmin gün hazır olur. Spesifik testlərin müddəti test bələdçisində göstərilib. Nəticə hazır olduqda onu onlayn yoxlaya bilərsiniz.</p>",
-    "answer_en": "<p>Routine test results are usually ready the same day. Turnaround times for specialised tests are listed in the test guide. You can check your results online as soon as they are ready.</p>",
-    "answer_ru": "<p>Результаты рутинных анализов обычно готовы в тот же день. Сроки для специализированных тестов указаны в справочнике тестов. Готовый результат можно проверить онлайн.</p>",
+    "answer_az": "<p>Rutin analizlərin nəticələri adətən həmin gün hazır olur. Spesifik testlərin müddəti test bələdçisində göstərilib. Nəticə hazır olduqda onu onlayn yoxlaya bilərsiniz.</p><p><a href=\"{{BASE}}/analizler\">Analiz axtarışı</a></p>",
+    "answer_en": "<p>Routine test results are usually ready the same day. Turnaround times for specialised tests are listed in the test guide. You can check your results online as soon as they are ready.</p><p><a href=\"{{BASE}}/en/tests\">Find a test</a></p>",
+    "answer_ru": "<p>Результаты рутинных анализов обычно готовы в тот же день. Сроки для специализированных тестов указаны в справочнике тестов. Готовый результат можно проверить онлайн.</p><p><a href=\"{{BASE}}/ru/analizy\">Поиск анализов</a></p>",
     "id": 2,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "sort": 3,
@@ -1145,12 +1341,12 @@
     "question_az": "Evdə nümunə alma xidmətindən necə istifadə edə bilərəm?",
     "question_en": "How do I book home sampling?",
     "question_ru": "Как заказать забор анализов на дому?",
-    "answer_az": "<p>Randevu formasında \"Evdə nümunə alma\" seçimini qeyd edin və ya *1113-ə zəng edin. Mütəxəssisimiz razılaşdırılmış vaxtda ünvanınıza gələcək.</p>",
-    "answer_en": "<p>Tick \"Home sampling\" in the booking form or call *1113. Our specialist will come to your address at the agreed time.</p>",
-    "answer_ru": "<p>Отметьте «Забор на дому» в форме записи или позвоните по номеру *1113. Наш специалист приедет по вашему адресу в согласованное время.</p>",
+    "answer_az": "<p>Randevu formasında \"Evdə nümunə alma\" seçimini qeyd edin və ya *1113-ə zəng edin. Mütəxəssisimiz razılaşdırılmış vaxtda ünvanınıza gələcək.</p><p><a href=\"{{BASE}}/evde-numune\">Evdə nümunə alma</a></p>",
+    "answer_en": "<p>Tick \"Home sampling\" in the booking form or call *1113. Our specialist will come to your address at the agreed time.</p><p><a href=\"{{BASE}}/en/home-sampling\">Home sampling</a></p>",
+    "answer_ru": "<p>Отметьте «Забор на дому» в форме записи или позвоните по номеру *1113. Наш специалист приедет по вашему адресу в согласованное время.</p><p><a href=\"{{BASE}}/ru/zabor-na-domu\">Забор на дому</a></p>",
     "id": 3,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "sort": 4,
@@ -1158,12 +1354,77 @@
     "question_az": "Nəticəmi onlayn necə görə bilərəm?",
     "question_en": "How can I see my results online?",
     "question_ru": "Как посмотреть результаты онлайн?",
-    "answer_az": "<p>Saytın yuxarı hissəsindəki \"Onlayn nəticə\" bölməsinə daxil olun və nümunə verərkən sizə təqdim olunan məlumatlarla nəticənizi yoxlayın.</p>",
-    "answer_en": "<p>Open \"Online results\" at the top of the site and check your result with the details you were given when your sample was taken.</p>",
-    "answer_ru": "<p>Перейдите в раздел «Результаты онлайн» вверху сайта и проверьте результат по данным, которые вы получили при сдаче анализа.</p>",
+    "answer_az": "<p>Saytın yuxarı hissəsindəki \"Onlayn nəticə\" bölməsinə daxil olun və nümunə verərkən sizə təqdim olunan məlumatlarla nəticənizi yoxlayın.</p><p><a href=\"{{BASE}}/pasiyentler-ucun\">Pasiyentlər üçün</a></p>",
+    "answer_en": "<p>Open \"Online results\" at the top of the site and check your result with the details you were given when your sample was taken.</p><p><a href=\"{{BASE}}/en/for-patients\">For patients</a></p>",
+    "answer_ru": "<p>Перейдите в раздел «Результаты онлайн» вверху сайта и проверьте результат по данным, которые вы получили при сдаче анализа.</p><p><a href=\"{{BASE}}/ru/dlya-patsientov\">Для пациентов</a></p>",
     "id": 4,
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "sort": 5,
+    "status": 1,
+    "question_az": "Nəticəm gecikir, nə etməliyəm?",
+    "question_en": "My result is late. What should I do?",
+    "question_ru": "Результат задерживается. Что делать?",
+    "answer_az": "<p>Hər analizin gözlənilən müddəti onun <a href=\"{{BASE}}/analizler\">kartında</a> göstərilir və ya nümunə verərkən bildirilir. Müddət keçibsə, nümunə verdiyiniz tarixi və adınızı hazır saxlayıb qaynar xəttə zəng edin və ya <a href=\"{{BASE}}/elaqe\">əlaqə səhifəsindən</a> yazın.</p>",
+    "answer_en": "<p>The expected time for each test is shown on its <a href=\"{{BASE}}/en/tests\">card</a> or given when you provide the sample. If it has passed, call our hotline with your name and sample date ready, or write to us via the <a href=\"{{BASE}}/en/contact\">contact page</a>.</p>",
+    "answer_ru": "<p>Ожидаемый срок каждого анализа указан в его <a href=\"{{BASE}}/ru/analizy\">карточке</a> или сообщается при сдаче образца. Если срок прошёл, позвоните на горячую линию, назвав имя и дату сдачи, или напишите через <a href=\"{{BASE}}/ru/kontakty\">страницу контактов</a>.</p>",
+    "id": 5,
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "sort": 6,
+    "status": 1,
+    "question_az": "Başqa filialda nümunə vermək olarmı?",
+    "question_en": "Can I give my sample at a different branch?",
+    "question_ru": "Можно ли сдать анализ в другом филиале?",
+    "answer_az": "<p>Bəli, əksər analizlər üçün nümunəni istənilən filialda verə bilərsiniz. Bəzi analizlər yalnız müəyyən filialda qəbul olunur; bunu əvvəlcədən dəqiqləşdirin. <a href=\"{{BASE}}/filiallar\">Filialların ünvan və iş saatları</a></p>",
+    "answer_en": "<p>Yes, for most tests you can give your sample at any branch. Some tests are accepted only at certain branches, so please check in advance. <a href=\"{{BASE}}/en/branches\">Branch addresses and hours</a></p>",
+    "answer_ru": "<p>Да, для большинства анализов образец можно сдать в любом филиале. Некоторые анализы принимаются только в определённых филиалах, уточните заранее. <a href=\"{{BASE}}/ru/filialy\">Адреса и часы работы филиалов</a></p>",
+    "id": 6,
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "sort": 7,
+    "status": 1,
+    "question_az": "Uşaqlardan nümunə alınırmı?",
+    "question_en": "Do you take samples from children?",
+    "question_ru": "Берёте ли вы анализы у детей?",
+    "answer_az": "<p>Bəli. Uşaq valideyn və ya qanuni nümayəndəsi ilə birlikdə gəlməlidir. Körpələr üçün hazırlıq və uyğun vaxtı əvvəlcədən qaynar xətt vasitəsilə dəqiqləşdirin və ya <a href=\"{{BASE}}/randevu\">randevu üçün müraciət edin</a>.</p>",
+    "answer_en": "<p>Yes. A child must come with a parent or legal guardian. For babies, please check preparation and a suitable time with our hotline in advance or <a href=\"{{BASE}}/en/appointment\">request an appointment</a>.</p>",
+    "answer_ru": "<p>Да. Ребёнок должен прийти с родителем или законным представителем. Для младенцев подготовку и удобное время уточните заранее по горячей линии или <a href=\"{{BASE}}/ru/zapis\">оставьте заявку на запись</a>.</p>",
+    "id": 7,
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "sort": 8,
+    "status": 1,
+    "question_az": "Ödənişi necə edə bilərəm?",
+    "question_en": "How can I pay?",
+    "question_ru": "Как можно оплатить?",
+    "answer_az": "<p>Ödəniş nümunə verilərkən filialda edilir. Qəbul olunan ödəniş üsullarını və analizlərin qiymətini qaynar xətt vasitəsilə öyrənə bilərsiniz. <a href=\"{{BASE}}/filiallar\">Filiallar</a></p>",
+    "answer_en": "<p>Payment is made at the branch when you give your sample. Ask our hotline about accepted payment methods and test prices. <a href=\"{{BASE}}/en/branches\">Branches</a></p>",
+    "answer_ru": "<p>Оплата производится в филиале при сдаче образца. Способы оплаты и стоимость анализов уточните по горячей линии. <a href=\"{{BASE}}/ru/filialy\">Филиалы</a></p>",
+    "id": 8,
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "sort": 9,
+    "status": 1,
+    "question_az": "Şikayət və ya təklifimi necə bildirə bilərəm?",
+    "question_en": "How can I make a complaint or suggestion?",
+    "question_ru": "Как оставить жалобу или предложение?",
+    "answer_az": "<p>Şikayət və təkliflərinizi <a href=\"{{BASE}}/elaqe\">əlaqə formasından</a> mövzu sahəsində \"Şikayət\" yazaraq göndərin və ya qaynar xəttə zəng edin. Müraciətiniz qeydə alınır və sizinlə əlaqə saxlanılır. Formaya analiz nəticəsi və ya digər tibbi sənəd əlavə etməyin.</p>",
+    "answer_en": "<p>Send your complaint or suggestion via the <a href=\"{{BASE}}/en/contact\">contact form</a>, writing \"Complaint\" in the subject, or call our hotline. Your request is recorded and we will get back to you. Please do not attach test results or other medical documents.</p>",
+    "answer_ru": "<p>Отправьте жалобу или предложение через <a href=\"{{BASE}}/ru/kontakty\">форму обратной связи</a>, указав в теме «Жалоба», или позвоните на горячую линию. Обращение регистрируется, и мы свяжемся с вами. Не прикладывайте результаты анализов и другие медицинские документы.</p>",
+    "id": 9,
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ],
   "menu_items": [
@@ -1177,8 +1438,8 @@
     "label_az": "Haqqımızda",
     "label_en": "About us",
     "label_ru": "О нас",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 2,
@@ -1190,21 +1451,21 @@
     "label_az": "Xidmətlər",
     "label_en": "Services",
     "label_ru": "Услуги",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 3,
     "parent_id": 0,
     "link": "@tests",
-    "new_tab": 1,
+    "new_tab": 0,
     "sort": 3,
     "status": 1,
-    "label_az": "Test bələdçisi",
-    "label_en": "Test guide",
-    "label_ru": "Справочник тестов",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "label_az": "Analiz axtarışı",
+    "label_en": "Find a test",
+    "label_ru": "Поиск анализов",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 4,
@@ -1216,8 +1477,8 @@
     "label_az": "Xəbərlər",
     "label_en": "News",
     "label_ru": "Новости",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 5,
@@ -1229,8 +1490,8 @@
     "label_az": "Filiallar",
     "label_en": "Branches",
     "label_ru": "Филиалы",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 6,
@@ -1242,8 +1503,8 @@
     "label_az": "Əlaqə",
     "label_en": "Contact",
     "label_ru": "Контакты",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 11,
@@ -1255,8 +1516,8 @@
     "label_az": "Biz kimik?",
     "label_en": "Who are we?",
     "label_ru": "Кто мы?",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 12,
@@ -1265,11 +1526,11 @@
     "new_tab": 0,
     "sort": 12,
     "status": 1,
-    "label_az": "Baxışımız və missiyamız",
-    "label_en": "Our vision and mission",
-    "label_ru": "Наше видение и миссия",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "label_az": "Missiyamız və baxışımız",
+    "label_en": "Our mission and vision",
+    "label_ru": "Наша миссия и видение",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 13,
@@ -1281,8 +1542,8 @@
     "label_az": "Komandamız",
     "label_en": "Our team",
     "label_ru": "Наша команда",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 14,
@@ -1294,8 +1555,8 @@
     "label_az": "Qalereya",
     "label_en": "Gallery",
     "label_ru": "Галерея",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 15,
@@ -1307,8 +1568,8 @@
     "label_az": "Suallar",
     "label_en": "FAQ",
     "label_ru": "Вопросы и ответы",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 21,
@@ -1320,8 +1581,8 @@
     "label_az": "Laborator istiqamətlər",
     "label_en": "Laboratory fields",
     "label_ru": "Лабораторные направления",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 22,
@@ -1330,50 +1591,89 @@
     "new_tab": 0,
     "sort": 22,
     "status": 1,
-    "label_az": "Fərdi xidmətlər",
-    "label_en": "Individual services",
-    "label_ru": "Индивидуальные услуги",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "label_az": "Pasiyentlər üçün",
+    "label_en": "For patients",
+    "label_ru": "Для пациентов",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 23,
     "parent_id": 2,
-    "link": "@page:4",
+    "link": "@page:5",
     "new_tab": 0,
     "sort": 23,
     "status": 1,
-    "label_az": "Korporativ xidmətlər",
-    "label_en": "Corporate services",
-    "label_ru": "Корпоративные услуги",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "label_az": "Evdə nümunə alma",
+    "label_en": "Home sampling",
+    "label_ru": "Забор на дому",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
-    "id": 25,
+    "id": 24,
+    "parent_id": 2,
+    "link": "@page:6",
+    "new_tab": 0,
+    "sort": 24,
+    "status": 1,
+    "label_az": "Həkimlər və laboratoriyalar üçün",
+    "label_en": "For doctors and laboratories",
+    "label_ru": "Для врачей и лабораторий",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "id": 26,
+    "parent_id": 2,
+    "link": "@page:4",
+    "new_tab": 0,
+    "sort": 26,
+    "status": 1,
+    "label_az": "Şirkətlər üçün",
+    "label_en": "For companies",
+    "label_ru": "Для компаний",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "id": 27,
     "parent_id": 2,
     "link": "@appointment",
     "new_tab": 0,
-    "sort": 25,
+    "sort": 27,
     "status": 1,
     "label_az": "Randevu al",
     "label_en": "Book a visit",
     "label_ru": "Записаться",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 41,
     "parent_id": 4,
-    "link": "@blog",
+    "link": "@cat:1",
     "new_tab": 0,
     "sort": 41,
     "status": 1,
     "label_az": "Xəbərlər",
     "label_en": "News",
     "label_ru": "Новости",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
+   },
+   {
+    "id": 43,
+    "parent_id": 4,
+    "link": "@cat:2",
+    "new_tab": 0,
+    "sort": 43,
+    "status": 1,
+    "label_az": "Məlumatlar",
+    "label_en": "Health info",
+    "label_ru": "Полезно знать",
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    },
    {
     "id": 42,
@@ -1385,8 +1685,8 @@
     "label_az": "E-bülleten",
     "label_en": "E-bulletin",
     "label_ru": "Э-бюллетень",
-    "created_at": "2026-12-01 20:51:42",
-    "updated_at": "2026-12-01 20:51:42"
+    "created_at": "2026-12-08 10:24:54",
+    "updated_at": "2026-12-08 10:24:54"
    }
   ]
  },
@@ -1421,14 +1721,13 @@
   "about_image": "uploads/seed/lab/lab-1.jpg",
   "about_badge_value": "2017",
   "stat1_value": "4000+",
-  "stat2_value": "10",
+  "stat2_value": "11",
   "stat3_value": "4",
   "stat4_value": "50+",
   "video_url": "",
   "og_image": "uploads/seed/lab/lab-1.jpg",
   "head_code": "",
   "body_code": "",
-  "show_quicklinks": "1",
   "show_services": "1",
   "show_about": "1",
   "show_team": "1",
@@ -1446,12 +1745,17 @@
   "services_kicker_az": "Xidmət sahələri",
   "services_kicker_en": "Fields of service",
   "services_kicker_ru": "Направления",
-  "services_title_az": "Bir damladan dəqiq cavaba",
-  "services_title_en": "From a single drop to a precise answer",
-  "services_title_ru": "От одной капли к точному ответу",
-  "services_text_az": "Tibbi biokimyadan molekulyar mikrobiologiyaya qədər 10 laborator istiqamət bir ünvanda.",
-  "services_text_en": "From medical biochemistry to molecular microbiology: 10 laboratory fields under one roof.",
-  "services_text_ru": "От медицинской биохимии до молекулярной микробиологии: 10 лабораторных направлений в одном месте.",
+  "services_title_az": "Analizlər və laborator müayinələr",
+  "services_title_en": "Tests and laboratory examinations",
+  "services_title_ru": "Анализы и лабораторные исследования",
+  "services_text_az": "Tibbi biokimyadan tibbi genetikaya qədər 11 laborator istiqamət bir ünvanda.",
+  "services_text_en": "From medical biochemistry to medical genetics: 11 laboratory fields under one roof.",
+  "services_text_ru": "От медицинской биохимии до медицинской генетики: 11 лабораторных направлений в одном месте.",
+  "test_synonyms": "TTQ, ТТГ, тиреотропный гормон = TSH\nümumi qan, ümumi qan analizi, общий анализ крови, ОАК = tam qan sayılması\nqan şəkəri, şəkər, сахар, сахар крови = qlükoza\nD vitamini, витамин D, витамин Д = vitamin D\nkolesterin, kolesterol, холестерин, cholesterol = xolesterol\nPCR, ПЦР = PZR",
+  "catalog_owner": "",
+  "catalog_reviewed": "",
+  "tests_external": "",
+  "tests_special": "",
   "about_kicker_az": "Biz kimik",
   "about_kicker_en": "Who we are",
   "about_kicker_ru": "Кто мы",

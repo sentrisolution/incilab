@@ -84,6 +84,21 @@ if ($r === 'media_json') {
     exit;
 }
 
+/* ---------- Analiz kataloqunu test.incilab.az-dan yenilə ---------- */
+if ($r === 'catalog_sync') {
+    if (is_post()) {
+        require_csrf();
+        require ROOT . '/app/catalog.php';
+        try {
+            $n = catalog_sync();
+            flash('Analiz kataloqu yeniləndi: ' . $n . ' test.');
+        } catch (Throwable $ex) {
+            flash($ex->getMessage(), 'error');
+        }
+    }
+    redirect(admin_url());
+}
+
 $GLOBALS['ENTITY'] = '';
 
 switch ($r) {
@@ -99,6 +114,8 @@ switch ($r) {
             $missing[$l] = (int)DB::val("SELECT COUNT(*) FROM posts WHERE title_$l = ''");
         }
         $popular = DB::all('SELECT id, title_az, views FROM posts ORDER BY views DESC LIMIT 5');
+        require ROOT . '/app/catalog.php';
+        $catalog = catalog_data();
         $title = 'İdarə paneli';
         $view = 'dashboard';
         break;

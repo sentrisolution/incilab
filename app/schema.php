@@ -77,3 +77,40 @@ function schema_sql(array $entities, string $driver): array
 
     return $sql;
 }
+
+/**
+ * Mövcud bazaya entities.php-də sonradan əlavə olunan sütunları/cədvəlləri əlavə edir.
+ * Hər sorğuda yox, yalnız entities.php dəyişəndə (fayl heşi ilə) işləyir.
+ */
+function schema_migrate(): void
+{
+    $hash = md5_file(ROOT . '/app/entities.php') . '-' . md5_file(__FILE__);
+    try {
+        $cur = DB::val("SELECT v FROM settings WHERE k = 'schema_hash'");
+    } catch (Throwable $e) {
+        return;
+    }
+    if ($cur === $hash) return;
+    $driver = DB::$driver;
+    $entities = entities();
+    foreach (schema_sql($entities, $driver) as $sql) {
+        if (stripos($sql, 'CREATE TABLE') === 0) {
+            try { DB::pdo()->exec($sql); } catch (Throwable $e) {}
+        }
+    }
+    foreach ($entities as $table => $def) {
+        $cols = $driver === 'sqlite'
+            ? array_column(DB::all("PRAGMA table_info($table)"), 'name')
+            : array_column(DB::all("SHOW COLUMNS FROM `$table`"), 'Field');
+        foreach ($def['fields'] as $f) {
+            $names = !empty($f['i18n']) ? array_map(fn($l) => $f['name'] . '_' . $l, array_keys(LANGS)) : [$f['name']];
+            foreach ($names as $n) {
+                if (!in_array($n, $cols, true)) {
+                    DB::pdo()->exec("ALTER TABLE " . DB::ident($table) . " ADD COLUMN $n " . schema_column_type($f, $driver));
+                }
+            }
+        }
+    }
+    if ($cur === null || $cur === false) DB::insert('settings', ['k' => 'schema_hash', 'v' => $hash]);
+    else DB::q("UPDATE settings SET v = ? WHERE k = 'schema_hash'", [$hash]);
+}

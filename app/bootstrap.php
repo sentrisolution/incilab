@@ -49,6 +49,9 @@ try {
     exit;
 }
 
+require ROOT . '/app/schema.php';
+schema_migrate();
+
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: strict-origin-when-cross-origin');
 header('X-Frame-Options: SAMEORIGIN');
