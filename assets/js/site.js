@@ -29,6 +29,22 @@
     c.addEventListener('change', function () { fld.hidden = !c.checked; });
   });
 
+  /* Ana səhifə xidmət kartları: iki sıradan artığı "Daha çox" ilə açılır */
+  var svcGrid = $('#svcGrid'), svcMore = $('[data-svc-more]');
+  if (svcGrid && svcMore) {
+    var svcCheck = function () {
+      if (svcGrid.classList.contains('is-open')) return;
+      svcMore.parentNode.hidden = !$$('.svc', svcGrid).some(function (c) { return getComputedStyle(c).display === 'none'; });
+    };
+    svcCheck();
+    window.addEventListener('resize', svcCheck);
+    svcMore.addEventListener('click', function () {
+      svcGrid.classList.add('is-open');
+      svcMore.setAttribute('aria-expanded', 'true');
+      svcMore.parentNode.hidden = true;
+    });
+  }
+
   /* Sticky header + yuxarı düyməsi */
   var header = $('#header'), toTop = $('#toTop');
   function onScroll() {

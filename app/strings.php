@@ -22,6 +22,7 @@ return [
     'close'             => ['az' => 'Bağla', 'en' => 'Close', 'ru' => 'Закрыть'],
     'language'          => ['az' => 'Dil', 'en' => 'Language', 'ru' => 'Язык'],
     'read_more'         => ['az' => 'Ətraflı', 'en' => 'Learn more', 'ru' => 'Подробнее'],
+    'show_more'         => ['az' => 'Daha çox', 'en' => 'Show more', 'ru' => 'Показать ещё'],
     'view_all'          => ['az' => 'Hamısına bax', 'en' => 'View all', 'ru' => 'Смотреть все'],
     'back_home'         => ['az' => 'Ana səhifəyə qayıt', 'en' => 'Back to home', 'ru' => 'На главную'],
     'appointment'       => ['az' => 'Randevu al', 'en' => 'Book a visit', 'ru' => 'Записаться'],

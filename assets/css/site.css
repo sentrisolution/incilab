@@ -198,6 +198,9 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 
 /* ---------- Xidmət kartları ---------- */
 .svc-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+/* Ana səhifə: yalnız iki dolu sıra, qalanı "Daha çox" ilə açılır */
+.svc-grid--rows:not(.is-open) > :nth-child(n+11) { display: none; }
+.svc-more { margin-top: 28px; text-align: center; }
 .svc { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; color: var(--text); transition: transform .3s var(--ease), box-shadow .3s, border-color .3s; }
 .svc:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: transparent; color: var(--text); }
 .svc__img { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--brand-50); }
@@ -668,6 +671,7 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 }
 @media (max-width: 1180px) {
   .svc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .svc-grid--rows:not(.is-open) > :nth-child(n+7) { display: none; }
   .pkg-grid, .team-grid, .post-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .qlinks__grid { grid-template-columns: repeat(2, 1fr); }
   .footer__grid { grid-template-columns: 1fr 1fr; }
@@ -705,6 +709,7 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
   .hide-md { display: none !important; }
   .container { padding-left: 16px; padding-right: 16px; }
   .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .svc-grid--rows:not(.is-open) > :nth-child(n+5) { display: none; }
   .svc__body { padding: 30px 14px 16px; }
   .svc h3 { font-size: .92rem; }
   .svc p { display: none; }

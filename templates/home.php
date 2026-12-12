@@ -77,9 +77,10 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
       </div>
       <a class="btn btn--line" href="<?= e(url('services')) ?>"><?= e(t('view_all')) ?><?= icon('arrow-right') ?></a>
     </div>
-    <div class="svc-grid">
+    <div class="svc-grid svc-grid--rows" id="svcGrid">
       <?php foreach ($services as $s) require ROOT . '/templates/partials/service-card.php'; ?>
     </div>
+    <div class="svc-more" hidden><button class="btn btn--line" type="button" data-svc-more aria-controls="svcGrid" aria-expanded="false"><?= e(t('show_more')) ?><?= icon('chevron-down') ?></button></div>
   </div>
 </section>
 <?php endif; ?>
