@@ -64,7 +64,35 @@
     };
   }
 
-  // Axtarış səhifəsi: ?q= nəticələrini göstər
+  // Saytın əsas axtarış səhifəsi (/axtaris, /en/search, /ru/poisk): analiz nəticələri
+  var TT = { az: ['Analiz', 'Heç nə tapılmadı.'], en: ['Test', 'Nothing found.'], ru: ['Анализ', 'Ничего не найдено.'] }[L] || ['Analiz', 'Heç nə tapılmadı.'];
+  document.addEventListener('DOMContentLoaded', function () {
+    var q = (new URLSearchParams(location.search).get('q') || '').trim().slice(0, 100);
+    var form = document.querySelector('main form.search-form');
+    if (!q || !form) return;
+    var input = form.querySelector('input[name="q"]');
+    if (input) input.value = q;
+    data().then(function (D) {
+      var r = search(D, q, 50), seg = D.seg[L] || D.seg.az;
+      var frag = document.createDocumentFragment();
+      var h = document.createElement('h2');
+      h.className = 'search-count'; h.setAttribute('aria-live', 'polite'); h.textContent = T[0] + ': ' + r.length;
+      frag.appendChild(h);
+      if (!r.length) { var e = document.createElement('div'); e.className = 'empty'; var p = document.createElement('p'); p.textContent = TT[1]; e.appendChild(p); frag.appendChild(e); }
+      var ul = document.createElement('ul'); ul.className = 'results';
+      r.forEach(function (it) {
+        var li = document.createElement('li'), a = document.createElement('a'), sm = document.createElement('small'), b = document.createElement('b');
+        a.href = seg + '/' + it.s; sm.textContent = TT[0].toLocaleUpperCase(L === 'az' ? 'tr' : L); b.textContent = it.n;
+        a.appendChild(sm); a.appendChild(b);
+        if (it.u) { var sp = document.createElement('span'); sp.textContent = it.u.length >= 150 ? it.u + '…' : it.u; a.appendChild(sp); }
+        li.appendChild(a); ul.appendChild(li);
+      });
+      frag.appendChild(ul);
+      form.parentNode.insertBefore(frag, form.nextSibling);
+    });
+  });
+
+  // Analizlər səhifəsi: ?q= nəticələrini göstər
   document.addEventListener('DOMContentLoaded', function () {
     var q = new URLSearchParams(location.search).get('q');
     var form = document.querySelector('main .container--narrow > .tsearch');
