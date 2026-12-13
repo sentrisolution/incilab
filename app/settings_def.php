@@ -46,6 +46,13 @@ return [
         'fields' => [
             ['name' => 'catalog_owner', 'label' => 'Kataloq məlumatlarının sahibi (məs. Keyfiyyət şöbəsi)', 'type' => 'text'],
             ['name' => 'catalog_reviewed', 'label' => 'Kataloqa son tibbi baxış tarixi (məs. 2026-12-08)', 'type' => 'text'],
+            ['name' => 'test_reviews', 'label' => 'Test üzrə məlumat sahibi və son baxış (hər sətir: "TSH = Biokimya şöbəsi; 2026-12-10")', 'type' => 'lines',
+             'hint' => 'Test adı kataloqdakı kimi. Sətir yoxdursa yuxarıdakı ümumi sahib və tarix göstərilir.'],
+            ['name' => 'catalog_criteria_approved', 'label' => 'Nümunə qəbulu meyarlarını təsdiqləyən və tarix (məs. Keyfiyyət şöbəsi, 2026-12-10)', 'type' => 'text',
+             'hint' => 'Doldurulanda kartda meyarlar "laboratoriyanın təsdiqlədiyi" kimi göstərilir; boşdursa "kataloqdan" yazılır.'],
+            ['name' => 'clinical_phone', 'label' => 'Həkimlər üçün klinik əlaqə telefonu', 'type' => 'text'],
+            ['name' => 'clinical_email', 'label' => 'Həkimlər üçün klinik əlaqə e-poçtu', 'type' => 'text'],
+            ['name' => 'clinical_note', 'label' => 'Klinik əlaqə: kim cavab verir, hansı saatlarda', 'type' => 'text', 'i18n' => true],
             ['name' => 'test_synonyms', 'label' => 'Təsdiqlənmiş sinonimlər: saytda axtarışda işləyir (hər sətir: "TTQ, ТТГ = TSH")', 'type' => 'lines',
              'hint' => 'Yalnız laboratoriyanın təsdiqlədiyi sətirləri bura yazın. Yoxlama: php app/catalog_check.php'],
             ['name' => 'test_synonyms_pending', 'label' => 'Təklif olunan sinonimlər: təsdiq gözləyir, saytda işləmir', 'type' => 'lines',

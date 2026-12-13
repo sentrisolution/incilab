@@ -235,6 +235,19 @@ function catalog_price(array $it): string
     return '';
 }
 
+/** Məlumat sahibi və son baxış: test üzrə sətir (test_reviews), yoxdursa ümumi. @return array{owner:string,date:string,own:bool} */
+function catalog_review(array $it): array
+{
+    foreach (lines_to_array(setting('test_reviews')) as $line) {
+        if (strpos($line, '=') === false) continue;
+        [$n, $rest] = array_map('trim', explode('=', $line, 2));
+        if (catalog_compact($n) !== $it['k_name']) continue;
+        $p = array_map('trim', explode(';', $rest, 2));
+        return ['owner' => $p[0], 'date' => $p[1] ?? '', 'own' => true];
+    }
+    return ['owner' => setting('catalog_owner'), 'date' => setting('catalog_reviewed'), 'own' => false];
+}
+
 /** Saytın yazı qaydası: uzun tire işlədilmir */
 function catalog_nodash(string $s): string
 {

@@ -48,23 +48,60 @@ $tatBasis = setting('catalog_tat_basis', true, t('test_tat_basis_default'));
       </div>
       <p class="tcard__disclaimer"><?= e(t('test_disclaimer')) ?></p>
 
-      <details class="tcard__pro">
+      <details class="tcard__pro" id="hekim">
         <summary><span><?= icon('stethoscope', 'ic') ?><?= e(t('test_for_doctor')) ?></span><i><?= icon('plus') ?></i></summary>
+        <?php
+          $names = array_values(array_unique(array_merge($it['abbr'], $it['syn'])));
+          $row = function (string $k, string $label) use (&$shown, $f) {
+              if (empty($f[$k])) return '';
+              $shown[] = $k;
+              return '<div><dt>' . e($label) . '</dt><dd lang="az">' . $f[$k] . '</dd></div>';
+          };
+          $crit = setting('catalog_criteria_approved');
+        ?>
         <dl class="tcard__dl">
+          <div><dt><?= e(t('doc_code')) ?></dt><dd><?= $it['code'] !== '' ? '<b>' . e($it['code']) . '</b>' : e(t('doc_code_none')) ?></dd></div>
+          <?php if ($names): ?><div><dt><?= e(t('doc_names')) ?></dt><dd lang="az"><?= e(implode(', ', $names)) ?></dd></div><?php endif; ?>
+        </dl>
+
+        <h3 class="tcard__sub"><?= e(t('doc_specimen')) ?></h3>
+        <dl class="tcard__dl">
+          <?php if (!empty($f['Nümunə növü'])): ?><div><dt><?= e(t('tf_sample')) ?></dt><dd lang="az"><?= $f['Nümunə növü'] ?></dd></div><?php endif; ?>
+          <?= $row('Nümunə qabı', $fieldLabel('Nümunə qabı')) ?>
+          <?= $row('Nümunə miqdarı', $fieldLabel('Nümunə miqdarı')) ?>
+          <div><dt><?= e(t('tf_tat')) ?></dt><dd><?= !empty($f['Nəticə vermə zamanı']) ? '<span lang="az">' . $f['Nəticə vermə zamanı'] . '</span>' : e(setting('catalog_tat_note', true, t('test_tat_default'))) ?> <small class="tcard__basis"><b><?= e(t('test_tat_basis')) ?>:</b> <?= e($tatBasis) ?></small></dd></div>
+        </dl>
+
+        <h3 class="tcard__sub"><?= e(t('doc_method')) ?></h3>
+        <dl class="tcard__dl">
+          <?= $row('İş prinsipi', $fieldLabel('İş prinsipi')) ?>
+          <?= $row('Testin tərkibi', $fieldLabel('Testin tərkibi')) ?>
+          <?= $row('Referens', $fieldLabel('Referens')) ?>
           <?php if (!empty($f['İstifadəsi'])): ?><div><dt><?= e(t('test_usage')) ?></dt><dd lang="az"><?= $f['İstifadəsi'] ?></dd></div><?php endif; ?>
-          <?php foreach (CATALOG_DOCTOR_FIELDS as $k): if (empty($f[$k])) continue; $shown[] = $k; ?>
-            <div><dt><?= e($fieldLabel($k)) ?></dt><dd lang="az"><?= $f[$k] ?></dd></div>
-          <?php endforeach; ?>
-          <?php foreach ($f as $k => $h): if (in_array($k, $shown, true) || preg_match('/^Qiym[əe]t/u', $k)) continue; ?>
+          <?php foreach ($f as $k => $h): if (in_array($k, $shown, true) || in_array($k, ['Nümunədən imtina səbəbləri'], true) || preg_match('/^Qiym[əe]t/u', $k)) continue; ?>
             <div><dt lang="az"><?= e($k) ?></dt><dd lang="az"><?= $h ?></dd></div>
           <?php endforeach; ?>
         </dl>
-        <p class="tcard__contact"><?= e(t('test_clinical_contact')) ?>
-          <?php if ($doctorsPage): ?><a href="<?= e(page_url($doctorsPage)) ?>"><?= e(tr($doctorsPage, 'title')) ?></a><?php endif; ?>
-          <?php if (setting('email')): ?> · <a href="mailto:<?= e(setting('email')) ?>"><?= e(setting('email')) ?></a><?php endif; ?>
+
+        <?php if (!empty($f['Nümunədən imtina səbəbləri']) || !empty($f['Nümunənin alınma qaydası'])): ?>
+        <h3 class="tcard__sub"><?= e(t('doc_criteria')) ?></h3>
+        <dl class="tcard__dl">
+          <?php if (!empty($f['Nümunənin alınma qaydası'])): ?><div><dt><?= e(t('tf_collection')) ?></dt><dd lang="az"><?= $f['Nümunənin alınma qaydası'] ?></dd></div><?php endif; ?>
+          <?php if (!empty($f['Nümunədən imtina səbəbləri'])): ?><div><dt><?= e($fieldLabel('Nümunədən imtina səbəbləri')) ?></dt><dd lang="az"><?= $f['Nümunədən imtina səbəbləri'] ?></dd></div><?php endif; ?>
+        </dl>
+        <p class="tcard__note"><?= $crit !== '' ? icon('check', 'ic ic--xs') . e(t('doc_criteria_ok')) . ': ' . e($crit) : e(t('doc_criteria_src')) ?></p>
+        <?php endif; ?>
+
+        <h3 class="tcard__sub"><?= e(t('doc_contact')) ?></h3>
+        <p class="tcard__contact">
+          <?= e(setting('clinical_note', true, t('test_clinical_contact'))) ?><br>
+          <?php $cph = setting('clinical_phone'); $cem = setting('clinical_email') ?: setting('email'); ?>
+          <?php if ($cph): ?><a href="<?= e(tel_href($cph)) ?>"><?= icon('phone', 'ic ic--xs') ?><?= e($cph) ?></a> · <?php endif; ?>
+          <?php if ($cem): ?><a href="mailto:<?= e($cem) ?>?subject=<?= rawurlencode($it['name']) ?>"><?= icon('mail', 'ic ic--xs') ?><?= e($cem) ?></a><?php endif; ?>
+          <?php if ($doctorsPage): ?> · <a href="<?= e(page_url($doctorsPage)) ?>"><?= e(tr($doctorsPage, 'title')) ?></a><?php endif; ?>
         </p>
       </details>
-      <?php require ROOT . '/templates/partials/catalog-source.php'; ?>
+      <?php $srcItem = $it; require ROOT . '/templates/partials/catalog-source.php'; ?>
     </article>
     <aside class="aside">
       <div class="aside__box">

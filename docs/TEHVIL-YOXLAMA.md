@@ -66,6 +66,11 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 19 | Qiymətlərin açıqlanması və qiymət mənbəyi | Admin: Parametrlər | Orta | Rəhbərlik | Təsdiq | Açar söndürülüb; kataloqa "Qiymət" sahəsi əlavə edilsə o əsas götürülür |
 | 19 | Kənar laboratoriyada icra edilən və xüsusi şərtli testlərin siyahısı | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | Boşdur |
 | 19 | Nəticə müddəti kataloqda yalnız 7 testdə var | test.incilab.az | Orta | Kataloq komandası | Gözləyir | Əlavə edilsə kartda avtomatik görünəcək |
+| 20 | Həkim və tərəfdaş hissəsi: daxili kod, alternativ adlar, nümunə və cavab müddəti, metod və texniki məlumat, nümunə qəbulu meyarları, klinik əlaqə | Analiz kartı | Yüksək | Sentri | Hazır | Mayo (nümunə + müddət) və ARUP (alternativ adlar) nümunəsində |
+| 20 | Məlumat sahibi və son baxış: ümumi və test üzrə | Admin: Parametrlər, Analiz kataloqu | Orta | Sentri | Hazır | Kartın altında göstərilir |
+| 20 | Məlumat sahibi, son baxış tarixi, qəbul meyarlarını təsdiqləyən | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | Boşdur; meyarlar hazırda "Mənbə: laboratoriyanın test kataloqu" kimi göstərilir |
+| 20 | Klinik əlaqə telefonu, e-poçtu, cavab verən və saatlar | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | Boşdur; ümumi e-poçt və "Həkimlər üçün" səhifəsi göstərilir |
+| 20 | Daxili test kodu | test.incilab.az | Yüksək | Kataloq komandası | Gözləyir | Kartda "kataloqda hələ kod yoxdur" yazılır; sahə əlavə edilsə avtomatik |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
