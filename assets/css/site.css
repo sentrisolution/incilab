@@ -425,6 +425,21 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .br__list .ic { color: var(--brand); margin-top: 2px; }
 .br__list a { color: var(--ink); font-weight: 600; }
 .br .link-arrow { margin-top: auto; }
+.br__list small, .br-common small { display: block; font-size: .76rem; font-weight: 600; color: var(--muted); }
+.br__svc { margin: 0 0 18px; font-size: .9rem; }
+.br__svc small { display: block; font-size: .76rem; font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+.br__svc ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.br__svc li { padding: 4px 10px; border-radius: 999px; background: var(--brand-50); color: var(--ink); }
+.br-common { margin-bottom: 28px; padding: 22px 26px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--white); }
+.br-common__title { font-size: 1.05rem; margin: 0 0 14px; }
+.br-common ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; font-size: .94rem; }
+.br-common li { display: flex; gap: 10px; align-items: flex-start; }
+.br-common .ic { color: var(--brand); margin-top: 2px; }
+.br-common a { color: var(--ink); font-weight: 600; }
+.br-closed { margin-top: 36px; display: grid; gap: 14px; }
+.br-closed h2 { font-size: 1.2rem; margin: 0; }
+.timeline__note { font-size: .92rem; color: var(--muted); }
+.timeline__status { display: block; color: var(--muted); font-size: .84rem; }
 
 /* ---------- Qalereya ---------- */
 .masonry { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }

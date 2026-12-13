@@ -69,6 +69,14 @@ return [
     'other_services'    => ['az' => 'Digər xidmət sahələri', 'en' => 'Other fields', 'ru' => 'Другие направления'],
     'view_tests'        => ['az' => 'Testlərə bax', 'en' => 'View tests', 'ru' => 'Смотреть тесты'],
     'download'          => ['az' => 'Yüklə', 'en' => 'Download', 'ru' => 'Скачать'],
+    'sample_hours'      => ['az' => 'Nümunə qəbulu', 'en' => 'Sample collection', 'ru' => 'Приём образцов'],
+    'holiday_hours'     => ['az' => 'Həftəsonu və bayram günləri', 'en' => 'Weekends and public holidays', 'ru' => 'Выходные и праздничные дни'],
+    'branches_common'   => ['az' => 'Bütün filiallar üçün', 'en' => 'For all branches', 'ru' => 'Для всех филиалов'],
+    'branch_phone'      => ['az' => 'Filialın telefonu', 'en' => 'Branch phone', 'ru' => 'Телефон филиала'],
+    'branch_services'   => ['az' => 'Bu filialda qəbul olunur', 'en' => 'Accepted at this branch', 'ru' => 'Принимается в этом филиале'],
+    'branches_closed'   => ['az' => 'Fəaliyyəti dayandırılmış filiallar', 'en' => 'Closed branches', 'ru' => 'Закрытые филиалы'],
+    'branch_closed_default' => ['az' => 'Bu filial hazırda fəaliyyət göstərmir. Əvvəlki nəticələrinizi onlayn nəticə bölməsindən və ya qaynar xətt vasitəsilə ala bilərsiniz.', 'en' => 'This branch is currently closed. You can get your earlier results in the online results section or through our hotline.', 'ru' => 'Этот филиал сейчас не работает. Прежние результаты можно получить в разделе онлайн-результатов или по горячей линии.'],
+    'history_note'      => ['az' => 'Tarixçədə hər il üzrə həmin vaxtkı hadisələr göstərilir. Hazırda fəaliyyət göstərən filialların siyahısı:', 'en' => 'The history lists events as they happened at the time. For branches currently open, see:', 'ru' => 'В истории указаны события того времени. Действующие сейчас филиалы:'],
     'main_lab'          => ['az' => 'Mərkəzi laboratoriya', 'en' => 'Central laboratory', 'ru' => 'Центральная лаборатория'],
 
     // Xəbərlər

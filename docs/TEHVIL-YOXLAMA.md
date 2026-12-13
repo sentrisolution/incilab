@@ -43,6 +43,18 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 16 | Pasiyentlər üçün: karqo çağırışı götürüldü, əvvəlcə laboratoriya ilə əlaqə | /pasiyentler-ucun | Yüksək | Sentri | Hazır | Əlaqə səhifəsinə keçid |
 | 16 | Qəbul edilən nümunələr və təsdiqlənmiş logistika xidməti | /pasiyentler-ucun | Yüksək | Laboratoriya | Təsdiq | Məlum olanda mətnə əlavə ediləcək |
 | 16 | "Düzgün testi seçməyə kömək edirik" əvəzinə "Analiz üzrə məlumat": hazırlıq, nümunə, filial, müddət; seçim və şərh həkimdədir | /pasiyentler-ucun | Yüksək | Sentri | Hazır | |
+| 17 | Filial, tarixçə, keyfiyyət və göstəricilər bir mənbədən: header, footer, əlaqə, schema.org, xidmət səhifələri, randevu, komanda Filiallar bölməsindən oxuyur | Bütün sayt | Yüksək | Sentri | Hazır | Parametrlərdəki ayrıca ünvan və xəritə linki silindi |
+| 17 | Ümumi iş saatı, nümunə qəbul saatı, həftəsonu/bayram rejimi bir dəfə göstərilir; kartda yalnız fərqlidirsə | /filiallar | Yüksək | Sentri | Hazır | |
+| 17 | Xəritə keçidi yalnız təsdiqlənmiş nöqtə (enlik, uzunluq) ilə; mətn axtarışı ləğv edildi | /filiallar, /elaqe | Yüksək | Sentri | Hazır | Nöqtə yazılmayana qədər xəritə keçidi görünmür |
+| 17 | Hər filial üçün küçə və bina, xəritə nöqtəsi, giriş/mərtəbə, lokal telefon, qəbul saatı, həftəsonu/bayram rejimi, qəbul etdiyi xidmətlər | Admin: Filiallar | Yüksək | Laboratoriya | Təsdiq | Admin panelin əsas səhifəsində çatışmayanların siyahısı var |
+| 17 | Ümumi nümunə qəbul saatı və həftəsonu/bayram rejimi | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | Boşdur |
+| 17 | Gəncə və Sumqayıtın cari statusu | Admin: Tariximiz, Filiallar | Yüksək | Rəhbərlik | Təsdiq | Tarixçədə "cari status qeydi" sahəsi və girişdə izah var; bağlanıbsa qeyd yazılsın |
+| 17 | Bağlanmış filial üzrə əvvəlki nəticələrin alınması bildirişi | Admin: Filiallar (status "Fəaliyyəti dayandırılıb") | Orta | Rəhbərlik | Təsdiq | Lazım olarsa filial bu statusla əlavə edilir, mətn yazılır |
+| 17 | 2017 tarixi | Ana səhifə nişanı, slayd | Orta | Rəhbərlik | Təsdiq | Nişan Tariximiz bölməsinin ilk ilindən götürülür |
+| 17 | Filial (4), istiqamət (11), test sayı | Ana səhifə, Haqqımızda | Orta | Sentri | Hazır | Bazadan avtomatik: aktiv filial, xidmət sahələri, kataloqdakı analiz sayı (1059) |
+| 17 | "4000+ test" və "10 istiqamət" mətnlərdən çıxarıldı | Slayd, SEO, üstünlüklər | Orta | Sentri | Hazır | Başqa müəssisənin göstəricisi ilə qarışmasın deyə |
+| 17 | 4000+ test və 50+ əməkdaş | Admin: Parametrlər, Statistika | Orta | Rəhbərlik | Təsdiq | Yalnız İnci Laboratoriyalarına aid və təsdiqlənmiş rəqəm yazılsın; o vaxta qədər göstərilmir |
+| 17 | Acıbadem Labmed əməkdaşlığının cari statusu | Admin: Tariximiz, Keyfiyyət | Orta | Rəhbərlik | Təsdiq | Yalnız tarixçədə 2019 hadisəsi kimi qalıb ("2002-ci ildən" ifadəsi çıxarıldı); keyfiyyət siyahısından götürüldü |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |

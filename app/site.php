@@ -62,6 +62,144 @@ function active_rows(string $table, string $extra = '', array $params = [], stri
     return DB::all("SELECT * FROM $table WHERE status = 1 $extra ORDER BY $order", $params);
 }
 
+/* ---------- Filiallar, tarixçə, göstəricilər: bir mənbə ---------- */
+
+/** Fəaliyyətdə olan filiallar (state boş və ya active). */
+function branches_active(): array
+{
+    static $rows = null;
+    return $rows ??= active_rows('branches', "AND (state = '' OR state = 'active')");
+}
+
+/** Fəaliyyəti dayandırılmış, amma əvvəlki nəticələr üçün bildirişi saytda qalan filiallar. */
+function branches_closed(): array
+{
+    return active_rows('branches', "AND state = 'closed'");
+}
+
+/** Saytın əsas ünvanı: "Mərkəzi laboratoriya" işarəli filial, yoxdursa ilk filial. */
+function main_branch(): ?array
+{
+    $rows = branches_active();
+    foreach ($rows as $b) if ($b['is_main']) return $b;
+    return $rows[0] ?? null;
+}
+
+/** Tam ünvan: küçə, bina + şəhər. Küçə yoxdursa boş qaytarır (müəssisə adı ünvan sayılmır). */
+function branch_address(?array $b, ?string $lang = null): string
+{
+    if (!$b) return '';
+    $a = tr($b, 'address', true, $lang);
+    return $a === '' ? '' : $a . (tr($b, 'city', true, $lang) ? ', ' . tr($b, 'city', true, $lang) : '');
+}
+
+/** Təsdiqlənmiş xəritə nöqtəsi: ['link' => ..., 'embed' => ...] və ya null. Mətn axtarışı işlədilmir. */
+function branch_map(?array $b): ?array
+{
+    if (!$b) return null;
+    $lat = str_replace(',', '.', trim((string)($b['lat'] ?? '')));
+    $lng = str_replace(',', '.', trim((string)($b['lng'] ?? '')));
+    if (!is_numeric($lat) || !is_numeric($lng)) return null;
+    $ll = $lat . ',' . $lng;
+    return [
+        'link' => 'https://www.google.com/maps/search/?api=1&query=' . $ll,
+        'embed' => 'https://maps.google.com/maps?q=' . $ll . '&z=17&output=embed',
+        'lat' => (float)$lat, 'lng' => (float)$lng,
+    ];
+}
+
+/** Filial sahəsi, boşdursa Parametrlərdəki ümumi dəyər. $own true olanda yalnız filialın öz dəyəri. */
+function branch_hours(array $b, string $field, bool $own = false): string
+{
+    $v = tr($b, $field);
+    if ($v !== '' || $own) return $v;
+    $map = ['hours' => 'working_hours', 'sample_hours' => 'sample_hours', 'holiday_hours' => 'holiday_hours'];
+    return setting($map[$field] ?? $field, true);
+}
+
+/** Həkimin filialı: Filiallar bölməsindəki ad (yalnız fəaliyyətdə olan filial). */
+function member_branch(array $m): string
+{
+    static $names = null;
+    if ($names === null) {
+        $names = [];
+        foreach (branches_active() as $b) $names[(int)$b['id']] = tr($b, 'name');
+    }
+    return $names[(int)($m['branch_id'] ?? 0)] ?? '';
+}
+
+/** Tarixçədəki ilk il (məs. 2017). */
+function history_first_year(): string
+{
+    try {
+        return (string)DB::val("SELECT MIN(year) FROM history WHERE status = 1 AND year <> ''");
+    } catch (Throwable $e) {
+        return '';
+    }
+}
+
+/**
+ * Statistika rəqəmi. Mənbədən hesablananlar: {branches} filial sayı, {services} xidmət sahələri,
+ * {tests} kataloqdakı analiz sayı, {since} tarixçənin ilk ili. Qalanı admin paneldə yazıldığı kimi.
+ */
+function stat_value(string $v): string
+{
+    return preg_replace_callback('/\{(branches|services|tests|since)\}/', function ($m) {
+        switch ($m[1]) {
+            case 'branches': return (string)count(branches_active());
+            case 'services': return (string)count(active_rows('services'));
+            case 'tests':
+                require_once ROOT . '/app/catalog.php';
+                return (string)count(catalog_data()['items'] ?? []);
+            default: return history_first_year();
+        }
+    }, $v);
+}
+
+/** Saytdakı statistika blokları (ana səhifə və Haqqımızda) üçün vahid siyahı. */
+function site_stats(): array
+{
+    $out = [];
+    for ($i = 1; $i <= 4; $i++) {
+        $v = trim(stat_value(setting("stat{$i}_value")));
+        if ($v !== '' && $v !== '0') $out[] = [$v, setting("stat{$i}_label", true)];
+    }
+    return $out;
+}
+
+/** Səhifə mətnindəki [tarixce] və [standartlar] yerinə ayrıca bölmələrdən idarə olunan bloklar qoyulur. */
+function page_blocks(string $html): string
+{
+    if (strpos($html, '[tarixce]') !== false) {
+        $rows = active_rows('history', '', [], 'sort ASC, year ASC, id ASC');
+        $b = '';
+        if ($rows) {
+            $b = '<p class="timeline__note">' . e(t('history_note')) . ' <a href="' . e(url('branches')) . '">' . e(t('branches')) . '</a></p><ul class="timeline">';
+            foreach ($rows as $r) {
+                $b .= '<li><b>' . e($r['year']) . '</b>' . e(tr($r, 'text'))
+                    . (tr($r, 'note') ? ' <small class="timeline__status">' . e(tr($r, 'note')) . '</small>' : '') . '</li>';
+            }
+            $b .= '</ul>';
+        }
+        $html = preg_replace('~(<p>\s*)?\[tarixce\](\s*</p>)?~', $b, $html);
+    }
+    if (strpos($html, '[standartlar]') !== false) {
+        $rows = active_rows('standards');
+        $b = '';
+        if ($rows) {
+            $b = '<ul>';
+            foreach ($rows as $r) {
+                $name = e($r['name']);
+                if ($r['url']) $name = '<a href="' . e($r['url']) . '" target="_blank" rel="noopener">' . $name . '</a>';
+                $b .= '<li><strong>' . $name . '</strong>' . (tr($r, 'text') ? ': ' . e(tr($r, 'text')) : '') . '</li>';
+            }
+            $b .= '</ul>';
+        }
+        $html = preg_replace('~(<p>\s*)?\[standartlar\](\s*</p>)?~', $b, $html);
+    }
+    return $html;
+}
+
 function find_by_slug(string $table, string $slug): ?array
 {
     $l = lang();
@@ -267,9 +405,9 @@ function site_team(): void
 
 function site_branches(): void
 {
-    render('branches', ['branches' => active_rows('branches')], [
+    render('branches', ['branches' => branches_active(), 'closed' => branches_closed()], [
         'title' => page_title(t('branches')),
-        'desc' => setting('address', true) . ' · ' . setting('phone'),
+        'desc' => implode(' · ', array_filter(array_map(fn($b) => tr($b, 'name') . (branch_address($b) ? ', ' . branch_address($b) : ''), branches_active()))),
         'alt' => alt_route('branches'),
     ]);
 }
@@ -433,7 +571,7 @@ function site_contact(): void
     }
     render('contact', ['state' => $state], [
         'title' => page_title(t('contact')),
-        'desc' => setting('address', true) . ' · ' . setting('phone') . ' · ' . setting('email'),
+        'desc' => implode(' · ', array_filter([branch_address(main_branch()), setting('phone'), setting('email')])),
         'alt' => alt_route('contact'),
     ]);
 }

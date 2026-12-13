@@ -14,8 +14,8 @@ $phones = array_filter([setting('hotline'), setting('phone'), setting('phone2')]
       <?php if (setting('email')): ?>
       <div class="c-card reveal"><span><?= icon('mail') ?></span><div><small><?= e(up(t('email'))) ?></small><a href="mailto:<?= e(setting('email')) ?>"><?= e(setting('email')) ?></a></div></div>
       <?php endif; ?>
-      <?php if (setting('address', true)): ?>
-      <div class="c-card reveal"><span><?= icon('pin') ?></span><div><small><?= e(up(t('address'))) ?></small><p><?= e(setting('address', true)) ?></p><a class="c-card__map" href="https://www.google.com/maps/search/?api=1&amp;query=<?= rawurlencode(setting('address_az') ?: setting('address', true)) ?>" target="_blank" rel="noopener"><?= icon('pin', 'ic ic--xs') ?><?= e(t('open_map')) ?></a></div></div>
+      <?php $mb = main_branch(); $ma = branch_address($mb); $mm = branch_map($mb); if ($ma): ?>
+      <div class="c-card reveal"><span><?= icon('pin') ?></span><div><small><?= e(up(t('address'))) ?></small><p><?= e($ma) ?></p><?php if ($mm): ?><a class="c-card__map" href="<?= e($mm['link']) ?>" target="_blank" rel="noopener"><?= icon('pin', 'ic ic--xs') ?><?= e(t('open_map')) ?></a><?php endif; ?><a class="c-card__map" href="<?= e(url('branches')) ?>"><?= icon('pin', 'ic ic--xs') ?><?= e(t('branches')) ?></a></div></div>
       <?php endif; ?>
       <?php if (setting('working_hours', true)): ?>
       <div class="c-card reveal"><span><?= icon('clock') ?></span><div><small><?= e(up(t('working_hours'))) ?></small><p><?= e(setting('working_hours', true)) ?></p></div></div>
@@ -28,8 +28,8 @@ $phones = array_filter([setting('hotline'), setting('phone'), setting('phone2')]
     </div>
   </div>
 </section>
-<?php if (setting('map_embed')): ?>
+<?php if (!empty($mm)): ?>
 <section class="map">
-  <iframe src="<?= e(setting('map_embed')) ?>" title="<?= e(t('map')) ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  <iframe src="<?= e($mm['embed']) ?>" title="<?= e(t('map')) ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 </section>
 <?php endif; ?>

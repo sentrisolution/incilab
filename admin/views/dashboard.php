@@ -1,6 +1,6 @@
 <?php
 defined('ROOT') || exit;
-/** @var array $counts @var int $unread @var array $messages @var array $missing @var array $popular */
+/** @var array $counts @var int $unread @var array $messages @var array $missing @var array $popular @var array $branchGaps @var array $commonGaps */
 $labels = ['posts' => ['Xəbərlər', 'pen'], 'services' => ['Xidmət sahələri', 'flask'], 'team' => ['Komandamız', 'users'], 'branches' => ['Filiallar', 'pin'], 'gallery' => ['Qalereya', 'camera']];
 ?>
 <div class="cards">
@@ -39,6 +39,13 @@ $labels = ['posts' => ['Xəbərlər', 'pen'], 'services' => ['Xidmət sahələri
     <form method="post" action="<?= e(admin_url('catalog_sync')) ?>" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='Yenilənir...'">
       <?= csrf_field() ?><button class="btn btn--sm" type="submit"><?= icon('refresh') ?>Kataloqu indi yenilə</button>
     </form>
+    <?php if ($branchGaps || $commonGaps): ?>
+    <div class="panel__head" style="margin-top:22px"><h2>Filiallarda təsdiqlənməli məlumat</h2><a href="<?= e(admin_url('list', ['e' => 'branches'])) ?>">Filiallar</a></div>
+    <ul class="muted">
+      <?php foreach ($branchGaps as $bg): ?><li><a href="<?= e(admin_url('edit', ['e' => 'branches', 'id' => $bg['id']])) ?>"><?= e($bg['name']) ?></a>: <?= e(implode(', ', $bg['gaps'])) ?></li><?php endforeach; ?>
+      <?php if ($commonGaps): ?><li><a href="<?= e(admin_url('settings')) ?>">Parametrlər</a>: <?= e(implode(', ', $commonGaps)) ?></li><?php endif; ?>
+    </ul>
+    <?php endif; ?>
     <div class="panel__head" style="margin-top:22px"><h2>Tərcümə vəziyyəti (xəbərlər)</h2></div>
     <p class="muted">İngilis dilində tərcüməsi olmayan xəbər: <b><?= $missing['en'] ?></b> · Rus dilində: <b><?= $missing['ru'] ?></b><br><small>Tərcüməsi olmayan xəbərlər həmin dilin saytında göstərilmir.</small></p>
     <?php if ($popular): ?>

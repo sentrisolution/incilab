@@ -3,7 +3,7 @@ defined('ROOT') || exit;
 /** @var array $s @var array $others */
 $heroTitle = tr($s, 'title'); $heroText = tr($s, 'excerpt'); $crumbs = [t('services') => url('services'), tr($s, 'title') => null];
 require ROOT . '/templates/partials/page-hero.php';
-$branchRows = DB::all('SELECT * FROM branches WHERE status = 1 ORDER BY sort, id');
+$branchRows = branches_active();
 $cq = trim((string)$s['catalog_query']);
 ?>
 <section class="section">
@@ -15,9 +15,10 @@ $cq = trim((string)$s['catalog_query']);
       <h2><?= e(t('where_to_apply')) ?></h2>
       <ul class="br-mini">
         <?php foreach ($branchRows as $b): ?>
-          <li><b><?= e(tr($b, 'name')) ?></b><span><?= e(trim(tr($b, 'address') . (tr($b, 'address') && tr($b, 'city') ? ', ' : '') . tr($b, 'city'))) ?></span><?php if (tr($b, 'hours')): ?><small><?= e(tr($b, 'hours')) ?></small><?php endif; ?></li>
+          <li><b><?= e(tr($b, 'name')) ?></b><span><?= e(branch_address($b) ?: trim(tr($b, 'venue') . (tr($b, 'venue') ? ', ' : '') . tr($b, 'city'))) ?></span><?php if ($v = branch_hours($b, 'sample_hours', true) ?: branch_hours($b, 'hours', true)): ?><small><?= e($v) ?></small><?php endif; ?></li>
         <?php endforeach; ?>
       </ul>
+      <?php if ($v = setting('sample_hours', true) ?: setting('working_hours', true)): ?><p class="muted"><?= icon('clock', 'ic ic--xs') ?> <?= e($v) ?></p><?php endif; ?>
       <p><a class="link-arrow" href="<?= e(url('branches')) ?>"><?= e(t('branches')) ?><?= icon('arrow-right') ?></a></p>
       <?php endif; ?>
       <div class="btn-row">

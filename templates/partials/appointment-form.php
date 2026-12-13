@@ -2,7 +2,7 @@
 defined('ROOT') || exit;
 /** Randevu forması: ana səhifədə, randevu səhifəsində və xidmət səhifələrində istifadə olunur. @var string|null $apptId */
 $fid = $apptId ?? 'ap';
-$branchRows = DB::all('SELECT * FROM branches WHERE status = 1 ORDER BY sort, id');
+$branchRows = branches_active();
 $svcRows = DB::all('SELECT * FROM services WHERE status = 1 ORDER BY sort, id');
 $preset = $apptPreset ?? '';
 $presetTest = trim(mb_substr((string)($_GET['test'] ?? ''), 0, 150));

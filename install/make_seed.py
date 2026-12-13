@@ -85,28 +85,40 @@ SEG = {'az': {'tests': 'analizler', 'branches': 'filiallar', 'appointment': 'ran
 def U(l, route):
     return '{{BASE}}' + LP[l] + '/' + SEG[l][route]
 
-timeline = [
+# Tarixçə: keçmiş hadisələr (cari status ayrıca "note" sahəsində, rəhbərlik təsdiqləyəndə doldurulur)
+HISTORY = [
     ('2017', T('Bakıda, HB Güven Klinikasının daxilində ilk laboratoriya fəaliyyətə başladı.')),
     ('2018', T('Payızda Tovuz laboratoriyası açıldı. İlin sonunda Bakıda Mərkəzi Laboratoriya istifadəyə verildi.')),
-    ('2019', T('2002-ci ildən fəaliyyət göstərən Acıbadem Labmed laboratoriyası ilə əməkdaşlıq müqaviləsi imzalandı.')),
+    ('2019', T('Acıbadem Labmed laboratoriyası ilə əməkdaşlıq müqaviləsi imzalandı.',
+               'A cooperation agreement was signed with Acıbadem Labmed laboratory.',
+               'Подписан договор о сотрудничестве с лабораторией Acıbadem Labmed.')),
     ('2020', T('Sumqayıt laboratoriyası fəaliyyətə başladı.')),
 ]
-quality = [('ISO 15189', T('Tibbi laboratoriyalar üçün akkreditasiya tələblərinə uyğunlaşma')),
-           ('EUCAST', T('Antimikrob həssaslıq testləri üzrə Avropa standartları')),
-           ('CLSI', T('Klinik və laborator standartlar institutu')),
-           ('Acıbadem Labmed', T('2019-cu ildən əməkdaşlıq'))]
+for i, (y, txt) in enumerate(HISTORY, 1):
+    row = {'year': y, 'sort': i, 'status': 1}
+    i18n(row, 'text', txt)
+    i18n(row, 'note', {'az': '', 'en': '', 'ru': ''})
+    add('history', row)
+# Keyfiyyət: Acıbadem əməkdaşlığının cari statusu təsdiqlənənə qədər bu siyahıda yoxdur (yalnız tarixçədə)
+STANDARDS = [('ISO 15189', T('Tibbi laboratoriyalar üçün akkreditasiya tələblərinə uyğunlaşma')),
+             ('EUCAST', T('Antimikrob həssaslıq testləri üzrə Avropa standartları')),
+             ('CLSI', T('Klinik və laborator standartlar institutu'))]
+for i, (n, txt) in enumerate(STANDARDS, 1):
+    row = {'name': n, 'url': '', 'sort': i, 'status': 1}
+    i18n(row, 'text', txt)
+    add('standards', row)
 about_p1 = T('İnci Laboratoriyaları klinik laborator diaqnostikanın bütün sahələrində, biokimya, mikrobiologiya, immunologiya və molekulyar genetika üzrə xidmət göstərir. Laboratoriyamızda tam avtomatlaşdırılmış biokimyəvi, mikrobioloji, immunoloji və genetik analizatorlardan istifadə olunur.',
              'İnci Laboratories provides services in every field of clinical laboratory diagnostics: biochemistry, microbiology, immunology and molecular genetics. Our laboratory uses fully automated biochemical, microbiological, immunological and genetic analysers.',
              'Лаборатории İnci оказывают услуги во всех областях клинической лабораторной диагностики: биохимии, микробиологии, иммунологии и молекулярной генетике. В нашей лаборатории используются полностью автоматизированные биохимические, микробиологические, иммунологические и генетические анализаторы.')
-about_p2 = T('Xidmətlərimizdə EUCAST, CLSI və ISO kimi müstəqil qurumların keyfiyyət standartları əsas istiqamət götürülür. Laboratoriyamız fəaliyyətini ISO 15189 akkreditasiyasının tələblərinə uyğunlaşdırır.')
+about_p2 = T('Xidmətlərimizdə müstəqil qurumların keyfiyyət standartları əsas götürülür. Onların siyahısı aşağıda verilib.',
+             'Our work follows quality standards set by independent bodies, listed below.',
+             'В работе мы опираемся на стандарты качества независимых организаций; их список приведён ниже.')
 h = {k: T(k) for k in ('Tariximiz', 'Etibar edilən standartlar.', 'Baxışımız', 'Missiyamız')}
 about_html = {}
 for l in ('az', 'en', 'ru'):
-    tl = ''.join(f'<li><b>{y}</b>{t[l]}</li>' for y, t in timeline)
-    q = ''.join(f'<li><strong>{n}</strong>: {t[l]}</li>' for n, t in quality)
     about_html[l] = (f'<p>{about_p1[l]}</p><p>{about_p2[l]}</p>'
-                     f'<h2>{h["Tariximiz"][l]}</h2><ul class="timeline">{tl}</ul>'
-                     f'<h2>{h["Etibar edilən standartlar."][l].rstrip(".")}</h2><ul>{q}</ul>')
+                     f'<h2>{h["Tariximiz"][l]}</h2><p>[tarixce]</p>'
+                     f'<h2>{h["Etibar edilən standartlar."][l].rstrip(".")}</h2><p>[standartlar]</p>')
 row = {'id': P_ABOUT, 'template': 'about', 'image': 'uploads/seed/lab/lab-4.jpg', 'sort': 1, 'status': 1}
 with_slug(row, 'title', T('Haqqımızda'))
 row['slug_az'], row['slug_en'], row['slug_ru'] = 'haqqimizda', 'about-us', 'o-nas'
@@ -156,44 +168,50 @@ N_SERVICES = len(C.SERVICES)
 
 # ------------------------------------------------------------------ Filiallar
 hours = T('B.e.-C. 08:00-20:00 · Ş. 08:00-18:00', 'Mon-Fri 08:00-20:00 · Sat 08:00-18:00', 'Пн-Пт 08:00-20:00 · Сб 08:00-18:00')
+E3 = {'az': '', 'en': '', 'ru': ''}
+# (ad, şəhər, küçə və bina, yerləşdiyi müəssisə, mərkəzi, şəkil). Tam ünvan, xəritə nöqtəsi, giriş, qəbul saatı
+# və xidmətlər laboratoriya təsdiqləyəndə admin paneldən doldurulur; təxmini dəyər yazılmır.
 BRANCHES = [
-    ('Mərkəzi Laboratoriya', 'Bakı', 'Əhməd Rəcəbli 19R', 'Əhməd Rəcəbli 19R, Bakı', 1, ''),
-    ('Gənclik filialı', 'Bakı', 'HB Güven Klinikası', 'HB Güven Klinikası, Bakı', 0, 'uploads/seed/lab/lab-1.jpg'),
-    ('Tovuz filialı', 'Tovuz', 'İnci Clinic Tovuz', 'İnci Clinic Tovuz', 0, 'uploads/seed/lab/lab-5.jpg'),
-    ('Zaqatala filialı', 'Zaqatala', '', 'İnci Laboratoriyaları Zaqatala', 0, 'uploads/seed/svc/svc-hematologiya.jpg'),
+    ('Mərkəzi Laboratoriya', 'Bakı', 'Əhməd Rəcəbli 19R', '', 1, ''),
+    ('Gənclik filialı', 'Bakı', '', 'HB Güven Klinikası', 0, 'uploads/seed/lab/lab-1.jpg'),
+    ('Tovuz filialı', 'Tovuz', '', 'İnci Clinic Tovuz', 0, 'uploads/seed/lab/lab-5.jpg'),
+    ('Zaqatala filialı', 'Zaqatala', '', '', 0, 'uploads/seed/svc/svc-hematologiya.jpg'),
 ]
-for i, (name, city, addr, q, main, img) in enumerate(BRANCHES, 1):
-    row = {'phone': '*1113', 'map_query': q, 'image': img, 'is_main': main, 'sort': i, 'status': 1}
+for i, (name, city, addr, venue, main, img) in enumerate(BRANCHES, 1):
+    row = {'phone': '', 'lat': '', 'lng': '', 'verified_at': '', 'state': 'active', 'image': img, 'is_main': main, 'sort': i, 'status': 1}
     i18n(row, 'name', T(name))
     i18n(row, 'city', T(city))
-    i18n(row, 'address', T(addr) if addr else {'az': '', 'en': '', 'ru': ''})
-    i18n(row, 'hours', hours)
+    i18n(row, 'address', T(addr) if addr else E3)
+    i18n(row, 'venue', {'az': venue, 'en': venue, 'ru': venue} if venue else E3)
+    for f in ('access_note', 'hours', 'sample_hours', 'holiday_hours', 'services_list', 'closed_note'):
+        i18n(row, f, E3)
     add('branches', row)
+BRANCH_ID = {b[0]: i for i, b in enumerate(BRANCHES, 1)}
 
 # ------------------------------------------------------------------ Komanda (incilab.az/komandamiz)
 # Vahid format: ad sahəsində "Dr." (RU "Д-р"), elmi dərəcə ayrıca sahədə, filial ayrıca sahədə
 PHD_MED = ('Tibb üzrə fəlsəfə doktoru', 'PhD in Medicine', 'Доктор философии по медицине')
 PHD = ('Fəlsəfə doktoru (PhD)', 'PhD', 'Доктор философии (PhD)')
-B_MAIN = ('Mərkəzi Laboratoriya', 'Central Laboratory', 'Центральная лаборатория')
-B_GANJ = ('Gənclik filialı', 'Ganjlik branch', 'Филиал Гянджлик')
+B_MAIN = BRANCH_ID['Mərkəzi Laboratoriya']
+B_GANJ = BRANCH_ID['Gənclik filialı']
 NONE3 = ('', '', '')
 TEAM = [
     # (ad az, en, ru), (vəzifə az, en, ru), dərəcə, filial, ana səhifə
     (('Dr. Leyla Məmmədova', 'Dr. Leyla Mammadova', 'Д-р Лейла Мамедова'), ('Şöbə müdiri', 'Head of department', 'Заведующая отделением'), PHD_MED, B_MAIN, 1),
     (('Dr. Lalə Qəhrəmanlı', 'Dr. Lala Gahramanli', 'Д-р Лала Гахраманлы'), ('Şöbə müdiri', 'Head of department', 'Заведующая отделением'), NONE3, B_GANJ, 1),
-    (('Dr. Xətai Quliyev', 'Dr. Khatai Guliyev', 'Д-р Хатаи Гулиев'), ('Şöbə müdiri', 'Head of department', 'Заведующий отделением'), NONE3, NONE3, 0),
-    (('Dr. Aynurə Zeynalova', 'Dr. Aynura Zeynalova', 'Д-р Айнура Зейналова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, NONE3, 1),
-    (('Dr. Mahirə Nəzirova', 'Dr. Mahira Nazirova', 'Д-р Махира Назирова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, NONE3, 1),
-    (('Dr. Müslüm Xanalıbəyli', 'Dr. Muslum Khanalibeyli', 'Д-р Муслюм Ханалыбейли'), ('Epidemioloq', 'Epidemiologist', 'Эпидемиолог'), NONE3, NONE3, 0),
-    (('Dr. Əfsanə Namazova', 'Dr. Afsana Namazova', 'Д-р Афсана Намазова'), ('Keyfiyyətə nəzarət koordinatoru', 'Quality control coordinator', 'Координатор по контролю качества'), NONE3, NONE3, 0),
-    (('Dr. Nicat Səlimzadə', 'Dr. Nijat Salimzade', 'Д-р Ниджат Салимзаде'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, NONE3, 0),
-    (('Dr. Vüsalə Əhmədzadə', 'Dr. Vusala Ahmadzade', 'Д-р Вусала Ахмедзаде'), ('Klinik mikrobiologiya mütəxəssisi', 'Clinical microbiology specialist', 'Специалист по клинической микробиологии'), NONE3, NONE3, 0),
-    (('Dr. Gülyaz Budaqova', 'Dr. Gulyaz Budagova', 'Д-р Гюльяз Будагова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, NONE3, 0),
-    (('Ruqiyyə Səmədzadə', 'Rugiyya Samadzade', 'Ругия Самедзаде'), ('Mikrobiologiya mütəxəssisi', 'Microbiology specialist', 'Специалист по микробиологии'), PHD, NONE3, 0),
-    (('Dr. Leyla İbrahimxanlı', 'Dr. Leyla Ibrahimkhanli', 'Д-р Лейла Ибрагимханлы'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, NONE3, 0),
-    (('Dr. Səkinə Ağayeva', 'Dr. Sakina Agayeva', 'Д-р Сакина Агаева'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, NONE3, 0),
-    (('Dr. Sevinc Ağakişiyeva', 'Dr. Sevinj Agakishiyeva', 'Д-р Севиндж Агакишиева'), ('Həkim-laborant', 'Laboratory physician', 'Врач-лаборант'), NONE3, NONE3, 0),
-    (('Dr. Firuz Mikailov', 'Dr. Firuz Mikayilov', 'Д-р Фируз Микаилов'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, NONE3, 0),
+    (('Dr. Xətai Quliyev', 'Dr. Khatai Guliyev', 'Д-р Хатаи Гулиев'), ('Şöbə müdiri', 'Head of department', 'Заведующий отделением'), NONE3, 0, 0),
+    (('Dr. Aynurə Zeynalova', 'Dr. Aynura Zeynalova', 'Д-р Айнура Зейналова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 1),
+    (('Dr. Mahirə Nəzirova', 'Dr. Mahira Nazirova', 'Д-р Махира Назирова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 1),
+    (('Dr. Müslüm Xanalıbəyli', 'Dr. Muslum Khanalibeyli', 'Д-р Муслюм Ханалыбейли'), ('Epidemioloq', 'Epidemiologist', 'Эпидемиолог'), NONE3, 0, 0),
+    (('Dr. Əfsanə Namazova', 'Dr. Afsana Namazova', 'Д-р Афсана Намазова'), ('Keyfiyyətə nəzarət koordinatoru', 'Quality control coordinator', 'Координатор по контролю качества'), NONE3, 0, 0),
+    (('Dr. Nicat Səlimzadə', 'Dr. Nijat Salimzade', 'Д-р Ниджат Салимзаде'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
+    (('Dr. Vüsalə Əhmədzadə', 'Dr. Vusala Ahmadzade', 'Д-р Вусала Ахмедзаде'), ('Klinik mikrobiologiya mütəxəssisi', 'Clinical microbiology specialist', 'Специалист по клинической микробиологии'), NONE3, 0, 0),
+    (('Dr. Gülyaz Budaqova', 'Dr. Gulyaz Budagova', 'Д-р Гюльяз Будагова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 0),
+    (('Ruqiyyə Səmədzadə', 'Rugiyya Samadzade', 'Ругия Самедзаде'), ('Mikrobiologiya mütəxəssisi', 'Microbiology specialist', 'Специалист по микробиологии'), PHD, 0, 0),
+    (('Dr. Leyla İbrahimxanlı', 'Dr. Leyla Ibrahimkhanli', 'Д-р Лейла Ибрагимханлы'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
+    (('Dr. Səkinə Ağayeva', 'Dr. Sakina Agayeva', 'Д-р Сакина Агаева'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
+    (('Dr. Sevinc Ağakişiyeva', 'Dr. Sevinj Agakishiyeva', 'Д-р Севиндж Агакишиева'), ('Həkim-laborant', 'Laboratory physician', 'Врач-лаборант'), NONE3, 0, 0),
+    (('Dr. Firuz Mikailov', 'Dr. Firuz Mikayilov', 'Д-р Фируз Микаилов'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
 ]
 photos = sorted((ROOT / 'uploads/seed/team').iterdir())
 for i, (n, p, dg, br, home) in enumerate(TEAM):
@@ -202,7 +220,7 @@ for i, (n, p, dg, br, home) in enumerate(TEAM):
     i18n(row, 'name', T(*n))
     i18n(row, 'position', T(*p))
     i18n(row, 'degree', T(*dg))
-    i18n(row, 'branch', T(*br))
+    row['branch_id'] = br
     add('team', row)
 
 # ------------------------------------------------------------------ Xəbərlər
@@ -222,14 +240,14 @@ for p in POSTS:
 # ------------------------------------------------------------------ Manşet slayderi
 SLIDES = [
     (T('Klinik laborator diaqnostika · 2017-ci ildən'), T('Azərbaycanın bir incisi'),
-     T('Klinik laborator diaqnostikanın bütün sahələrində keyfiyyətli və dəqiq xidmət: tam avtomatlaşdırılmış analizatorlar, beynəlxalq standartlar və 4000+ testlik geniş baza.',
-       'High-quality, precise services in every field of clinical laboratory diagnostics: fully automated analysers, international standards and a range of 4000+ tests.',
-       'Качественные и точные услуги во всех областях клинической лабораторной диагностики: полностью автоматизированные анализаторы, международные стандарты и более 4000 тестов.'),
+     T('Klinik laborator diaqnostikanın bütün sahələrində xidmət: tam avtomatlaşdırılmış analizatorlar, beynəlxalq standartlar və saytda axtarıla bilən analiz kataloqu.',
+       'Services in every field of clinical laboratory diagnostics: fully automated analysers, international standards and a searchable test catalogue.',
+       'Услуги во всех областях клинической лабораторной диагностики: полностью автоматизированные анализаторы, международные стандарты и каталог анализов с поиском.'),
      T('Onlayn nəticə'), '@results', 'uploads/seed/lab/lab-1.jpg'),
     (T('Xidmət sahələri'), T('Analizlər və laborator müayinələr', 'Tests and laboratory examinations', 'Анализы и лабораторные исследования'),
-     T(f'Tibbi biokimyadan tibbi genetikaya qədər {N_SERVICES} laborator istiqamət bir ünvanda.',
-       f'From medical biochemistry to medical genetics: {N_SERVICES} laboratory fields under one roof.',
-       f'От медицинской биохимии до медицинской генетики: {N_SERVICES} лабораторных направлений в одном месте.'),
+     T('Tibbi biokimyadan tibbi genetikaya qədər laborator istiqamətlər bir ünvanda.',
+       'From medical biochemistry to medical genetics: laboratory fields under one roof.',
+       'От медицинской биохимии до медицинской генетики: лабораторные направления в одном месте.'),
      T('Xidmət sahələri'), '@services', 'uploads/seed/lab/lab-5.jpg'),
     (T('Evdə nümunə'), T('Laboratoriya sizin ünvanınızda', 'The laboratory comes to you', 'Лаборатория у вас дома'),
      T('Laboratoriyaya gəlməyə vaxtınız yoxdursa, nümunəni evinizdə və ya iş yerinizdə götürürük.'),
@@ -263,10 +281,10 @@ FEATURES = [
        'Modern equipment for biochemistry, immunology, microbiology and genetics keeps human error to a minimum.',
        'Современное оборудование для биохимии, иммунологии, микробиологии и генетики сводит к минимуму человеческие ошибки.')),
     ('award', T('Beynəlxalq standartlar', 'International standards', 'Международные стандарты'),
-     T('EUCAST, CLSI və ISO 15189 tələbləri əsasında keyfiyyətə daxili və xarici nəzarət.',
-       'Internal and external quality control based on EUCAST, CLSI and ISO 15189 requirements.',
-       'Внутренний и внешний контроль качества по требованиям EUCAST, CLSI и ISO 15189.')),
-    ('flask', T('4000+ test', '4000+ tests', 'Более 4000 тестов'),
+     T('Müstəqil qurumların standartları əsasında keyfiyyətə daxili və xarici nəzarət. Siyahı Haqqımızda səhifəsindədir.',
+       'Internal and external quality control based on standards of independent bodies. The list is on our About page.',
+       'Внутренний и внешний контроль качества по стандартам независимых организаций. Список на странице «О нас».')),
+    ('flask', T('Geniş analiz kataloqu', 'Wide test catalogue', 'Широкий каталог анализов'),
      T('Rutin analizlərdən spesifik molekulyar və patoloji müayinələrə qədər geniş test bazası.',
        'A wide range of tests, from routine analyses to specialised molecular and pathology studies.',
        'Широкий спектр тестов: от рутинных анализов до специализированных молекулярных и патологических исследований.')),
@@ -410,25 +428,26 @@ s18('tagline', T('Sağlamlığınız üçün daim xidmətinizdəyik.'))
 S.update({
     'logo': 'assets/img/logo.png', 'logo_light': '', 'favicon': 'assets/img/favicon.png',
     'hotline': '*1113', 'phone': '(012) 464 89 20', 'phone2': '', 'whatsapp': '994512294980', 'email': 'info@incilab.az',
-    'map_embed': 'https://maps.google.com/maps?q=%C6%8Fhm%C9%99d+R%C9%99c%C9%99bli+19R,+Bak%C4%B1&output=embed',
     'contact_recipient': 'info@incilab.az',
     'results_url': 'https://neticeler.origo.az', 'results_org_url': 'https://his.origo.az', 'booking_url': '',
     'tests_url': 'https://test.incilab.az', 'bulletin_url': 'https://e-bulleten.incilab.az',
     'facebook': 'https://facebook.com/incilaboratoriyalari', 'instagram': 'https://instagram.com/incilaboratoriyalari',
     'youtube': 'https://youtube.com/channel/UCB-Ap8qWDk0yJvkpTc0sm5Q', 'linkedin': '', 'tiktok': '', 'telegram': '',
-    'about_image': 'uploads/seed/lab/lab-1.jpg', 'about_badge_value': '2017',
-    'stat1_value': '4000+', 'stat2_value': str(N_SERVICES), 'stat3_value': '4', 'stat4_value': '50+',
+    'about_image': 'uploads/seed/lab/lab-1.jpg', 'about_badge_value': '',
+    # Rəqəmlər mənbədən hesablanır; əməkdaş sayı rəhbərlik təsdiqləyənə qədər göstərilmir
+    'stat1_value': '{tests}', 'stat2_value': '{services}', 'stat3_value': '{branches}', 'stat4_value': '',
     'video_url': '', 'og_image': 'uploads/seed/lab/lab-1.jpg', 'head_code': '', 'body_code': '',
     'show_services': '1', 'show_about': '1', 'show_team': '1',
     'show_blog': '1', 'show_lab': '1', 'show_testimonials': '1', 'show_partners': '0', 'show_video': '0',
 })
-s18('address', T('Əhməd Rəcəbli 19R, Bakı'))
 s18('working_hours', hours)
+s18('sample_hours', E3)
+s18('holiday_hours', E3)
 s18('services_kicker', T('Xidmət sahələri'))
 s18('services_title', T('Analizlər və laborator müayinələr', 'Tests and laboratory examinations', 'Анализы и лабораторные исследования'))
-s18('services_text', T(f'Tibbi biokimyadan tibbi genetikaya qədər {N_SERVICES} laborator istiqamət bir ünvanda.',
-                       f'From medical biochemistry to medical genetics: {N_SERVICES} laboratory fields under one roof.',
-                       f'От медицинской биохимии до медицинской генетики: {N_SERVICES} лабораторных направлений в одном месте.'))
+s18('services_text', T('Tibbi biokimyadan tibbi genetikaya qədər laborator istiqamətlər bir ünvanda.',
+                       'From medical biochemistry to medical genetics: laboratory fields under one roof.',
+                       'От медицинской биохимии до медицинской генетики: лабораторные направления в одном месте.'))
 # Analiz kataloqu: yalnız laboratoriyanın təsdiqlədiyi sinonimlər (TTQ və ТТГ təsdiq gözləyir)
 S['test_synonyms'] = '\n'.join([
     'TTQ, ТТГ, тиреотропный гормон = TSH',
@@ -441,10 +460,12 @@ S['test_synonyms'] = '\n'.join([
 S.update({'catalog_owner': '', 'catalog_reviewed': '', 'tests_external': '', 'tests_special': ''})
 s18('about_kicker', T('Biz kimik'))
 s18('about_title', T('Daim inkişaf edən laboratoriya', 'A laboratory that never stops growing', 'Постоянно развивающаяся лаборатория'))
-s18('about_text', T('İnci Laboratoriyaları biokimya, mikrobiologiya, immunologiya və molekulyar genetika sahələrində tam avtomatlaşdırılmış analizatorlarla xidmət göstərir. EUCAST, CLSI və ISO kimi müstəqil qurumların keyfiyyət standartları əsas götürülür.'))
+s18('about_text', T('İnci Laboratoriyaları biokimya, mikrobiologiya, immunologiya və molekulyar genetika sahələrində tam avtomatlaşdırılmış analizatorlarla xidmət göstərir. İşimizdə əsas götürdüyümüz keyfiyyət standartları Haqqımızda səhifəsindədir.',
+                    'İnci Laboratories works in biochemistry, microbiology, immunology and molecular genetics using fully automated analysers. The quality standards we follow are listed on our About page.',
+                    'Лаборатории İnci работают в области биохимии, микробиологии, иммунологии и молекулярной генетики на полностью автоматизированных анализаторах. Стандарты качества, на которые мы опираемся, перечислены на странице «О нас».'))
 s18('about_points', {l: '\n'.join(T(x)[l] for x in ('Tibbi mikrobiologiya və biokimya mütəxəssisləri', 'Ən son texnologiyalar', 'Geniş test bazası')) + '\n' + T('Onlayn nəticə')[l] for l in ('az', 'en', 'ru')})
 s18('about_badge_label', T('ildən', 'founded', 'год основания'))
-s18('stat1_label', T('test', 'tests', 'тестов'))
+s18('stat1_label', T('analiz kataloqda', 'tests in the catalogue', 'анализов в каталоге'))
 s18('stat2_label', T('laborator istiqamət', 'laboratory fields', 'лабораторных направлений'))
 s18('stat3_label', T('filial', 'branches', 'филиала'))
 s18('stat4_label', T('əməkdaş', 'staff', 'сотрудников'))
@@ -454,9 +475,9 @@ s18('lab_text', T('Müasir avadanlıqlar, beynəlxalq standartlar və təcrübə
                   'With modern equipment, international standards and an experienced team, we treat every sample with the same care.',
                   'Современное оборудование, международные стандарты и опытная команда: к каждому образцу мы относимся с одинаковым вниманием.'))
 s18('meta_title', T('İnci Laboratoriyaları | klinik laborator diaqnostika', 'İnci Laboratories | clinical laboratory diagnostics', 'Лаборатории İnci | клиническая лабораторная диагностика'))
-s18('meta_desc', T('İnci Laboratoriyaları: klinik laborator diaqnostikanın bütün sahələrində keyfiyyətli və dəqiq xidmət. 4000+ test, onlayn nəticə, evdə nümunə alma.',
-                   'İnci Laboratories: high-quality, precise services in every field of clinical laboratory diagnostics. 4000+ tests, online results, home sampling.',
-                   'Лаборатории İnci: качественные и точные услуги во всех областях клинической лабораторной диагностики. Более 4000 тестов, результаты онлайн, забор на дому.'))
+s18('meta_desc', T('İnci Laboratoriyaları: klinik laborator diaqnostikanın bütün sahələrində xidmət. Analiz axtarışı, onlayn nəticə, evdə nümunə alma.',
+                   'İnci Laboratories: services in every field of clinical laboratory diagnostics. Test search, online results, home sampling.',
+                   'Лаборатории İnci: услуги во всех областях клинической лабораторной диагностики. Поиск анализов, результаты онлайн, забор на дому.'))
 
 # ------------------------------------------------------------------ Yazma
 for t in TABLES.values():

@@ -114,6 +114,19 @@ switch ($r) {
             $missing[$l] = (int)DB::val("SELECT COUNT(*) FROM posts WHERE title_$l = ''");
         }
         $popular = DB::all('SELECT id, title_az, views FROM posts ORDER BY views DESC LIMIT 5');
+        // Filiallarda təsdiqlənməli məlumat: tam ünvan, xəritə nöqtəsi, giriş, qəbul saatı, xidmətlər
+        $branchGaps = [];
+        foreach (DB::all("SELECT * FROM branches WHERE status = 1 AND state <> 'closed' ORDER BY sort, id") as $b) {
+            $g = [];
+            if (trim($b['address_az']) === '') $g[] = 'küçə və bina';
+            if (!is_numeric(str_replace(',', '.', trim($b['lat']))) || !is_numeric(str_replace(',', '.', trim($b['lng'])))) $g[] = 'xəritə nöqtəsi';
+            if (trim($b['access_note_az']) === '') $g[] = 'giriş, mərtəbə';
+            if (trim($b['services_list_az']) === '') $g[] = 'qəbul etdiyi xidmətlər';
+            if (trim($b['verified_at']) === '') $g[] = 'təsdiq';
+            if ($g) $branchGaps[] = ['id' => $b['id'], 'name' => $b['name_az'], 'gaps' => $g];
+        }
+        $commonGaps = array_keys(array_filter(['nümunə qəbul saatı' => 'sample_hours_az', 'həftəsonu və bayram rejimi' => 'holiday_hours_az'],
+            fn($k) => (string)DB::val('SELECT v FROM settings WHERE k = ?', [$k]) === ''));
         require ROOT . '/app/catalog.php';
         $catalog = catalog_data();
         $title = 'İdarə paneli';

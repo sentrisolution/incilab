@@ -15,6 +15,7 @@ $hotline = setting('hotline');
 $phone = setting('phone');
 $phone2 = setting('phone2');
 $email = setting('email');
+$mainB = main_branch(); $mainAddr = branch_address($mainB);
 $wa = preg_replace('/\D+/', '', setting('whatsapp'));
 $resultsUrl = setting('results_url');
 $testsUrl = url('tests');
@@ -58,7 +59,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <?php if (!empty($meta['preload'])): ?><link rel="preload" as="image" href="<?= e(media_url($meta['preload'])) ?>" fetchpriority="high"><?php endif; ?>
 <link rel="stylesheet" href="<?= asset('css/site.css') ?>">
-<script type="application/ld+json"><?= json_encode([
+<script type="application/ld+json"><?= json_encode(array_filter([
     '@context' => 'https://schema.org',
     '@type' => 'MedicalClinic',
     'name' => $siteName,
@@ -67,10 +68,11 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
     'image' => site_url($logo),
     'telephone' => $phone,
     'email' => $email,
-    'address' => ['@type' => 'PostalAddress', 'streetAddress' => setting('address', true), 'addressLocality' => 'Baku', 'addressCountry' => 'AZ'],
+    'address' => $mainB && tr($mainB, 'address', true, 'az') ? ['@type' => 'PostalAddress', 'streetAddress' => tr($mainB, 'address', true, 'az'), 'addressLocality' => tr($mainB, 'city', true, 'az'), 'addressCountry' => 'AZ'] : null,
+    'geo' => ($mg = branch_map($mainB)) ? ['@type' => 'GeoCoordinates', 'latitude' => $mg['lat'], 'longitude' => $mg['lng']] : null,
     'medicalSpecialty' => 'Pathology',
     'sameAs' => array_values($socials),
-], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
+], fn($v) => $v !== null), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php foreach (array_filter($meta['schema']) as $sc): ?>
 <script type="application/ld+json"><?= json_encode($sc, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endforeach; ?>
@@ -82,7 +84,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 <div class="topbar">
   <div class="container topbar__in">
     <div class="topbar__info">
-      <?php if (setting('address', true)): ?><a href="<?= e(url('branches')) ?>"><?= icon('pin') ?><?= e(setting('address', true)) ?></a><?php endif; ?>
+      <?php if ($mainAddr): ?><a href="<?= e(url('branches')) ?>"><?= icon('pin') ?><?= e($mainAddr) ?></a><?php endif; ?>
       <?php if (setting('working_hours', true)): ?><span class="hide-md"><?= icon('clock') ?><?= e(setting('working_hours', true)) ?></span><?php endif; ?>
       <?php if ($email): ?><a class="hide-sm" href="mailto:<?= e($email) ?>"><?= icon('mail') ?><?= e($email) ?></a><?php endif; ?>
     </div>
@@ -204,7 +206,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
     <div>
       <h3><?= e(t('contact')) ?></h3>
       <ul class="footer__contact">
-        <?php if (setting('address', true)): ?><li><?= icon('pin') ?><span><?= e(setting('address', true)) ?></span></li><?php endif; ?>
+        <?php if ($mainAddr): ?><li><?= icon('pin') ?><a href="<?= e(url('branches')) ?>"><?= e($mainAddr) ?></a></li><?php endif; ?>
         <?php foreach (array_filter([$hotline, $phone, $phone2]) as $ph): ?><li><?= icon('phone') ?><a href="<?= e(tel_href($ph)) ?>"><?= e($ph) ?></a></li><?php endforeach; ?>
         <?php if ($wa): ?><li><?= icon('whatsapp') ?><a href="https://wa.me/<?= e($wa) ?>" target="_blank" rel="noopener">+<?= e($wa) ?></a></li><?php endif; ?>
         <?php if ($email): ?><li><?= icon('mail') ?><a href="mailto:<?= e($email) ?>"><?= e($email) ?></a></li><?php endif; ?>

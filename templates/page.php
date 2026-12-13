@@ -10,7 +10,7 @@ $file = $page['attachment'];
   <div class="container with-aside">
     <article class="prose reveal">
       <?php if ($page['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($page['image'])) ?>" alt="<?= e(tr($page, 'title')) ?>"></figure><?php endif; ?>
-      <?= tr($page, 'content') ?>
+      <?= page_blocks(tr($page, 'content')) ?>
       <?php if ($tpl === 'doctors'): ?>
         <div class="pro-box">
           <h2 id="katalog"><?= e(t('tests_title')) ?></h2>
@@ -58,8 +58,7 @@ $file = $page['attachment'];
 </section>
 <?php if ($tpl === 'about'):
   $features = active_rows('features');
-  $stats = [];
-  for ($i = 1; $i <= 4; $i++) if (setting("stat{$i}_value") !== '') $stats[] = [setting("stat{$i}_value"), setting("stat{$i}_label", true)];
+  $stats = site_stats();
   if ($features || $stats): ?>
 <section class="section section--brand">
   <div class="container">

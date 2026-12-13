@@ -2,10 +2,7 @@
 defined('ROOT') || exit;
 /** @var array $slides @var array $quicklinks @var array $features @var array $services @var array $team @var array $gallery @var array $testimonials @var array $partners @var array $posts */
 $on = fn(string $k) => setting($k, false, '1') === '1';
-$stats = [];
-for ($i = 1; $i <= 4; $i++) {
-    if (setting("stat{$i}_value") !== '') $stats[] = [setting("stat{$i}_value"), setting("stat{$i}_label", true)];
-}
+$stats = site_stats();
 $vid = setting('show_video') === '1' ? youtube_id(setting('video_url')) : '';
 $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 1 ORDER BY sort, id LIMIT 1");
 ?>
@@ -91,8 +88,8 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
   <div class="container about__grid">
     <div class="about__media reveal">
       <?php if (setting('about_image')): ?><img src="<?= e(media_url(setting('about_image'))) ?>" alt="<?= e(setting('site_name', true)) ?>" loading="lazy"><?php endif; ?>
-      <?php if (setting('about_badge_value')): ?>
-      <div class="about__badge"><b><?= e(setting('about_badge_value')) ?></b><span><?= e(setting('about_badge_label', true)) ?></span></div>
+      <?php $badge = setting('about_badge_value') ?: history_first_year(); if ($badge): ?>
+      <div class="about__badge"><b><?= e($badge) ?></b><span><?= e(setting('about_badge_label', true)) ?></span></div>
       <?php endif; ?>
     </div>
     <div class="about__text reveal">
