@@ -12,7 +12,7 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
   <div class="hero__slides" data-slider aria-roledescription="carousel" aria-label="<?= e(t('banner')) ?>">
     <?php foreach ($slides as $k => $s): ?>
       <div class="hero__slide<?= $k === 0 ? ' is-active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $k + 1 ?>/<?= count($slides) ?>">
-        <?php if ($s['image']): ?><img class="hero__bg" src="<?= e(img_src($s['image'])) ?>" alt="" width="1600" height="900" <?= $k === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>><?php endif; ?>
+        <?php if ($s['image']): ?><picture><?php if ($av = img_avif($s['image'])): ?><source type="image/avif" srcset="<?= e($av) ?>"><?php endif; ?><img class="hero__bg" src="<?= e(img_src($s['image'])) ?>" alt="" width="1600" height="900" <?= $k === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>></picture><?php endif; ?>
       </div>
     <?php endforeach; ?>
   </div>

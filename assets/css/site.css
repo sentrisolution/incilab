@@ -877,3 +877,4 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 
 /* Mətn içindəki keçid yalnız rənglə seçilməsin (WCAG 1.4.1) */
 .tcard__dl dd a, .note-line a, .tcard__basis a { text-decoration: underline; text-underline-offset: 2px; }
+.hero__slide picture { display: contents; }

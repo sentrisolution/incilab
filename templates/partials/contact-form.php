@@ -24,7 +24,18 @@ $fid = !empty($formCompact) ? 'cf-m' : 'cf';
       <span><?= e(t('form_email')) ?></span>
       <input type="email" name="email" id="<?= $fid ?>-email" maxlength="150" autocomplete="email" value="<?= e($old['email'] ?? '') ?>">
     </label>
-    <?php if (empty($formCompact)): ?>
+    <?php if (!empty($formTopics)): ?>
+    <label class="field">
+      <span><?= e(t('form_org')) ?></span>
+      <input type="text" name="org_name" id="<?= $fid ?>-org" maxlength="150" autocomplete="organization">
+    </label>
+    <label class="field field--full">
+      <span><?= e(t('form_topic')) ?> *</span>
+      <select name="subject" id="<?= $fid ?>-subject" required>
+        <?php foreach ($formTopics as $tp): ?><option value="<?= e($tp) ?>"><?= e($tp) ?></option><?php endforeach; ?>
+      </select>
+    </label>
+    <?php elseif (empty($formCompact)): ?>
     <label class="field">
       <span><?= e(t('form_subject')) ?></span>
       <input type="text" name="subject" id="<?= $fid ?>-subject" maxlength="250" value="<?= e($old['subject'] ?? ($_GET['subject'] ?? ($formSubject ?? ''))) ?>">

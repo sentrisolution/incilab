@@ -33,6 +33,7 @@ AddDefaultCharset UTF-8
 <IfModule mod_mime.c>
   AddType font/woff2 .woff2
   AddType image/webp .webp
+  AddType image/avif .avif
 </IfModule>
 
 <IfModule mod_expires.c>

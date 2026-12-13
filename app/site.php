@@ -569,6 +569,8 @@ function site_test(string $slug): void
         'title' => page_title($it['name']),
         'desc' => str_limit($use ?: $it['name'], 160),
         'alt' => $alt,
+        // Təkrar yazılış: axtarış sistemləri üçün əsas qeyd göstərilir
+        'canonical' => isset(catalog_data()['canon'][$it['slug']]) ? url('tests', catalog_data()['canon'][$it['slug']]) : null,
         'schema' => [breadcrumbs_schema([t('home') => url('home'), t('tests_title') => url('tests'), $it['name'] => url('tests', $it['slug'])])],
     ]);
 }
@@ -662,7 +664,7 @@ function contact_submit(): array
     ];
     // Randevu formasının əlavə sahələri mesajın əvvəlinə yazılır
     $extra = [];
-    foreach (['appt_test' => t('appt_test'), 'appt_branch' => t('appt_branch'), 'appt_service' => t('appt_service'), 'appt_date' => t('appt_date'), 'appt_address' => t('appt_address')] as $k => $lbl) {
+    foreach (['org_name' => t('form_org'), 'appt_test' => t('appt_test'), 'appt_branch' => t('appt_branch'), 'appt_service' => t('appt_service'), 'appt_date' => t('appt_date'), 'appt_address' => t('appt_address')] as $k => $lbl) {
         $v = trim(mb_substr((string)($_POST[$k] ?? ''), 0, 150));
         if ($v !== '') $extra[] = $lbl . ': ' . $v;
     }
@@ -812,6 +814,7 @@ function site_sitemap(): void
     require_once ROOT . '/app/catalog.php';
     $cd = catalog_data();
     foreach ($cd['items'] as $it) {
+        if (isset($cd['canon'][$it['slug']])) continue; // təkrar yazılışlar sitemap-a düşmür
         $add(array_combine(array_keys(LANGS), array_map(fn($l) => url('tests', $it['slug'], $l), array_keys(LANGS))), $cd['synced_at']);
     }
     $now = date('Y-m-d H:i:s');

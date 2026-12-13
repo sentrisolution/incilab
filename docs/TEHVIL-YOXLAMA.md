@@ -1,12 +1,12 @@
 # İnci Laboratoriyaları: dəyişikliklərin təhvil yoxlaması
 
-Tarix: 08.12.2026 · Hazırlayan: Sentri Solutions
+Tarix: 08.12.2026, yeniləndi 13.12.2026 · Hazırlayan: Sentri Solutions
 
 Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratoriyanın təsdiqi lazımdır) · **Gözləyir** (kənar tərəfdən asılıdır)
 
 ## 1. Tapşırıqlar
 
-| # | Tapşırıq | Səhifə | Prioritet | Sahib | Status | Yoxlama nəticəsi |
+| # | Tapşırıq | Səhifə | Prioritet | Məsul | Status | Yoxlama nəticəsi |
 |---|---|---|---|---|---|---|
 | 08 | İlk ekranda sabit "Analiz axtar", "Nəticəmə bax", "Filial tap", "Evdə nümunə üçün müraciət" | Ana səhifə | Yüksək | Sentri | Hazır | Slayd dəyişəndə panel yerində qalır |
 | 08 | "Bir damladan dəqiq cavaba" əvəzinə "Analizlər və laborator müayinələr" | Ana səhifə | Orta | Sentri | Hazır | Slayd və bölmə başlığı dəyişib |
@@ -28,12 +28,6 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 12 | "Həkimlər və laboratoriyalar üçün" | /hekimler-ve-laboratoriyalar-ucun | Orta | Sentri | Hazır | Kataloq, tərəfdaşlıq, konsultasiya, təşkilat portalı |
 | 12 | "Şirkətlər üçün" (köhnə Korporativ) | /sirketler-ucun | Orta | Sentri | Hazır | Köhnə URL yönləndirilir |
 | 12 | Açıq formada tibbi sənəd göndərilməməsi | Bütün formalar | Yüksək | Sentri | Hazır | Fayl sahəsi yoxdur, xəbərdarlıq var |
-| 13 | Missiya və baxış yerləri dəyişdirildi, dəyərlər bloku | /baxisimiz-ve-missiyamiz | Orta | Sentri | Hazır | |
-| 13 | Komanda: vahid format, "Mütəxəssislərimiz" | /komandamiz | Orta | Sentri | Hazır | Dərəcə və filial ayrıca sahədə |
-| 13 | Komanda üzvlərinin dərəcə, filial və qısa profilləri | /komandamiz | Orta | Laboratoriya | Təsdiq | Yalnız məlum olanlar doldurulub |
-| 13 | Xəbərlər / Məlumatlar filtri, "0 baxış" silindi, konfrans keçmiş zamanda | /xeberler | Orta | Sentri | Hazır | Filtr URL ilə işləyir |
-| 13 | Elmi məqalələrdə tibbi redaktor, mənbələr, yoxlama tarixi | Xəbər redaktoru | Orta | Tibbi redaktor | Təsdiq | Sahələr var, doldurulmalıdır |
-| 13 | Qalereya: albom filtri, URL, alternativ mətn, kontekst | /qalereya | Orta | Sentri | Hazır | Barkodlu foto deaktiv edilib |
 | 16 | HYDRASYS 2 SCAN: "maksimum dəqiqlik", "qızıl standart", "bütün filiallarda" çıxarıldı; "Çoxsaylı mieloma"; MGUS qrupun bir növü kimi | /xeberler | Yüksək | Sentri | Hazır | 3 dildə dəyişib, oxuma vaxtı 2 dəq |
 | 16 | HYDRASYS: oliqoklonal zolaqların göstərişləri, nümunənin qəbul olunduğu filial, nəticə müddəti | /xeberler | Yüksək | Laboratoriya | Təsdiq | Mətndə "qaynar xətt vasitəsilə dəqiqləşdirin" yazılıb; məlumat verilsə əlavə ediləcək |
 | 16 | Oxuma vaxtı mətnə uyğun (dəqiqədə 150 söz, yuxarı yuvarlaqlaşdırılır) | Bütün məqalələr | Aşağı | Sentri | Hazır | |
@@ -110,11 +104,21 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 29 | Məxfilik: "nümunə etiketi, barkod, ekran, pasiyent məlumatı görünmür" açarı yanılı olmayan foto heç yerdə göstərilmir | Admin: Qalereya | Yüksək | Sentri | Hazır | Gözlə yoxlanıldı: barkodlu sınaq şüşələri (lab-5) və monitor görünən 2 foto (lab-1, svc-biokimya) gizlədildi |
 | 29 | Lightbox: Tab ilə açılır (Enter), ← → Home End ilə keçid, "1 / 5" sayğacı, fokus pəncərədə qalır, Esc bağlayır, fokus açan şəklə qayıdır | Qalereya, ana səhifə | Yüksək | Sentri | Hazır | Brauzerdə klaviatura ilə yoxlanılıb, JS xətası yoxdur |
 | 29 | Laborator fotolar stokdur ("İllüstrativ foto" nişanı); İnci Laboratoriyalarının öz bölmə və filial fotoları | Qalereya | Orta | Marketinq | Gözləyir | Real foto yüklənəndə bölmə və filial seçilsin, illüstrativ açarı söndürülsün |
-| 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
-| 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
-| 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
+| 14 | WCAG 2.2 AA: axe-core 30 səhifə x 2 ölçü (başlıq ardıcıllığı, landmark, banner nöqtəsi 24x24, mətn içi keçid alt xətti) | Bütün sayt | Yüksək | Sentri | Hazır | Pozuntu 0 (əvvəl 4 növ) |
+| 14 | Mobil menyu klaviatura ilə: açılanda fokus menyuya, Esc bağlayır, fokus düyməyə qayıdır; axtarış sahəsində fokus göstəricisi | Bütün sayt | Yüksək | Sentri | Hazır | Playwright ilə yoxlanılıb |
+| 14 | Üfüqi sürüşmə, WhatsApp düyməsi, banner pauzası, reduced-motion, JS-siz görünüş | Bütün sayt | Yüksək | Sentri | Hazır | 320-1024 px, 18 səhifə |
+| 14 | Real iPhone Safari və Android Chrome | Bütün sayt | Yüksək | Sentri QA | Gözləyir | Yalnız emulyasiya aparılıb |
+| 15 | Öz şriftlər (dilə görə preload), WebP (33 şəkil), banner AVIF, img ölçüləri, ilk ekranda gizlənməyən reveal | Bütün sayt | Orta | Sentri | Hazır | CLS 0-0,017 |
+| 15 | Header blur, metrik ehtiyat şriftlər, məcburi layout çıxarıldı; A-Z siyahısında content-visibility | Bütün sayt | Orta | Sentri | Hazır | Lighthouse mobil: ana səhifə 45 → __HOME__ |
+| 15 | Analitika: page_location sorğu parametrsiz, yalnız ümumi hadisələr, web_vitals (LCP, INP, CLS) | Bütün sayt | Yüksək | Sentri | Hazır | Testlə: axtarış mətni, ad, telefon, ünvan ötürülmür |
+| 15 | Real istifadəçi p75 (LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1) | Bütün sayt | Orta | Sentri, Marketinq | Gözləyir | Yayımdan sonra GA4 web_vitals / PageSpeed |
+| 09 | Kataloq təkrarları: 265 qrup axtarışda bir nəticə, canonical əsas qeydə; 32 qrup yoxlanmalı (docs/kataloq-tekrar-qeydler.csv) | /analizler | Orta | Sentri | Hazır | Fərqli testlər birləşdirilmir |
+| 09 | Söz sırası və yiyəlik şəkilçisi: "D vitamini", "B12 vitamini", "tiroid hormonu" | /analizler | Orta | Sentri | Hazır | Əvvəl Kalsium birinci çıxırdı |
+| 12 | Həkimlər və şirkətlər formasında "Müraciətin növü" (tərəfdaşlıq, konsultasiya, nümunə göndərmə, korporativ, müqavilə) və təşkilat sahəsi | /hekimler-ve-laboratoriyalar-ucun, /sirketler-ucun | Orta | Sentri | Hazır | 3 dildə göndərilib |
 
 ## 2. Üç dildə yoxlama ssenariləri
+
+Avtomatlaşdırılmış: `node tests/tehvil-yoxlama.js <chromium>` və `node tests/qebul-elave.js <chromium>` (nəticələr: `docs/hesabat/InciLab_Internal_Technical_Report.md`, 5-ci bölmə).
 
 | Ssenari | AZ | EN | RU |
 |---|---|---|---|

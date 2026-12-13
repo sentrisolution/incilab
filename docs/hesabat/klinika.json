@@ -1,0 +1,47 @@
+{
+  "data": [
+    ["09", "Analiz kataloqu üzrə məlumat sahibinin adı, vəzifəsi və kataloqun son tibbi baxış tarixi", "Kartın altında \"Məlumatı təsdiqləyən\" və \"son baxış\" göstərilir; pasiyent məlumatın aktual olduğunu bilir", "Laboratoriya rəhbəri", "Analiz kartı, Admin: Parametrlər, Analiz kataloqu", "Yüksək"],
+    ["09", "Kənar laboratoriyada icra edilən testlərin siyahısı (test adı kataloqdakı kimi, hər sətirdə bir test) və xüsusi qəbul şərti olan testlərin siyahısı (şərtin qısa izahı ilə)", "Kartda nişan və pasiyent üçün izah; yanlış gözləntinin qarşısı alınır", "Laboratoriya rəhbəri", "Analiz kartı, siyahı; Admin: Parametrlər", "Yüksək"],
+    ["09", "Sinonim təkliflərinin təsdiqi: TTQ, ТТГ, тиреотропный гормон = TSH; ümumi qan, ОАК = tam qan sayılması; şəkər, сахар = qlükoza; D vitamini, витамин D = vitamin D; kolesterin, холестерин = xolesterol; PCR, ПЦР = PZR; glucose = qlükoza (hər sətir üçün \"bəli\" və ya düzəliş)", "Pasiyentlər analizi gündəlik adla axtarır; təsdiqsiz sinonim yayımlanmır", "Laboratoriya rəhbəri", "Analiz axtarışı; Admin: Təsdiqlənmiş sinonimlər", "Yüksək"],
+    ["09", "Nəticə müddətinin hesablanma əsası: nümunə verildiyi andan, yoxsa laboratoriyaya çatdığı andan; iş günü, yoxsa təqvim günü", "Kartda müddətin yanında izah; şikayət riskini azaldır", "Laboratoriya rəhbəri", "Analiz kartı", "Yüksək"],
+    ["09", "Qiymətlərin saytda açıqlanması qərarı və qiymət cədvəli (test adı, qiymət AZN, qüvvədə olma tarixi; Excel)", "Qiymət yalnız təsdiq olunarsa göstərilir", "Rəhbərlik", "Analiz kartı", "Orta"],
+    ["09", "Hər test üçün qəbul edən filiallar (test qrupu və ya test adı üzrə; \"bütün filiallar\" deyilsə istisnalar)", "Kartda \"Qəbul edən filial\" hazırda ümumi filiallar siyahısına aparır", "Laboratoriya rəhbəri", "Analiz kartı", "Yüksək"],
+    ["09", "Təkrar qeydlərin yoxlanması: docs/kataloq-tekrar-qeydler.csv faylındakı 32 qrup (mətn eyni, ad fərqli) və səhv ad \"RİBOFLAVİN (VİTAMİN B12)\" (riboflavin B2 vitaminidir)", "Tibbi baxımdan fərqli testlərin səhvən birləşdirilməməsi; kataloqdakı səhvin düzəldilməsi", "Laboratoriya, kataloq komandası", "Analiz axtarışı, test.incilab.az", "Orta"],
+    ["10", "Xidmət səhifələrinin \"Əsas analizlər\" siyahılarının və test qruplarının təsdiqi (11 səhifə)", "Hər sahədə düzgün testlər göstərilsin", "Laboratoriya rəhbəri", "/xidmetler", "Yüksək"],
+    ["10", "Tibbi genetikanın ayrıca xidmət kimi mövcudluğu; patologiyada İHK və ikinci rəy xidmətinin olub-olmaması", "Mövcud olmayan xidmət yayımlanmasın; hazır bölmələr açarla açılır", "Rəhbərlik", "/xidmetler/tibbi-genetika, /xidmetler/patologiya", "Orta"],
+    ["10", "Patoloji materialın qəbul yeri, qəbul saatları, fiksasiya və qab tələbləri", "Həkim və pasiyent materialı düzgün yerə və formada gətirsin", "Patologiya bölməsi", "/xidmetler/patologiya", "Yüksək"],
+    ["11", "Evdə nümunə: xidmət ərazisi (rayonlar), gəliş saatları, tarif (AZN), əvvəlcədən müraciət müddəti, mümkün olmayan hallar", "Səhifədə konkret şərtlər; operatora yük azalır", "Rəhbərlik", "/evde-numune", "Yüksək"],
+    ["11", "Ödəniş üsulları, uşaqlardan nümunə alınan filiallar, şikayətə cavab müddəti", "FAQ cavablarını konkretləşdirmək", "Rəhbərlik", "/suallar", "Orta"],
+    ["11", "Qəbul edilən nümunələr və təsdiqlənmiş logistika xidməti", "\"Pasiyentlər üçün\" səhifəsində nümunə göndərmə qaydası", "Laboratoriya rəhbəri", "/pasiyentler-ucun", "Orta"],
+    ["12", "Klinik əlaqə: telefon, e-poçt, cavab verən şəxs və saatlar", "Həkimlər testlə bağlı suallara birbaşa cavab alsın", "Laboratoriya rəhbəri", "Analiz kartı, \"Həkimlər üçün\" səhifəsi", "Yüksək"],
+    ["13", "Hər əməkdaşın adı (EN/RU transliterasiya), elmi dərəcəsi, vəzifəsi, filialı və 2-3 cümləlik təsdiqlənmiş profili", "Komanda səhifəsi tam və vahid formatda", "Rəhbərlik, HR", "/komandamiz", "Orta"],
+    ["13", "Dəyərlər mətninin (qayğı, dəqiqlik, təhlükəsizlik, cavabdehlik) və keyfiyyət nəzarəti iddiasının təsdiqi", "Bölmə təsdiqə qədər gizlidir", "Rəhbərlik", "/baxisimiz-ve-missiyamiz", "Aşağı"],
+    ["13", "4 elmi yazı üçün tibbi redaktorun adı, istinadlar və son baxış tarixi", "Tibbi məqalələrin etibarlılığı", "Tibbi redaktor", "/xeberler/kateqoriya/melumatlar", "Orta"],
+    ["13", "Konfransın tam adı və tarixi; laboratoriyanın öz bölmə və filial fotoları (nümunə etiketi, ekran, pasiyent məlumatı görünməyən)", "Stok foto əvəzinə real fotolar", "Marketinq", "/xeberler, /qalereya", "Aşağı"],
+    ["16", "3 filial üçün küçə və bina, xəritə nöqtəsi (enlik, uzunluq), giriş/mərtəbə, lokal telefon, nümunə qəbulu saatı, həftəsonu və bayram rejimi", "Filial səhifəsində tam ünvan və xəritə keçidi", "Rəhbərlik", "/filiallar, footer, əlaqə", "Yüksək"],
+    ["16", "Gəncə və Sumqayıtın cari statusu, 2017 tarixi, \"4000+ test\", \"50+ əməkdaş\" rəqəmləri, Acıbadem Labmed əməkdaşlığının cari statusu", "Təsdiqlənməmiş rəqəm və iddia göstərilmir", "Rəhbərlik", "Ana səhifə, Haqqımızda, Tariximiz", "Orta"]
+  ],
+  "medical": [
+    ["Xidmət səhifələri (11)", "Terminlər, \"Nəyi müayinə edirik\" mətnləri, təhlükəsizlik qeydləri (məs. \"dərmanı həkimlə məsləhətləşmədən dayandırmayın\")"],
+    ["Onkomarkerlər", "Kataloqdakı istifadə məqsədləri; PSA və CA 15-3 mətnində \"diaqnoz\" ifadəsi"],
+    ["Allerqologiya", "\"Spesifik IgE təkbaşına klinik allergiya diaqnozu deyil\" izahı"],
+    ["Hamiləlik və neonatal skrininq", "Skrininq ilə diaqnoz fərqinin izahı, prenatal genetik diaqnostika mətni"],
+    ["Patologiya", "İHK və ikinci rəy bölməsi (gizli)"],
+    ["Analiz kartı", "Nümunə qəbulu və imtina meyarları (hazırda \"Mənbə: laboratoriyanın test kataloqu\"), nəticə müddətinin hesablanma əsası"],
+    ["Xəbərlər", "HYDRASYS 2 SCAN (oliqoklonal zolaqlar, qəbul edən filial, müddət), uşaq anemiyası paneli, saç tökülməsi yazısı"],
+    ["Suallar (FAQ)", "Hazırlıq və nəticə müddəti ilə bağlı cavablar"],
+    ["Missiya və dəyərlər", "Daxili və xarici keyfiyyət nəzarəti iddiası"]
+  ],
+  "external": [
+    ["test.incilab.az (analiz kataloqu)", "Kataloq komandası", "Səhifə lang=\"en\" elan edir (az olmalıdır); test kodu, kateqoriya, qiymət, qəbul edən filial, EN/RU adları sahəsi yoxdur; nəticə müddəti yalnız 7 testdə; anti-dsDNA, kultura, HE4, vankomisin, ikili/üçlü test kataloqda tapılmır; \"RİBOFLAVİN (VİTAMİN B12)\" adı səhvdir", "BLOCKED: ACCESS"],
+    ["neticeler.origo.az, his.origo.az (portallar)", "Origo", "Keçidlər işləyir; portalın özünün əlçatanlığı və dili bizim nəzarətimizdə deyil", "BLOCKED: EXTERNAL SYSTEM"],
+    ["Google Analytics 4", "Marketinq", "Ölçmə ID-si admin paneldə yazılmalı; web_vitals hadisəsi üçün xüsusi ölçülər (metric_name, metric_value, page_type) yaradılmalı", "BLOCKED: ACCESS"],
+    ["Canlı hostinq (incilab.az)", "Sentri, hostinq", "Yayım, cron (catalog_sync.php), GD genişlənməsi (WebP/AVIF avtomatik), gzip yoxlanmalı", "REQUIRES MANUAL TEST"]
+  ],
+  "decisions": [
+    ["Qiymətlərin saytda göstərilməsi", "Göstərilsə: kataloqa qiymət sahəsi və ya Excel cədvəli; göstərilməsə: kartda \"qiymət üçün əlaqə\" qalır"],
+    ["TTQ / ТТГ və digər sinonimlər", "Laboratoriya təsdiqləyənə qədər axtarışda işləmir; alternativ: yalnız beynəlxalq standart qısaltmaları (ТТГ, ОАК) indi təsdiqləmək"],
+    ["Real fotolar", "Stok fotolar \"İllüstrativ foto\" nişanı ilə qalır; real fotoçəkiliş planlaşdırılmalıdır"],
+    ["Banner şəklinin keyfiyyəti", "Mövcud fotoların eni 711 px-dir, böyük ekranda yumşaq görünür; ən azı 1600 px enində foto lazımdır"]
+  ]
+}

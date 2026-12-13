@@ -51,7 +51,7 @@ $tatBasis = setting('catalog_tat_basis', true, t('test_tat_basis_default'));
       <details class="tcard__pro" id="hekim">
         <summary><span><?= icon('stethoscope', 'ic') ?><?= e(t('test_for_doctor')) ?></span><i><?= icon('plus') ?></i></summary>
         <?php
-          $names = array_values(array_unique(array_merge($it['abbr'], $it['syn'])));
+          $names = array_values(array_unique(array_merge($it['abbr'], $it['syn'], catalog_aliases($it))));
           $row = function (string $k, string $label) use (&$shown, $f) {
               if (empty($f[$k])) return '';
               $shown[] = $k;

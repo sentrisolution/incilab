@@ -28,7 +28,9 @@ $file = $page['attachment'];
         <div class="panel-card page-form" id="muraciet">
           <h2><?= e(t('form_title_' . $tpl)) ?></h2>
           <?php if ($tpl === 'home_sampling'): $apptId = 'home'; $apptHome = true; require ROOT . '/templates/partials/appointment-form.php';
-                else: $formCompact = false; $formSubject = t('form_title_' . $tpl); $state = null; require ROOT . '/templates/partials/contact-form.php'; endif; ?>
+                else: $formCompact = false; $formSubject = t('form_title_' . $tpl); $state = null;
+                  // Müraciət növü: tərəfdaşlıq, konsultasiya və korporativ sorğular ayrıca mövzu ilə gəlir
+                  $formTopics = array_map('t', $tpl === 'doctors' ? ['topic_partnership', 'topic_consult', 'topic_sample_logistics', 'topic_other'] : ['topic_corporate', 'topic_contract', 'topic_other']); require ROOT . '/templates/partials/contact-form.php'; endif; ?>
         </div>
       <?php endif; ?>
       <?php if ($file): ?>

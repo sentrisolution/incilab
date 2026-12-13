@@ -24,7 +24,43 @@ function catalog_data(): array
     $data += ['synced_at' => null, 'source' => '', 'items' => []];
     foreach ($data['items'] as &$it) $it = catalog_index($it);
     unset($it);
+    $data['canon'] = catalog_duplicates($data['items']);
     return $data;
+}
+
+/**
+ * Kənar kataloqda eyni test bir neçə ad yazılışı ilə ayrıca qeyd kimi gəlir ("FERRİTİN" və "X (FERRİTİN)").
+ * Yalnız bütün mətn sahələri eyni OLAN və ad nüvəsi (ad və ya mötərizədəki qısaltma) üst-üstə düşən qeydlər
+ * bir test sayılır. Mətni eyni, adı fərqli qeydlər birləşdirilmir (tibbi baxımdan fərqli ola bilər).
+ * @return array<string, string> təkrar slug => əsas slug
+ */
+function catalog_duplicates(array $items): array
+{
+    $by = [];
+    foreach ($items as $it) $by[md5(json_encode($it['fields']))][] = $it;
+    $map = [];
+    foreach ($by as $g) {
+        if (count($g) < 2) continue;
+        $core = array_intersect(...array_map(fn($it) => array_merge([$it['k_name']], $it['k_abbr']), $g));
+        if (!$core) continue;
+        $main = $g[0];
+        foreach ($g as $it) if (in_array($it['k_name'], $core, true)) { $main = $it; break; }
+        foreach ($g as $it) if ($it['slug'] !== $main['slug']) $map[$it['slug']] = $main['slug'];
+    }
+    return $map;
+}
+
+/** Eyni testin digər ad yazılışları (kartda göstərmək üçün) */
+function catalog_aliases(array $it): array
+{
+    $cd = catalog_data();
+    $main = $cd['canon'][$it['slug']] ?? $it['slug'];
+    $out = [];
+    foreach ($cd['items'] as $x) {
+        if ($x['slug'] === $it['slug']) continue;
+        if ($x['slug'] === $main || ($cd['canon'][$x['slug']] ?? null) === $main) $out[] = $x['name'];
+    }
+    return array_values(array_unique($out));
 }
 
 /** Axtarış açarları: ad, qısaltma, sinonim, test kodu, istifadə mətni (HTML işarələri açılmış) */
@@ -116,6 +152,8 @@ function catalog_search(string $q, int $limit = 50): array
     }
     $terms = array_values(array_unique(array_filter($terms)));
     $qw = array_values(array_filter(array_map('catalog_compact', explode(' ', $qn)), fn($w) => strlen($w) >= 2));
+    // Sözlər ayrı-ayrılıqda: yiyəlik şəkilçisi atılır (vitamini > vitamin, hormonu > hormon)
+    $qs = array_values(array_filter(array_map(fn($w) => strlen($w) > 5 ? preg_replace('/(ni|nu|i|u)$/', '', $w) : $w, explode(' ', $qn)), 'strlen'));
     $res = [];
     foreach (catalog_data()['items'] as $it) {
         $best = 0;
@@ -140,9 +178,25 @@ function catalog_search(string $q, int $limit = 50): array
             foreach ($qw as $w) { if (strpos($hay, $w) === false) { $all = false; break; } }
             if ($all) $best = 60;
         }
+        // Söz sırası və Azərbaycan dilinin yiyəlik şəkilçisi: "D vitamini" = "Vitamin D3", "B12 vitamini" = "Vitamin B12".
+        // Hər söz (bir hərflik də) ad və ya sinonim sözünün əvvəlinə uyğun gəlməlidir. Tibbi məna əlavə etmir, yalnız yazılış.
+        if ($best < 58 && count($qs) > 1) {
+            if ($words === null) $words = ' ' . catalog_norm($it['name'] . ' ' . implode(' ', $it['syn']));
+            $all = true;
+            foreach ($qs as $w) { if (strpos($words, ' ' . $w) === false) { $all = false; break; } }
+            if ($all) $best = 58;
+        }
         if ($best) $res[] = $it + ['score' => $best];
     }
     usort($res, fn($a, $b) => [$b['score'], mb_strlen($a['name'])] <=> [$a['score'], mb_strlen($b['name'])]);
+    // Eyni testin təkrar yazılışları bir nəticə kimi göstərilir (ən uyğun olanı)
+    $canon = catalog_data()['canon'];
+    $seen = [];
+    $res = array_values(array_filter($res, function ($it) use ($canon, &$seen) {
+        $k = $canon[$it['slug']] ?? $it['slug'];
+        if (isset($seen[$k])) return false;
+        return $seen[$k] = true;
+    }));
     return array_slice($res, 0, $limit);
 }
 

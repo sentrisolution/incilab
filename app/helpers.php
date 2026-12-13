@@ -210,6 +210,37 @@ function img_src(?string $path): string
     return is_file($f) ? media_url($webp) : media_url($path);
 }
 
+/**
+ * Yüklənən JPG/PNG üçün yanında .webp və .avif nüsxəsi (yalnız orijinaldan kiçik olarsa saxlanır).
+ * Serverdə GD (imagewebp/imageavif) yoxdursa heç nə etmir, sayt orijinalı göstərir.
+ */
+function image_variants(string $rel): void
+{
+    if (!preg_match('#\.(jpe?g|png)$#i', $rel) || !function_exists('imagecreatefromstring')) return;
+    $src = ROOT . '/' . $rel;
+    $im = @imagecreatefromstring((string)file_get_contents($src));
+    if (!$im) return;
+    imagepalettetotruecolor($im);
+    imagealphablending($im, true);
+    imagesavealpha($im, true);
+    foreach (['webp' => 'imagewebp', 'avif' => 'imageavif'] as $ext => $fn) {
+        if (!function_exists($fn)) continue;
+        $out = preg_replace('#\.(jpe?g|png)$#i', '.' . $ext, $src);
+        if (!@$fn($im, $out, $ext === 'webp' ? 80 : 50)) continue;
+        clearstatcache();
+        if (!is_file($out) || filesize($out) >= filesize($src)) @unlink($out); else @chmod($out, 0644);
+    }
+    imagedestroy($im);
+}
+
+/** AVIF nüsxəsi varsa onun ünvanı (yoxdursa boş): <picture> içində istifadə üçün */
+function img_avif(?string $path): string
+{
+    if (!$path || !preg_match('#\.(jpe?g|png)$#i', $path)) return '';
+    $avif = preg_replace('#\.(jpe?g|png)$#i', '.avif', $path);
+    return is_file(ROOT . '/' . ltrim($avif, '/')) ? media_url($avif) : '';
+}
+
 /** width və height atributları: brauzer yeri əvvəlcədən ayırır, şəkil yüklənəndə səhifə sürüşmür (CLS). */
 function img_wh(?string $path): string
 {
@@ -444,6 +475,7 @@ function handle_upload(array $file, bool $imagesOnly = false): string
     }
     @chmod(ROOT . '/' . $dir . '/' . $name, 0644);
     $rel = $dir . '/' . $name;
+    image_variants($rel);
     try {
         DB::insert('media', ['path' => $rel, 'name' => mb_substr($file['name'], 0, 290), 'mime' => $mime ?: $ext, 'size' => (int)$file['size'], 'created_at' => DB::now()]);
     } catch (Throwable $e) {

@@ -58,7 +58,7 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 foreach (['az' => ['manrope-latin', 'manrope-latin-ext', 'inter-latin'], 'en' => ['manrope-latin', 'inter-latin'], 'ru' => ['manrope-cyrillic', 'inter-cyrillic']][$l] ?? ['manrope-latin', 'inter-latin'] as $pf): ?>
 <link rel="preload" as="font" type="font/woff2" href="<?= base_path() ?>/assets/fonts/<?= $pf ?>.woff2" crossorigin>
 <?php endforeach; ?>
-<?php if (!empty($meta['preload'])): ?><link rel="preload" as="image" href="<?= e(img_src($meta['preload'])) ?>" fetchpriority="high"><?php endif; ?>
+<?php if (!empty($meta['preload'])): ?><?php if ($pav = img_avif($meta['preload'])): ?><link rel="preload" as="image" type="image/avif" href="<?= e($pav) ?>" fetchpriority="high"><?php else: ?><link rel="preload" as="image" href="<?= e(img_src($meta['preload'])) ?>" fetchpriority="high"><?php endif; ?><?php endif; ?>
 <link rel="stylesheet" href="<?= asset('css/site.css') ?>">
 <script type="application/ld+json"><?= json_encode(array_filter([
     '@context' => 'https://schema.org',
