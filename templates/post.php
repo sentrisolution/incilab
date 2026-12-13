@@ -41,7 +41,7 @@ $shareUrl = site_url(ltrim(substr(item_url('blog', $post), strlen(base_path())),
     <aside class="aside aside--sticky">
       <?php if (count($toc) > 2): ?>
       <div class="aside__box toc">
-        <h3><?= e(t('toc')) ?></h3>
+        <h2 class="aside__title"><?= e(t('toc')) ?></h2>
         <ol>
           <?php foreach ($toc as $h): ?><li class="toc__<?= e($h['level']) ?>"><a href="#<?= e($h['id']) ?>"><?= e($h['text']) ?></a></li><?php endforeach; ?>
         </ol>

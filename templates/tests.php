@@ -74,7 +74,7 @@ $examples = ['TSH', 'Ferritin', 'hs-CRP', 'Vitamin D', 'HbA1c'];
           <?php $gi = 0; foreach ($groups as $l => $_): ?><a href="#t-<?= ++$gi ?>"><?= e($l) ?></a><?php endforeach; ?>
         </nav>
         <?php $gi = 0; foreach ($groups as $l => $items): ?>
-          <section class="tcat__group" id="t-<?= ++$gi ?>">
+          <section class="tcat__group" id="t-<?= ++$gi ?>" style="--n: <?= count($items) ?>">
             <h3 class="tcat__letter"><?= e($l) ?></h3>
             <ul class="tcat__list">
               <?php foreach ($items as $it): ?><li><a href="<?= e(url('tests', $it['slug'])) ?>"><?= e($it['name']) ?></a></li><?php endforeach; ?>

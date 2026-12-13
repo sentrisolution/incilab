@@ -157,6 +157,8 @@ return [
     'gallery_branch'    => ['az' => 'Filial', 'en' => 'Branch', 'ru' => 'Филиал'],
     'gallery_illustrative' => ['az' => 'İllüstrativ foto', 'en' => 'Illustrative photo', 'ru' => 'Иллюстративное фото'],
     'gallery_open'      => ['az' => 'Böyüt', 'en' => 'Enlarge', 'ru' => 'Увеличить'],
+    'topbar_label'      => ['az' => 'Əlaqə və onlayn xidmətlər', 'en' => 'Contacts and online services', 'ru' => 'Контакты и онлайн-сервисы'],
+    'blog_list'         => ['az' => 'Yazılar', 'en' => 'Articles', 'ru' => 'Публикации'],
     'svc_cat_title'     => ['az' => 'əsas analizlər', 'en' => 'key tests', 'ru' => 'основные анализы'],
     'svc_cat_text'      => ['az' => 'Bu sahənin əsas analizləri, nümunə növü və hazırlıq kataloqdan göstərilir. Sahə haqqında:', 'en' => 'Key tests in this field, with sample type and preparation from the catalogue. About the field:', 'ru' => 'Основные анализы направления, тип образца и подготовка из каталога. О направлении:'],
     'svc_cat_more'      => ['az' => 'Kataloqda "%s" üzrə bütün analizlər', 'en' => 'All tests for "%s" in the catalogue', 'ru' => 'Все анализы по запросу «%s» в каталоге'],

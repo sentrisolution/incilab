@@ -92,7 +92,7 @@ window.dataLayer = window.dataLayer || [];
 <body class="<?= e($meta['body_class']) ?>">
 <a class="skip" href="#main"><?= e(t('skip_to_content')) ?></a>
 
-<div class="topbar">
+<div class="topbar" role="region" aria-label="<?= e(t('topbar_label')) ?>">
   <div class="container topbar__in">
     <div class="topbar__info">
       <?php if ($mainAddr): ?><a href="<?= e(url('branches')) ?>"><?= icon('pin') ?><?= e($mainAddr) ?></a><?php endif; ?>
@@ -239,7 +239,7 @@ window.dataLayer = window.dataLayer || [];
 </footer>
 
 <?php if ($wa): ?>
-<a class="fab-wa" href="https://wa.me/<?= e($wa) ?>" target="_blank" rel="noopener" aria-label="<?= e(t('write_whatsapp')) ?>"><?= icon('whatsapp', 'ic', 1.6) ?></a>
+<aside class="fab-wrap" aria-label="WhatsApp"><a class="fab-wa" href="https://wa.me/<?= e($wa) ?>" target="_blank" rel="noopener" aria-label="<?= e(t('write_whatsapp')) ?>"><?= icon('whatsapp', 'ic', 1.6) ?></a></aside>
 <?php endif; ?>
 <button class="to-top" type="button" id="toTop" aria-label="↑"><?= icon('arrow-up') ?></button>
 

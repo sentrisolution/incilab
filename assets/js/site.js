@@ -88,6 +88,11 @@
       nav.classList.toggle('is-open', open);
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
       document.body.classList.toggle('nav-open', open);
+      // Klaviatura: menyu açılanda fokus ilk keçidə keçir (düymə DOM-da menyudan sonra gəlir)
+      if (open) { var f = nav.querySelector('a, button'); if (f) f.focus(); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) { burger.click(); burger.focus(); }
     });
     $$('.nav__toggle', nav).forEach(function (b) {
       b.addEventListener('click', function () {
@@ -238,14 +243,14 @@
   /* Görünəndə animasiya + sayğaclar */
   var reveal = $$('.reveal');
   if ('IntersectionObserver' in window) {
-    // İlk ekranda görünənlər dərhal görünür qalır, animasiya yalnız aşağıdakılara
-    var vh = window.innerHeight || 800;
-    reveal = reveal.filter(function (el) { if (el.getBoundingClientRect().top < vh) { el.classList.add('is-in'); return false; } return true; });
-    document.documentElement.classList.add('reveal-on');
+    // İlk ekranda görünənlər heç gizlənmir: müşahidəçinin ilk cavabında görünənlər işarələnir,
+    // animasiya (reveal-on) yalnız bundan sonra aşağıdakı elementlərə tətbiq olunur. Məcburi layout yoxdur.
+    var firstRun = true;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+        if (en.isIntersecting || (firstRun && en.boundingClientRect.top < en.rootBounds.height)) { en.target.classList.add('is-in'); io.unobserve(en.target); }
       });
+      if (firstRun) { firstRun = false; document.documentElement.classList.add('reveal-on'); }
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     reveal.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
 

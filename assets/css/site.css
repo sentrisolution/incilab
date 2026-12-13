@@ -53,9 +53,6 @@
   src: url(../fonts/manrope-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-/* Şrift yüklənənə qədər ölçüsü uyğunlaşdırılmış ehtiyat şrift: mətn yerini dəyişmir (CLS) */
-@font-face { font-family: 'Inter Fallback'; src: local('Arial'), local('Helvetica'), local('Liberation Sans'); size-adjust: 107.1%; ascent-override: 90.4%; descent-override: 22.5%; line-gap-override: 0%; }
-@font-face { font-family: 'Manrope Fallback'; src: local('Arial'), local('Helvetica'), local('Liberation Sans'); size-adjust: 103%; ascent-override: 103.5%; descent-override: 29.1%; line-gap-override: 0%; }
 /* ==========================================================================
    İnci Laboratoriyaları - sayt üslubları
    Əsas rəng loqodan: şərab qırmızısı (#8A2C3C), köməkçi: şampan (#C9A96E)
@@ -84,8 +81,8 @@
   --shadow-sm: 0 1px 2px rgba(58, 18, 26, .05), 0 2px 8px rgba(58, 18, 26, .05);
   --shadow: 0 12px 30px -14px rgba(58, 18, 26, .25);
   --shadow-lg: 0 30px 60px -24px rgba(58, 18, 26, .38);
-  --font-head: 'Manrope', 'Manrope Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-body: 'Inter', 'Inter Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-head: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --container: 1260px;
   --header-h: 80px;
   --ease: cubic-bezier(.2, .7, .2, 1);
@@ -172,7 +169,7 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .topbar__soc .ic { width: 16px; height: 16px; }
 
 /* ---------- Header ---------- */
-.header { position: sticky; top: 0; z-index: 80; background: rgba(255, 255, 255, .97); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); transition: box-shadow .3s; }
+.header { position: sticky; top: 0; z-index: 80; background: var(--white); border-bottom: 1px solid var(--line); transition: box-shadow .3s; }
 .header.is-stuck { box-shadow: 0 8px 30px -18px rgba(58, 18, 26, .35); }
 .header__in { display: flex; align-items: center; gap: 22px; height: var(--header-h); }
 .brand { flex: none; display: block; }
@@ -237,8 +234,12 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .hero__arrow { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, .35); background: transparent; color: var(--white); display: grid; place-items: center; transition: background .2s, color .2s; }
 .hero__arrow:hover { background: var(--white); color: var(--brand); }
 .hero__dots { display: flex; gap: 8px; }
-.hero__dots button { width: 10px; height: 10px; padding: 0; border-radius: 99px; border: 0; background: rgba(255, 255, 255, .4); transition: width .3s, background .3s; }
-.hero__dots button.is-active { width: 30px; background: var(--white); }
+.hero__dots { gap: 0; }
+/* Toxunma sahəsi 24x24 (WCAG 2.5.8), görünən nöqtə ::before ilə */
+.hero__dots button { position: relative; width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; transition: width .3s; }
+.hero__dots button::before { content: ""; position: absolute; left: 7px; right: 7px; top: 7px; height: 10px; border-radius: 99px; background: rgba(255, 255, 255, .4); transition: background .3s; }
+.hero__dots button.is-active { width: 44px; }
+.hero__dots button.is-active::before { background: var(--white); }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Sürətli keçidlər ---------- */
@@ -431,7 +432,7 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .aside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
 .aside--sticky { position: sticky; top: calc(var(--header-h) + 20px); }
 .aside__box { padding: 26px; border-radius: var(--radius-lg); background: var(--white); border: 1px solid var(--line); }
-.aside__box h3 { font-size: 1.04rem; margin-bottom: 14px; }
+.aside__box h3, .aside__title { font-size: 1.04rem; margin-bottom: 14px; }
 .aside__links { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .aside__links a { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 10px; color: var(--text); font-size: .9rem; font-weight: 500; background: var(--soft); }
 .aside__links a span { flex: 1; }
@@ -439,7 +440,7 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .aside__links a:hover { background: var(--brand); color: var(--white); }
 .aside__links a:hover .ic { color: var(--white); }
 .aside__box--brand { background: var(--brand-900); border: 0; color: rgba(255, 255, 255, .75); display: grid; gap: 12px; }
-.aside__box--brand h3 { color: var(--white); margin: 4px 0 0; }
+.aside__box--brand h3, .aside__box--brand .aside__title { color: var(--white); margin: 4px 0 0; }
 .aside__box--brand p { font-size: .9rem; margin: 0; }
 .aside__icon { width: 50px; height: 50px; display: grid; place-items: center; border-radius: 14px; background: rgba(255, 255, 255, .1); color: var(--gold); }
 .aside__phone { font-family: var(--font-head); font-weight: 800; font-size: 1.5rem; color: var(--white); margin: 2px 0 4px; }
@@ -561,7 +562,9 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .search-form { display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 20px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--white); box-shadow: var(--shadow-sm); }
 .search-form .ic { color: var(--muted); }
 .search-form input { flex: 1; min-width: 0; border: 0; outline: 0; font: inherit; font-size: 1rem; padding: 8px 4px; background: transparent; }
-.search-form:focus-within { border-color: var(--brand); }
+.search-form:focus-within { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-100); }
+/* Çərçivəsiz axtarış sahələrində fokus göstəricisi sahənin özündə */
+.search-panel__in input:focus-visible { box-shadow: inset 0 -2px 0 var(--brand); }
 .search-form--inline { max-width: 520px; margin: 30px auto; }
 .search-count { font-size: 1.1rem; margin: 34px 0 16px; }
 .results { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
@@ -645,6 +648,9 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .tcat__abc a { min-width: 34px; height: 34px; padding: 0 6px; display: grid; place-items: center; border-radius: 8px; font-weight: 700; font-size: .85rem; color: var(--ink); background: var(--brand-50); }
 .tcat__abc a:hover, .tcat__abc a:focus-visible { background: var(--brand); color: var(--white); }
 .tcat__group { padding-top: 22px; scroll-margin-top: calc(var(--header-h) + 70px); }
+/* Uzun A-Z siyahısı: ekrandan kənar qruplar göstərilənə qədər hesablanmır (yer əvvəlcədən ayrılır) */
+.tcat__group { content-visibility: auto; contain-intrinsic-size: auto calc(var(--n, 10) * 39px + 70px); }
+@media (min-width: 640px) { .tcat__group { contain-intrinsic-size: auto calc(var(--n, 10) * 19.5px + 70px); } }
 .tcat__letter { font-size: 1.4rem; color: var(--brand); margin-bottom: 8px; }
 .tcat__list { list-style: none; padding: 0; margin: 0; columns: 2 280px; column-gap: 28px; }
 .tcat__list li { break-inside: avoid; border-bottom: 1px solid var(--line); }
@@ -753,10 +759,10 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 @media (max-width: 1080px) {
   :root { --header-h: 70px; }
   .burger { display: flex; }
-  .header { backdrop-filter: none; background: var(--white); }
+  .header { background: var(--white); }
   .header__actions { margin-left: auto; }
   .nav { position: fixed; left: 0; right: 0; top: var(--nav-top, 112px); bottom: 0; background: var(--white); padding: 14px 24px 30px; overflow-y: auto; transform: translateX(100%); visibility: hidden; transition: transform .35s var(--ease), visibility .35s; z-index: 70; border-top: 1px solid var(--line); }
-  .nav.is-open { transform: none; visibility: visible; }
+  .nav.is-open { transform: none; visibility: visible; transition: transform .35s var(--ease), visibility 0s; }
   .nav__list { flex-direction: column; align-items: stretch; gap: 2px; }
   .nav__item { display: flex; flex-wrap: wrap; align-items: center; border-bottom: 1px solid var(--line); }
   .nav__item > a { flex: 1; padding: 14px 4px; font-size: 1rem; background: none !important; }
@@ -868,3 +874,6 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 .gitem__tag { position: absolute; left: 10px; top: 10px; padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,.92); color: #444; font-size: .72rem; font-style: normal; }
 .masonry__item:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
 .lightbox__count { display: block; font-size: .8rem; opacity: .75; margin-top: 4px; }
+
+/* Mətn içindəki keçid yalnız rənglə seçilməsin (WCAG 1.4.1) */
+.tcard__dl dd a, .note-line a, .tcard__basis a { text-decoration: underline; text-underline-offset: 2px; }

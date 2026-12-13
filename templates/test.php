@@ -105,7 +105,7 @@ $tatBasis = setting('catalog_tat_basis', true, t('test_tat_basis_default'));
     </article>
     <aside class="aside">
       <div class="aside__box">
-        <h3><?= e(t('tests_title')) ?></h3>
+        <h2 class="aside__title"><?= e(t('tests_title')) ?></h2>
         <?php $tsId = 'ts-aside'; $q = ''; require ROOT . '/templates/partials/test-search.php'; ?>
       </div>
       <?php require ROOT . '/templates/partials/aside-contact.php'; ?>

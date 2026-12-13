@@ -22,7 +22,7 @@ $pageUrl = function (int $n) use ($cat) {
     </nav>
     <?php endif; ?>
     <?php if ($posts): ?>
-      <div class="post-grid"><?php foreach ($posts as $p) require ROOT . '/templates/partials/post-card.php'; ?></div>
+      <h2 class="sr-only"><?= e(t('blog_list')) ?></h2><div class="post-grid"><?php foreach ($posts as $p) require ROOT . '/templates/partials/post-card.php'; ?></div>
       <?php require ROOT . '/templates/partials/pagination.php'; ?>
     <?php else: ?>
       <div class="empty"><?= icon('pen') ?><p><?= e(t('no_posts')) ?></p></div>

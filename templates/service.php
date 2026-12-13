@@ -45,7 +45,7 @@ $cq = trim((string)$s['catalog_query']);
     <aside class="aside">
       <?php if ($others): ?>
       <div class="aside__box">
-        <h3><?= e(t('other_services')) ?></h3>
+        <h2 class="aside__title"><?= e(t('other_services')) ?></h2>
         <ul class="aside__links">
           <?php foreach ($others as $o): ?><li><a href="<?= e(item_url('services', $o)) ?>"><?= icon($o['icon'] ?: 'flask') ?><span><?= e(tr($o, 'title')) ?></span><?= icon('chevron-right', 'ic ic--xs') ?></a></li><?php endforeach; ?>
         </ul>

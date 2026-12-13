@@ -45,7 +45,7 @@ $file = $page['attachment'];
           : DB::all("SELECT * FROM pages WHERE status = 1 AND id <> ? AND template <> 'about' ORDER BY sort, id", [$page['id']]);
         if ($sub): ?>
       <div class="aside__box">
-        <h3><?= e($tpl === 'about' ? t('about') : t('other_pages')) ?></h3>
+        <h2 class="aside__title"><?= e($tpl === 'about' ? t('about') : t('other_pages')) ?></h2>
         <ul class="aside__links">
           <?php foreach ($sub as $o): ?><li><a href="<?= e(page_url($o)) ?>"><?= icon('file') ?><span><?= e(tr($o, 'title')) ?></span><?= icon('chevron-right', 'ic ic--xs') ?></a></li><?php endforeach; ?>
           <?php if ($tpl === 'about'): ?><li><a href="<?= e(url('team')) ?>"><?= icon('users') ?><span><?= e(t('team')) ?></span><?= icon('chevron-right', 'ic ic--xs') ?></a></li><?php endif; ?>
