@@ -1,0 +1,89 @@
+Mövzu: İnci Laboratoriyaları saytı | təsdiq və məlumat sorğusu
+
+Hörmətli həmkarlar,
+
+Saytın texniki işləri tamamlanıb və sınaqdan keçib. Aşağıdakı məlumatlar olmadan bəzi sahələr saytda göstərilmir və ya ümumi qeydlə əvəz olunur. Tibbi və klinik məlumatları özümüz yazmırıq, ona görə sizin təsdiqiniz və ya məlumatınız lazımdır. Hər bəndin yeri saytda və idarəetmə panelində hazırdır: məlumat daxil ediləndə avtomatik görünəcək.
+
+A. GÖNDƏRİLMƏLİ MƏLUMATLAR
+
+1. Filiallar (yüksək prioritet)
+   Üç filial üçün: küçə və bina nömrəsi, xəritə nöqtəsi (enlik, uzunluq), giriş və mərtəbə, filialın telefonu, nümunə qəbulu saatları, həftəsonu və bayram rejimi.
+   Həmçinin: Gəncə və Sumqayıt filiallarının hazırkı statusu (fəaliyyətdədir, yoxsa bağlanıb).
+
+2. Analiz kataloqu (yüksək prioritet)
+   a) Kataloqa cavabdeh şəxsin adı, vəzifəsi və kataloqun son tibbi baxış tarixi.
+   b) Hər test üçün nümunəni qəbul edən filiallar (bütün filiallardırsa, yalnız istisnaları yazın).
+   c) Kənar laboratoriyada icra edilən testlərin siyahısı.
+   d) Xüsusi qəbul şərti olan testlər və şərtin qısa izahı.
+   e) Nəticə müddəti nədən hesablanır: nümunə verildiyi andan, yoxsa laboratoriyaya çatdığı andan; iş günü ilə, yoxsa təqvim günü ilə.
+   f) Qiymətlər saytda göstərilsinmi? Göstəriləcəksə: Excel cədvəli (test adı, qiymət AZN, qüvvədə olma tarixi).
+   Format: Excel, hər sətirdə bir test (adı kataloqdakı kimi).
+
+3. Klinik əlaqə (yüksək prioritet)
+   Həkimlərin testlə bağlı sualları üçün telefon, e-poçt, cavab verən şəxs və iş saatları.
+
+4. Evdə nümunə alınması (yüksək prioritet)
+   Xidmət göstərilən rayonlar, gəliş saatları, tarif (AZN), nə qədər əvvəl müraciət edilməlidir, xidmətin mümkün olmadığı hallar.
+
+5. Patologiya (yüksək prioritet)
+   Materialın qəbul yeri və saatları, fiksasiya və qab tələbləri.
+
+6. Pasiyent xidmətləri (orta prioritet)
+   Ödəniş üsulları, uşaqlardan nümunə alınan filiallar, şikayətə cavab müddəti, qəbul edilən nümunələr və nümunə göndərmə (logistika) qaydası.
+
+7. Komanda (orta prioritet)
+   Hər əməkdaş üçün: ad və soyad (ingilis və rus yazılışı ilə), elmi dərəcə, vəzifə, filial və 2-3 cümləlik qısa profil.
+
+8. Elmi yazılar (orta prioritet)
+   "Məlumatlar" bölməsindəki 4 yazı üçün tibbi redaktorun adı, istinadlar (mənbələr) və son baxış tarixi.
+
+9. Rəqəm və faktlar (orta prioritet)
+   Təsdiq edin və ya düzəldin: 2017 tarixi, "4000+ test", "50+ əməkdaş", Acıbadem Labmed əməkdaşlığının hazırkı statusu, aprel konfransının tam adı və tarixi.
+
+10. Fotolar (aşağı prioritet)
+    Laboratoriyanın öz bölmə və filial fotoları, ən azı 1600 piksel enində. Fotolarda nümunə etiketi, barkod, ekran və pasiyent məlumatı görünməməlidir. Hazırda nümayiş fotoları "İllüstrativ foto" qeydi ilə göstərilir.
+
+B. TƏSDİQLƏNMƏLİ MƏTNLƏR VƏ QƏRARLAR
+
+11. Axtarış sinonimləri (yüksək prioritet)
+    Hər sətir üçün "bəli" və ya düzəliş yazın:
+    TTQ, ТТГ, тиреотропный гормон = TSH
+    ümumi qan, ümumi qan analizi, общий анализ крови, ОАК = tam qan sayılması
+    qan şəkəri, şəkər, сахар, сахар крови = qlükoza
+    D vitamini, витамин D, витамин Д = vitamin D
+    kolesterin, kolesterol, холестерин, cholesterol = xolesterol
+    PCR, ПЦР = PZR
+    glucose = qlükoza
+    Təsdiqə qədər bu yazılışlarla axtarış işləmir.
+
+12. Kataloqdakı təkrar qeydlər (orta prioritet)
+    Kataloqda eyni təsvirli, lakin fərqli adlı 32 qrup test var (siyahı əlavə olunur: kataloq-tekrar-qeydler.csv, "yoxlanmalı" sətirləri). Hər qrup üçün yazın: eyni testdir, yoxsa fərqli testlərdir.
+    Kataloqda səhv ad: "RİBOFLAVİN (VİTAMİN B12)". Riboflavin B2 vitaminidir, düzəldilməlidir.
+
+13. Xidmətlər (yüksək prioritet)
+    a) 11 xidmət səhifəsinin "Əsas analizlər" siyahıları və test qrupları.
+    b) Xidmət mətnlərindəki terminlər və təhlükəsizlik qeydləri (məsələn: "dərmanı həkimlə məsləhətləşmədən dayandırmayın").
+    c) Tibbi genetika ayrıca xidmətdirmi?
+    d) Patologiyada immunohistokimya (İHK) və ikinci rəy xidməti varmı? (Mətn hazırdır, təsdiqə qədər gizlidir.)
+
+14. Tibbi mətnlərin təsdiqi (yüksək prioritet)
+    a) Onkomarkerlər: kataloqdakı istifadə məqsədləri (PSA və CA 15-3 mətnində "diaqnoz" ifadəsi var).
+    b) Allerqologiya: "spesifik IgE təkbaşına klinik allergiya diaqnozu deyil" izahı.
+    c) Hamiləlik və neonatal skrininq: skrininq ilə diaqnozun fərqi, prenatal genetik diaqnostika mətni.
+    d) Analiz kartında nümunə qəbulu və imtina meyarları.
+    e) Xəbərlər: HYDRASYS 2 SCAN (oliqoklonal zolaqlar, qəbul edən filial, nəticə müddəti), uşaq anemiyası paneli (hazırda aktivdirmi, tərkibi), saç tökülməsi yazısı.
+    f) Suallar (FAQ) bölməsində hazırlıq və nəticə müddəti ilə bağlı cavablar.
+
+15. Missiya və dəyərlər (aşağı prioritet)
+    "Qayğı, dəqiqlik, təhlükəsizlik, cavabdehlik" dəyərləri və "daxili və xarici keyfiyyət nəzarəti" ifadəsi. Təsdiqə qədər gizlidir.
+
+C. KƏNAR SİSTEM (test.incilab.az kataloq komandası)
+
+16. Kataloq saytına aşağıdakılar əlavə edilməlidir: test kodu, kateqoriya, ingilis və rus adları, qəbul edən filial, nəticə müddəti (hazırda yalnız 7 testdə var). Səhifənin dili "az" kimi elan edilməlidir (hazırda "en"). Kataloqda tapılmayan testlər: anti-dsDNA, sidik, qan və nəcis kulturası, HE4, vankomisin, ikili və üçlü test, sitoloji və histopatoloji müayinə. Bu testlər varsa, kataloqa əlavə edilməlidir.
+
+17. Google Analytics: ölçmə ID-si (sayt sürətinin real istifadəçilərdə ölçülməsi üçün).
+
+Məlumatları Excel və ya Word faylı ilə göndərə bilərsiniz. Yüksək prioritetli bəndlər (1-5, 11, 13, 14) yayımdan əvvəl lazımdır, qalanları yayımdan sonra əlavə edilə bilər.
+
+Hörmətlə,
+Sentri Solutions
