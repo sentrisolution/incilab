@@ -352,7 +352,8 @@ function format_date(?string $d, ?string $lang = null): string
 function reading_time(string $html): int
 {
     $words = count(preg_split('/\s+/u', trim(strip_tags($html))) ?: []);
-    return max(1, (int)round($words / 200));
+    // Azərbaycan və rus dillərində söz uzun olur: dəqiqədə ~150 söz, yuxarı yuvarlaqlaşdırılır
+    return max(1, (int)ceil($words / 150));
 }
 
 /* ---------- Video ---------- */

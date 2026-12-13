@@ -10,62 +10,50 @@ POSTS = [
             'ru': 'Электрофорез белков и определение олигоклональных полос в Баку: HYDRASYS 2 SCAN в Лабораториях İnci',
         },
         'excerpt': {
-            'az': 'İnci Laboratoriyaları HYDRASYS 2 SCAN sistemini istifadəyə verdi: əvvəllər xaricə göndərilən zülal elektroforezi və oliqoklonal analizlər artıq yerində icra olunur.',
-            'en': 'İnci Laboratories has introduced the HYDRASYS 2 SCAN system: protein electrophoresis and oligoclonal band tests that used to be sent abroad are now performed locally.',
-            'ru': 'Лаборатории İnci ввели в работу систему HYDRASYS 2 SCAN: электрофорез белков и анализ олигоклональных полос, которые раньше отправляли за рубеж, теперь выполняются на месте.',
+            'az': 'İnci Laboratoriyaları HYDRASYS 2 SCAN sistemini istifadəyə verdi: zülal elektroforezi, immunofiksasiya və oliqoklonal zolaqların təyini artıq laboratoriyamızda icra olunur.',
+            'en': 'İnci Laboratories has introduced the HYDRASYS 2 SCAN system: protein electrophoresis, immunofixation and oligoclonal band testing are now performed in our laboratory.',
+            'ru': 'Лаборатории İnci ввели в работу систему HYDRASYS 2 SCAN: электрофорез белков, иммунофиксация и определение олигоклональных полос теперь выполняются в нашей лаборатории.',
         },
         'content': {
-            'az': '<p>Dəqiq laborator diaqnostika düzgün müalicə taktikasının qurulmasında həlledici rol oynayır. Xüsusilə onkohematoloji və neyrodegenerativ xəstəliklərin erkən mərhələdə aşkarlanması üçün yüksək həssaslığa malik analiz metodları tələb olunur. İnci Laboratoriyaları texnoloji bazasını beynəlxalq standartlara uyğun müasirləşdirərək qabaqcıl <b>HYDRASYS 2 SCAN</b> sistemini istifadəyə verdi.</p>'
-                  '<p>Bu texnologiya sayəsində əvvəllər yalnız xarici laboratoriyalara göndərilən spesifik analizlər artıq tamamilə yerində, qısa müddətdə və maksimum dəqiqliklə icra olunur.</p>'
-                  '<h2>HYDRASYS 2 SCAN sistemi ilə hansı xəstəliklər diaqnostika olunur?</h2>'
-                  '<p>HYDRASYS 2 SCAN elektroforez və immunofiksasiya metodlarını avtomatlaşdırılmış şəkildə həyata keçirən qabaqcıl laborator analizatordur. Cihaz xüsusilə aşağıdakı sahələrdə yüksək diaqnostik dəyərə malikdir:</p>'
-                  '<h3>1. Multiple miyeloma və monoklonal qamopatiyalar</h3>'
-                  '<p>Qan zərdabında və sidikdə patoloji zülalların (paraproteinlərin və Bens-Cons zülalının) təyini:</p>'
-                  '<ul><li>Zərdab zülallarının elektroforezi (SPEP)</li><li>Zərdab və sidiyin immunofiksasiyası (IFE)</li><li>Monoklonal qamopatiyaların (MGUS) erkən mərhələdə diferensial diaqnostikası</li></ul>'
-                  '<h3>2. Dağınıq skleroz (MS) və demiyelinizasiyaedici xəstəliklər</h3>'
-                  '<p>Neyroloji patologiyaların diaqnostikasında qızıl standart hesab edilən likvorda (onurğa beyni mayesində) və qan zərdabında <b>oliqoklonal zolaqların</b> izoelektrik fokuslanma metodu ilə paralel müqayisəsi və analizi aparılır.</p>'
-                  '<h2>Analizlərin ölkə daxilində icra olunmasının üstünlükləri</h2>'
-                  '<p>Əvvəllər zülal fraksiyaları və oliqoklonal analiz nümunələri xaricə göndərildiyi üçün cavabların çıxması həftələrlə vaxt aparırdı. Bu yenilik bir sıra üstünlüklər təmin edir:</p>'
-                  '<ul><li><b>Zaman itkisinin aradan qaldırılması:</b> analiz nəticələri bir neçə gün ərzində hazır olur ki, bu da müalicəyə dərhal başlamağa imkan yaradır.</li>'
-                  '<li><b>Nümunənin keyfiyyətinin qorunması:</b> bioloji materialların uzunmüddətli daşınma və logistika riskləri aradan qalxır.</li>'
-                  '<li><b>Yüksək həssaslıq və beynəlxalq standart:</b> standartlaşdırılmış gellər və rəqəmsal skanlama texnologiyası ən kiçik patoloji zülal fraksiyalarını belə qeydə alır.</li>'
-                  '<li><b>Həkimlər üçün etibarlı kliniki dəstək:</b> nevroloq, hematoloq və onkoloqlar üçün mürəkkəb diaqnostik hallarda dəqiq diferensial rəy formalaşdırılır.</li></ul>'
+            'az': '<p>İnci Laboratoriyaları <b>HYDRASYS 2 SCAN</b> sistemini istifadəyə verdi. Bu sistem zülal elektroforezi və immunofiksasiya müayinələrini avtomatlaşdırılmış şəkildə aparır. Əvvəllər xarici laboratoriyalara göndərilən bu analizlər artıq laboratoriyamızda icra olunur.</p>'
+                  '<h2>Bu analizlər nə üçün təyin olunur?</h2>'
+                  '<h3>1. Çoxsaylı mieloma və digər monoklonal qammopatiyalar</h3>'
+                  '<p>Qan zərdabında və sidikdə monoklonal zülalın (paraproteinin) və Bens-Cons zülalının aşkarlanması üçün:</p>'
+                  '<ul><li>Zərdab zülallarının elektroforezi (SPEP)</li><li>Zərdab və sidiyin immunofiksasiyası (IFE)</li></ul>'
+                  '<p>Monoklonal qammopatiyalar bir qrup vəziyyətdir: çoxsaylı mieloma, Valdenström makroqlobulinemiyası, AL amiloidoz və əhəmiyyəti müəyyən olunmamış monoklonal qammopatiya (MGUS) bu qrupa aiddir. MGUS bu vəziyyətlərdən yalnız biridir. Nəticəni həkim digər klinik və laborator məlumatlarla birlikdə qiymətləndirir.</p>'
+                  '<h3>2. Likvorda oliqoklonal zolaqlar</h3>'
+                  '<p>Onurğa beyni mayesində (likvorda) və qan zərdabında <b>oliqoklonal zolaqlar</b> izoelektrik fokuslanma metodu ilə paralel müqayisə olunur. Bu müayinə dağınıq skleroz kimi müəyyən neyroloji vəziyyətlər şübhə edildikdə diaqnostikaya dəstək verir. Diaqnozu yalnız bu analizə əsasən qoymaq olmaz: nevroloq onu klinik əlamətlər və MRT nəticələri ilə birlikdə qiymətləndirir.</p>'
+                  '<h2>Analizlərin yerində icra olunması nə verir?</h2>'
+                  '<ul><li><b>Nümunə xaricə göndərilmir:</b> uzun daşınma ilə bağlı gecikmə və nümunənin keyfiyyətinə təsir riski azalır.</li>'
+                  '<li><b>Həkimlə əlaqə asanlaşır:</b> nevroloq, hematoloq və onkoloq nəticə ilə bağlı suallarını birbaşa laboratoriyaya verə bilər.</li></ul>'
                   '<h2>Müayinədən necə keçmək olar?</h2>'
-                  '<p>Həkiminizin təyin etdiyi zülal elektroforezi, immunofiksasiya və oliqoklonal zolaqların təyini analizlərini İnci Laboratoriyalarının bütün filiallarında təhvil verə bilərsiniz.</p>',
-            'en': '<p>Accurate laboratory diagnostics plays a decisive role in choosing the right treatment. Detecting onco-haematological and neurodegenerative diseases early in particular requires highly sensitive methods. İnci Laboratories has upgraded its technology in line with international standards and introduced the advanced <b>HYDRASYS 2 SCAN</b> system.</p>'
-                  '<p>Thanks to this technology, specialised tests that used to be sent only to laboratories abroad are now performed entirely on site, quickly and with maximum accuracy.</p>'
-                  '<h2>Which diseases does HYDRASYS 2 SCAN help diagnose?</h2>'
-                  '<p>HYDRASYS 2 SCAN is an advanced analyser that automates electrophoresis and immunofixation. It is of particular diagnostic value in the following areas:</p>'
-                  '<h3>1. Multiple myeloma and monoclonal gammopathies</h3>'
-                  '<p>Detection of abnormal proteins (paraproteins and Bence Jones protein) in serum and urine:</p>'
-                  '<ul><li>Serum protein electrophoresis (SPEP)</li><li>Serum and urine immunofixation (IFE)</li><li>Early differential diagnosis of monoclonal gammopathies (MGUS)</li></ul>'
-                  '<h3>2. Multiple sclerosis (MS) and demyelinating diseases</h3>'
-                  '<p><b>Oligoclonal bands</b> in cerebrospinal fluid and serum, the gold standard in diagnosing neurological conditions, are compared and analysed in parallel using isoelectric focusing.</p>'
-                  '<h2>Why testing in the country matters</h2>'
-                  '<p>Because protein fractions and oligoclonal samples used to be sent abroad, results took weeks. This change brings several benefits:</p>'
-                  '<ul><li><b>No lost time:</b> results are ready within a few days, so treatment can start straight away.</li>'
-                  '<li><b>Sample quality is preserved:</b> the risks of long transport and logistics are removed.</li>'
-                  '<li><b>High sensitivity, international standard:</b> standardised gels and digital scanning detect even the smallest abnormal protein fractions.</li>'
-                  '<li><b>Reliable clinical support for doctors:</b> neurologists, haematologists and oncologists receive a precise differential opinion in complex cases.</li></ul>'
+                  '<p>Bu analizlər həkim göndərişi ilə aparılır. Oliqoklonal zolaqlar üçün likvor nümunəsini həkim götürür və eyni vaxtda qan nümunəsi də lazımdır. Nümunənin hansı filialda qəbul olunduğunu, hazırlıq qaydasını və nəticənin hazırlanma müddətini əvvəlcədən qaynar xətt vasitəsilə dəqiqləşdirin.</p>',
+            'en': '<p>İnci Laboratories has introduced the <b>HYDRASYS 2 SCAN</b> system, which automates protein electrophoresis and immunofixation. These tests used to be sent to laboratories abroad and are now performed in our laboratory.</p>'
+                  '<h2>Why are these tests ordered?</h2>'
+                  '<h3>1. Multiple myeloma and other monoclonal gammopathies</h3>'
+                  '<p>To detect a monoclonal protein (paraprotein) and Bence Jones protein in serum and urine:</p>'
+                  '<ul><li>Serum protein electrophoresis (SPEP)</li><li>Serum and urine immunofixation (IFE)</li></ul>'
+                  '<p>Monoclonal gammopathies are a group of conditions: multiple myeloma, Waldenström macroglobulinaemia, AL amyloidosis and monoclonal gammopathy of undetermined significance (MGUS) all belong to it. MGUS is only one of these conditions. Your doctor interprets the result together with other clinical and laboratory findings.</p>'
+                  '<h3>2. Oligoclonal bands in cerebrospinal fluid</h3>'
+                  '<p><b>Oligoclonal bands</b> in cerebrospinal fluid and serum are compared in parallel using isoelectric focusing. When certain neurological conditions such as multiple sclerosis are suspected, this test supports the diagnosis. It cannot establish a diagnosis on its own: a neurologist interprets it together with symptoms and MRI findings.</p>'
+                  '<h2>What testing on site changes</h2>'
+                  '<ul><li><b>Samples are not sent abroad:</b> less delay from long transport and less risk to sample quality.</li>'
+                  '<li><b>Easier contact for doctors:</b> neurologists, haematologists and oncologists can ask the laboratory directly about a result.</li></ul>'
                   '<h2>How to get tested</h2>'
-                  '<p>You can give samples for protein electrophoresis, immunofixation and oligoclonal band tests prescribed by your doctor at any İnci Laboratories branch.</p>',
-            'ru': '<p>Точная лабораторная диагностика играет решающую роль в выборе правильной тактики лечения. Особенно для раннего выявления онкогематологических и нейродегенеративных заболеваний нужны высокочувствительные методы. Лаборатории İnci модернизировали техническую базу в соответствии с международными стандартами и ввели в работу передовую систему <b>HYDRASYS 2 SCAN</b>.</p>'
-                  '<p>Благодаря этой технологии специализированные анализы, которые раньше отправлялись только в зарубежные лаборатории, теперь полностью выполняются на месте, быстро и с максимальной точностью.</p>'
-                  '<h2>Какие заболевания диагностируются с помощью HYDRASYS 2 SCAN?</h2>'
-                  '<p>HYDRASYS 2 SCAN представляет собой современный анализатор, автоматизирующий электрофорез и иммунофиксацию. Он особенно ценен в следующих областях:</p>'
-                  '<h3>1. Множественная миелома и моноклональные гаммапатии</h3>'
-                  '<p>Определение патологических белков (парапротеинов и белка Бенс-Джонса) в сыворотке крови и моче:</p>'
-                  '<ul><li>Электрофорез белков сыворотки (SPEP)</li><li>Иммунофиксация сыворотки и мочи (IFE)</li><li>Ранняя дифференциальная диагностика моноклональных гаммапатий (MGUS)</li></ul>'
-                  '<h3>2. Рассеянный склероз (РС) и демиелинизирующие заболевания</h3>'
-                  '<p>Проводится параллельное сравнение и анализ <b>олигоклональных полос</b> в ликворе и сыворотке крови методом изоэлектрического фокусирования, что считается золотым стандартом в диагностике неврологических заболеваний.</p>'
-                  '<h2>Преимущества проведения анализов в стране</h2>'
-                  '<p>Раньше образцы для анализа белковых фракций и олигоклональных полос отправляли за рубеж, и ответа приходилось ждать неделями. Нововведение даёт ряд преимуществ:</p>'
-                  '<ul><li><b>Без потери времени:</b> результаты готовы в течение нескольких дней, и лечение можно начать сразу.</li>'
-                  '<li><b>Сохранность образца:</b> исключаются риски длительной транспортировки.</li>'
-                  '<li><b>Высокая чувствительность и международный стандарт:</b> стандартизированные гели и цифровое сканирование выявляют даже самые малые патологические фракции.</li>'
-                  '<li><b>Надёжная клиническая поддержка врачей:</b> неврологи, гематологи и онкологи получают точное дифференциальное заключение в сложных случаях.</li></ul>'
+                  '<p>These tests are done on a doctor\'s referral. For oligoclonal bands, the cerebrospinal fluid sample is taken by a doctor and a blood sample is needed at the same time. Check in advance with our hotline which branch accepts the sample, how to prepare and how long the result takes.</p>',
+            'ru': '<p>Лаборатории İnci ввели в работу систему <b>HYDRASYS 2 SCAN</b>, которая автоматизирует электрофорез белков и иммунофиксацию. Эти анализы раньше отправляли в зарубежные лаборатории, теперь они выполняются в нашей лаборатории.</p>'
+                  '<h2>Для чего назначают эти анализы?</h2>'
+                  '<h3>1. Множественная миелома и другие моноклональные гаммапатии</h3>'
+                  '<p>Для выявления моноклонального белка (парапротеина) и белка Бенс-Джонса в сыворотке крови и моче:</p>'
+                  '<ul><li>Электрофорез белков сыворотки (SPEP)</li><li>Иммунофиксация сыворотки и мочи (IFE)</li></ul>'
+                  '<p>Моноклональные гаммапатии: это группа состояний, в которую входят множественная миелома, макроглобулинемия Вальденстрема, AL-амилоидоз и моноклональная гаммапатия неопределённого значения (MGUS). MGUS лишь одно из этих состояний. Результат врач оценивает вместе с другими клиническими и лабораторными данными.</p>'
+                  '<h3>2. Олигоклональные полосы в ликворе</h3>'
+                  '<p><b>Олигоклональные полосы</b> в ликворе и сыворотке крови сравниваются параллельно методом изоэлектрического фокусирования. При подозрении на некоторые неврологические состояния, например рассеянный склероз, этот анализ помогает в диагностике. Только по нему диагноз не ставится: невролог оценивает его вместе с симптомами и данными МРТ.</p>'
+                  '<h2>Что даёт выполнение анализов на месте</h2>'
+                  '<ul><li><b>Образец не отправляется за рубеж:</b> меньше задержек из-за долгой транспортировки и меньше риск для качества образца.</li>'
+                  '<li><b>Проще связь для врачей:</b> неврологи, гематологи и онкологи могут напрямую задать вопросы по результату лаборатории.</li></ul>'
                   '<h2>Как пройти обследование?</h2>'
-                  '<p>Сдать назначенные врачом анализы на электрофорез белков, иммунофиксацию и олигоклональные полосы можно во всех филиалах Лабораторий İnci.</p>',
+                  '<p>Эти анализы выполняются по направлению врача. Для олигоклональных полос образец ликвора берёт врач, одновременно нужен и образец крови. Заранее уточните по горячей линии, в каком филиале принимают образец, как подготовиться и сколько времени займёт результат.</p>',
         },
     },
     {
@@ -146,28 +134,28 @@ POSTS = [
         'cat': 2, 'date': '2022-11-05 10:00:00', 'img': 'uploads/seed/news/usaq-anemiya.jpg',
         'title': {'az': 'Uşaq anemiya paneli', 'en': 'Children\'s anaemia panel', 'ru': 'Детская панель на анемию'},
         'excerpt': {
-            'az': 'Anemiya paneli ilə dəmir, B12 vitamini və fol turşusu çatışmazlığı kimi səbəblər bir müayinədə araşdırılır.',
-            'en': 'The anaemia panel looks at causes such as iron, vitamin B12 and folic acid deficiency in a single check.',
-            'ru': 'Панель на анемию за одно обследование выявляет такие причины, как дефицит железа, витамина B12 и фолиевой кислоты.',
+            'az': 'Anemiya yaşa uyğun hemoqlobin həddinə görə qiymətləndirilir; panel dəmir, B12 vitamini və fol turşusu çatışmazlığı kimi səbəbləri araşdırmağa kömək edir.',
+            'en': 'Anaemia is assessed against an age-specific haemoglobin threshold; the panel helps look for causes such as iron, vitamin B12 and folic acid deficiency.',
+            'ru': 'Анемию оценивают по возрастному порогу гемоглобина; панель помогает выявить такие причины, как дефицит железа, витамина B12 и фолиевой кислоты.',
         },
         'content': {
-            'az': '<p>Anemiya (qan azlığı) qanın tərkibində hemoqlobin və eritrositlərin azalması deməkdir. Bu, Azərbaycanda da uşaqlar arasında tez-tez rast gəlinən xəstəliklərdən biridir. Vaxtında aşkarlanıb müalicə olunmadıqda orqanizmdə ciddi problemlərə səbəb ola bilər. Diaqnoz kliniki və laborator göstəricilərə əsasən qoyulur.</p><p>Mərkəzi filialımızda təqdim olunan anemiya paneli ilə övladlarınızın sağlamlığının qeydinə qala bilərsiniz. Paneldə dəmir çatışmazlığı ilə yanaşı, B12 vitamini və ya fol turşusu çatışmazlığı kimi digər səbəblər də araşdırılır.</p><h3>Anemiya panelinə daxil olan testlər</h3><ul><li>Qanın ümumi analizi + retikulositlər</li><li>Dəmir</li><li>Ferritin</li><li>UIBC</li><li>TIBC</li><li>Vitamin B12</li><li>Fol turşusu</li><li>Periferik qandan preparat</li></ul>',
-            'en': '<p>Anaemia means a drop in haemoglobin and red blood cells. It is one of the most common conditions among children, including in Azerbaijan. If it is not detected and treated in time, it can cause serious problems. The diagnosis is based on clinical and laboratory findings.</p><p>With the anaemia panel at our Central branch you can keep an eye on your child\'s health. Besides iron deficiency, the panel looks at other causes such as vitamin B12 or folic acid deficiency.</p><h3>Tests in the anaemia panel</h3><ul><li>Complete blood count + reticulocytes</li><li>Iron</li><li>Ferritin</li><li>UIBC</li><li>TIBC</li><li>Vitamin B12</li><li>Folic acid</li><li>Peripheral blood smear</li></ul>',
-            'ru': '<p>Анемия означает снижение уровня гемоглобина и эритроцитов в крови. Это одно из самых частых заболеваний у детей, в том числе в Азербайджане. Если не выявить и не лечить её вовремя, она может привести к серьёзным проблемам. Диагноз ставится на основе клинических и лабораторных данных.</p><p>С помощью панели на анемию в нашем Центральном филиале вы можете позаботиться о здоровье своих детей. Помимо дефицита железа, панель выявляет и другие причины, например дефицит витамина B12 или фолиевой кислоты.</p><h3>Тесты, входящие в панель</h3><ul><li>Общий анализ крови + ретикулоциты</li><li>Железо</li><li>Ферритин</li><li>НЖСС</li><li>ОЖСС</li><li>Витамин B12</li><li>Фолиевая кислота</li><li>Мазок периферической крови</li></ul>',
+            'az': '<p>Anemiya (qan azlığı) qanda hemoqlobinin uşağın yaşı üçün müəyyən edilmiş həddən aşağı olmasıdır. Uşaqlarda normal hemoqlobin səviyyəsi yaşa görə dəyişir, ona görə nəticə yaşa uyğun hədd ilə müqayisə olunur. Eritrositlərin sayı da azala bilər, lakin anemiya yalnız bununla müəyyən edilmir. Anemiya uşaqlar arasında tez-tez rast gəlinir və vaxtında aşkarlanıb müalicə olunmadıqda ciddi problemlərə səbəb ola bilər. Diaqnozu həkim klinik və laborator göstəricilərə əsasən qoyur.</p><p>Anemiya paneli səbəbi araşdırmağa kömək edir: dəmir çatışmazlığı ilə yanaşı, B12 vitamini və ya fol turşusu çatışmazlığı kimi digər səbəblər də yoxlanılır. Hansı testlərin lazım olduğuna uşağın yaşına və vəziyyətinə görə həkim qərar verir.</p><h3>Paneldə olan testlər</h3><ul><li>Qanın ümumi analizi + retikulositlər</li><li>Dəmir</li><li>Ferritin</li><li>UIBC</li><li>TIBC</li><li>Vitamin B12</li><li>Fol turşusu</li><li>Periferik qandan preparat</li></ul><p>Bu məqalə 2022-ci ildə dərc olunub. Panelin hazırda təqdim olunub olunmadığını, tərkibini və hansı filialda verildiyini qaynar xətt vasitəsilə dəqiqləşdirin.</p>',
+            'en': '<p>Anaemia means that the blood haemoglobin level is below the threshold set for the child\'s age. Normal haemoglobin in children varies with age, so the result is compared with an age-specific threshold. The red blood cell count may also be low, but anaemia is not defined by that alone. Anaemia is common in children and, if not detected and treated in time, can cause serious problems. A doctor makes the diagnosis based on clinical and laboratory findings.</p><p>The anaemia panel helps find the cause: besides iron deficiency, it checks for other causes such as vitamin B12 or folic acid deficiency. The doctor decides which tests are needed based on the child\'s age and condition.</p><h3>Tests in the panel</h3><ul><li>Complete blood count + reticulocytes</li><li>Iron</li><li>Ferritin</li><li>UIBC</li><li>TIBC</li><li>Vitamin B12</li><li>Folic acid</li><li>Peripheral blood smear</li></ul><p>This article was published in 2022. Please check with our hotline whether the panel is currently offered, what it includes and which branch provides it.</p>',
+            'ru': '<p>Анемия означает, что уровень гемоглобина в крови ниже порога, установленного для возраста ребёнка. Норма гемоглобина у детей меняется с возрастом, поэтому результат сравнивают с возрастным порогом. Количество эритроцитов тоже может снижаться, но анемия определяется не только этим. Анемия часто встречается у детей и, если её не выявить и не лечить вовремя, может привести к серьёзным проблемам. Диагноз ставит врач на основе клинических и лабораторных данных.</p><p>Панель на анемию помогает выяснить причину: помимо дефицита железа проверяются и другие причины, например дефицит витамина B12 или фолиевой кислоты. Какие тесты нужны, решает врач с учётом возраста и состояния ребёнка.</p><h3>Тесты в панели</h3><ul><li>Общий анализ крови + ретикулоциты</li><li>Железо</li><li>Ферритин</li><li>НЖСС</li><li>ОЖСС</li><li>Витамин B12</li><li>Фолиевая кислота</li><li>Мазок периферической крови</li></ul><p>Статья опубликована в 2022 году. Актуальность панели, её состав и филиал, где её можно сдать, уточните по горячей линии.</p>',
         },
     },
     {
         'cat': 2, 'date': '2022-10-16 10:00:00', 'img': 'uploads/seed/news/saclarim-niye-tokulur.png',
         'title': {'az': '“Saçlarım niyə tökülür?”', 'en': '"Why is my hair falling out?"', 'ru': '«Почему выпадают волосы?»'},
         'excerpt': {
-            'az': 'Bu sualı tez-tez özünüzdən soruşursunuzsa, deməli müayinə olunmağın tam vaxtıdır.',
-            'en': 'If you often ask yourself this question, it is time to get checked.',
-            'ru': 'Если вы часто задаёте себе этот вопрос, значит, пора пройти обследование.',
+            'az': 'Saç tökülməsinin səbəbləri müxtəlifdir, ona görə hansı müayinənin lazım olduğu da səbəbə görə seçilir.',
+            'en': 'Hair loss has many causes, so the right tests depend on the cause.',
+            'ru': 'Причины выпадения волос разные, поэтому обследование подбирается в зависимости от причины.',
         },
         'content': {
-            'az': '<p>Siz də bu sualı tez-tez özünüzdən soruşursunuzsa, deməli müayinə olunmağın tam vaxtıdır.</p><p>Saç tökülməsi son dövrlər bir çox şəxsin üzləşdiyi sağlamlıq problemlərindən biridir. Əsas səbəblərə irsiyyət, immunoloji və endokrin xəstəliklər, stress, vitamin çatışmazlığı, baş dərisinin xəstəlikləri və qeyri-düzgün qidalanma daxildir.</p><p>Saçlarınızın sürətlə töküldüyünü görürsünüzsə və səbəbini bilmirsinizsə, həkim-trixoloqa müraciət etməyiniz tövsiyə olunur. Saçların vəziyyəti orqanizmin daxili vəziyyətini əks etdirdiyindən səbəbləri mütləq araşdırılmalıdır.</p><p>Həkim tərəfindən təyin edilən analizləri İnci Laboratoriyalarının bütün filiallarında rahatlıqla verə bilərsiniz.</p>',
-            'en': '<p>If you often ask yourself this question, it is time to get checked.</p><p>Hair loss has become a common health problem. The main causes include heredity, immune and endocrine disorders, stress, vitamin deficiency, scalp conditions and poor nutrition.</p><p>If your hair is falling out quickly and you do not know why, we recommend seeing a trichologist. Hair reflects the body\'s overall condition, so the cause should always be investigated.</p><p>You can give the tests your doctor prescribes at any İnci Laboratories branch.</p>',
-            'ru': '<p>Если вы часто задаёте себе этот вопрос, значит, пора пройти обследование.</p><p>Выпадение волос стало распространённой проблемой. Основные причины: наследственность, иммунные и эндокринные заболевания, стресс, дефицит витаминов, болезни кожи головы и неправильное питание.</p><p>Если волосы быстро выпадают и вы не знаете почему, рекомендуем обратиться к врачу-трихологу. Состояние волос отражает состояние организма, поэтому причину нужно обязательно выяснить.</p><p>Назначенные врачом анализы можно сдать во всех филиалах Лабораторий İnci.</p>',
+            'az': '<p>Saç tökülməsi çox insanın üzləşdiyi problemdir. Səbəbləri arasında irsiyyət, immun və endokrin xəstəliklər, stress, vitamin və mineral çatışmazlığı, baş dərisinin xəstəlikləri və qeyri-düzgün qidalanma var.</p><p>Səbəblər müxtəlif olduğundan bütün hallarda eyni analizlər lazım deyil. Saçınız sürətlə tökülürsə və səbəbini bilmirsinizsə, əvvəlcə dermatoloq və ya trixoloqa müraciət edin. Həkim şikayətləri və müayinəni nəzərə alaraq ehtimal olunan səbəbi müəyyən edir və yalnız ona uyğun analizləri təyin edir.</p><p>Həkimin təyin etdiyi analizlərin hazırlıq qaydasını və hansı filialda qəbul olunduğunu analiz axtarışında və ya qaynar xətt vasitəsilə öyrənə bilərsiniz.</p>',
+            'en': '<p>Hair loss is a problem many people face. Its causes include heredity, immune and endocrine disorders, stress, vitamin and mineral deficiency, scalp conditions and poor nutrition.</p><p>Because the causes differ, the same tests are not needed in every case. If your hair is falling out quickly and you do not know why, see a dermatologist or trichologist first. The doctor considers your symptoms and examination, identifies the likely cause and orders only the tests that fit it.</p><p>You can find preparation rules and which branch accepts the tests your doctor orders in our test search or through our hotline.</p>',
+            'ru': '<p>Выпадение волос: проблема, с которой сталкиваются многие. Среди причин наследственность, иммунные и эндокринные заболевания, стресс, дефицит витаминов и минералов, болезни кожи головы и неправильное питание.</p><p>Поскольку причины разные, одни и те же анализы нужны не во всех случаях. Если волосы быстро выпадают и вы не знаете почему, сначала обратитесь к дерматологу или трихологу. Врач с учётом жалоб и осмотра определит вероятную причину и назначит только подходящие анализы.</p><p>Правила подготовки и филиал, где принимают назначенные врачом анализы, можно узнать в поиске анализов или по горячей линии.</p>',
         },
     },
 ]

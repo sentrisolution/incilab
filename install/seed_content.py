@@ -405,22 +405,22 @@ INDIVIDUAL = {
     'title': {'az': 'Pasiyentlər üçün', 'en': 'For patients', 'ru': 'Для пациентов'},
     'slug': {'az': 'pasiyentler-ucun', 'en': 'for-patients', 'ru': 'dlya-patsientov'},
     'excerpt': {
-        'az': 'Analiz seçimində məsləhət, evdə nümunə alma və onlayn nəticə.',
-        'en': 'Help choosing a test, home sampling and online results.',
-        'ru': 'Помощь в выборе анализа, забор на дому и результаты онлайн.',
+        'az': 'Analiz üzrə məlumat, evdə nümunə alma və onlayn nəticə.',
+        'en': 'Test information, home sampling and online results.',
+        'ru': 'Информация об анализах, забор на дому и результаты онлайн.',
     },
     'content': {
-        'az': '<h2>Test məsləhət xidməti</h2><p>Hansı analizi verməli olduğunuzu bilmirsiniz? Həkiminizin göndərişi ilə və ya qaynar xətt vasitəsilə mütəxəssislərimiz düzgün testi və hazırlıq qaydasını tapmağa kömək edir. Analizi <a href="{BASE}{TESTS}">analiz axtarışında</a> da tapa bilərsiniz.</p>'
+        'az': '<h2>Analiz üzrə məlumat</h2><p>Mütəxəssislərimiz həkiminizin göndərişindəki analizi kataloqda tapmağa kömək edir və onun hazırlıq qaydası, nümunə növü, qəbul edən filial və nəticə müddəti barədə məlumat verir. Hansı analizin lazım olduğuna və nəticənin nə demək olduğuna isə həkiminiz qərar verir: biz analiz seçmirik və diaqnoz qoymuruq. Analizi <a href="{BASE}{TESTS}">analiz axtarışında</a> da tapa bilərsiniz.</p>'
               '<h2>Evdə nümunə alma</h2><p>Laboratoriyaya gəlməyə imkanınız yoxdursa, nümunəni ünvanınızda götürürük. <a href="{BASE}{HOME}">Ətraflı və müraciət</a></p>'
-              '<h2>Karqo ilə nümunə göndərmə</h2><p>Bakıdan kənarda olsanız belə, nümunənizi karqo ilə göndərib nəticəni onlayn ala bilərsiniz. Qablaşdırma və göndərmə qaydasını əvvəlcədən qaynar xətt vasitəsilə dəqiqləşdirin.</p>'
+              '<h2>Bakıdan kənardasınız?</h2><p>Nümunəni özünüz göndərməyin. Əvvəlcə <a href="{BASE}{CONTACT}">laboratoriya ilə əlaqə saxlayın</a>: hansı nümunənin qəbul edildiyini, onun necə götürülüb saxlanmalı olduğunu və hansı daşınma üsulunun mümkün olduğunu laboratoriya dəqiqləşdirəcək.</p>'
               '<h2>Onlayn nəticə</h2><p>Nəticəniz hazır olduqda onu saytın yuxarısındakı "Onlayn nəticə" bölməsindən, nümunə verərkən sizə təqdim olunan məlumatlarla yoxlaya bilərsiniz.</p>',
-        'en': '<h2>Test advice</h2><p>Not sure which test you need? With your doctor\'s referral or through our hotline, our specialists help you find the right test and preparation. You can also find a test in our <a href="{BASE}{TESTS}">test search</a>.</p>'
+        'en': '<h2>Test information</h2><p>Our specialists help you find the test on your doctor\'s referral in our catalogue and tell you about its preparation, sample type, which branch accepts it and how long the result takes. Which test you need and what the result means is for your doctor to decide: we do not choose tests or make diagnoses. You can also find a test in our <a href="{BASE}{TESTS}">test search</a>.</p>'
               '<h2>Home sampling</h2><p>If you cannot come to the laboratory, we collect the sample at your address. <a href="{BASE}{HOME}">Details and booking</a></p>'
-              '<h2>Sending samples by courier</h2><p>Even if you are outside Baku, you can send your sample by courier and get the result online. Check packing and shipping rules with our hotline in advance.</p>'
+              '<h2>Outside Baku?</h2><p>Please do not send a sample on your own. First <a href="{BASE}{CONTACT}">contact the laboratory</a>: we will confirm which samples are accepted, how they must be collected and stored, and which transport option is available.</p>'
               '<h2>Online results</h2><p>When your result is ready, check it under "Online results" at the top of the site with the details you received when giving the sample.</p>',
-        'ru': '<h2>Консультация по анализам</h2><p>Не знаете, какой анализ сдать? По направлению врача или по горячей линии наши специалисты помогут подобрать тест и правила подготовки. Анализ можно найти и в <a href="{BASE}{TESTS}">поиске анализов</a>.</p>'
+        'ru': '<h2>Информация об анализах</h2><p>Наши специалисты помогут найти в каталоге анализ из направления врача и расскажут о подготовке, типе образца, филиале, где его принимают, и сроке выполнения. Какой анализ нужен и что означает результат, решает ваш врач: мы не подбираем анализы и не ставим диагноз. Анализ можно найти и в <a href="{BASE}{TESTS}">поиске анализов</a>.</p>'
               '<h2>Забор на дому</h2><p>Если вы не можете приехать в лабораторию, мы возьмём образец по вашему адресу. <a href="{BASE}{HOME}">Подробнее и заявка</a></p>'
-              '<h2>Отправка образца курьером</h2><p>Даже если вы находитесь за пределами Баку, можно отправить образец курьером и получить результат онлайн. Правила упаковки и отправки уточните заранее по горячей линии.</p>'
+              '<h2>Вы за пределами Баку?</h2><p>Не отправляйте образец самостоятельно. Сначала <a href="{BASE}{CONTACT}">свяжитесь с лабораторией</a>: мы уточним, какие образцы принимаются, как их нужно взять и хранить и какой способ доставки возможен.</p>'
               '<h2>Результаты онлайн</h2><p>Когда результат готов, проверьте его в разделе «Результаты онлайн» вверху сайта по данным, полученным при сдаче образца.</p>',
     },
 }

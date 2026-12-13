@@ -134,7 +134,8 @@ def page_from(pid, d, template, img, sort):
     content = {}
     for l in ('az', 'en', 'ru'):
         content[l] = (d['content'][l].replace('{BASE}', '{{BASE}}').replace('{TESTS}', LP[l] + '/' + SEG[l]['tests'])
-                      .replace('{HOME}', LP[l] + '/' + C.HOME_SAMPLING['slug'][l]))
+                      .replace('{HOME}', LP[l] + '/' + C.HOME_SAMPLING['slug'][l])
+                      .replace('{CONTACT}', LP[l] + '/' + SEG[l]['contact']))
     i18n(row, 'content', content)
     add('pages', row)
 

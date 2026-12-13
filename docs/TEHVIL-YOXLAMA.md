@@ -34,6 +34,15 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 13 | Xəbərlər / Məlumatlar filtri, "0 baxış" silindi, konfrans keçmiş zamanda | /xeberler | Orta | Sentri | Hazır | Filtr URL ilə işləyir |
 | 13 | Elmi məqalələrdə tibbi redaktor, mənbələr, yoxlama tarixi | Xəbər redaktoru | Orta | Tibbi redaktor | Təsdiq | Sahələr var, doldurulmalıdır |
 | 13 | Qalereya: albom filtri, URL, alternativ mətn, kontekst | /qalereya | Orta | Sentri | Hazır | Barkodlu foto deaktiv edilib |
+| 16 | HYDRASYS 2 SCAN: "maksimum dəqiqlik", "qızıl standart", "bütün filiallarda" çıxarıldı; "Çoxsaylı mieloma"; MGUS qrupun bir növü kimi | /xeberler | Yüksək | Sentri | Hazır | 3 dildə dəyişib, oxuma vaxtı 2 dəq |
+| 16 | HYDRASYS: oliqoklonal zolaqların göstərişləri, nümunənin qəbul olunduğu filial, nəticə müddəti | /xeberler | Yüksək | Laboratoriya | Təsdiq | Mətndə "qaynar xətt vasitəsilə dəqiqləşdirin" yazılıb; məlumat verilsə əlavə ediləcək |
+| 16 | Oxuma vaxtı mətnə uyğun (dəqiqədə 150 söz, yuxarı yuvarlaqlaşdırılır) | Bütün məqalələr | Aşağı | Sentri | Hazır | |
+| 16 | Uşaq anemiyası: tərif yaşa uyğun hemoqlobin həddinə görə | /xeberler | Yüksək | Sentri | Hazır | 3 dildə dəyişib |
+| 16 | Uşaq anemiya panelinin hazırda aktiv olması və tərkibi | /xeberler | Orta | Laboratoriya | Təsdiq | Mətndə 2022 tarixi və "qaynar xətt vasitəsilə dəqiqləşdirin" qeydi var |
+| 16 | Saç tökülməsi: avtomatik analiz çağırışı əvəzinə müayinə səbəbə görə seçilir | /xeberler | Orta | Sentri | Hazır | |
+| 16 | Pasiyentlər üçün: karqo çağırışı götürüldü, əvvəlcə laboratoriya ilə əlaqə | /pasiyentler-ucun | Yüksək | Sentri | Hazır | Əlaqə səhifəsinə keçid |
+| 16 | Qəbul edilən nümunələr və təsdiqlənmiş logistika xidməti | /pasiyentler-ucun | Yüksək | Laboratoriya | Təsdiq | Məlum olanda mətnə əlavə ediləcək |
+| 16 | "Düzgün testi seçməyə kömək edirik" əvəzinə "Analiz üzrə məlumat": hazırlıq, nümunə, filial, müddət; seçim və şərh həkimdədir | /pasiyentler-ucun | Yüksək | Sentri | Hazır | |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
