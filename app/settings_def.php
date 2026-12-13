@@ -14,6 +14,7 @@ return [
             ['name' => 'logo', 'label' => 'Loqo', 'type' => 'image'],
             ['name' => 'logo_light', 'label' => 'Loqo (tünd fon üçün, istəyə bağlı)', 'type' => 'image'],
             ['name' => 'favicon', 'label' => 'Favicon (kvadrat PNG)', 'type' => 'image'],
+            ['name' => 'values_approved', 'label' => 'Dəyərlər təsdiqlənib (Missiya səhifəsində "Dəyərlərimiz" bölməsini göstər)', 'type' => 'bool'],
         ],
     ],
     'contact' => [

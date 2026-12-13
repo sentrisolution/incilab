@@ -798,3 +798,6 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 .hero__text p a, .sec-head__text a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .hero__text p a:hover { color: #fff; text-decoration-thickness: 2px; }
 .sec-head__text a:hover { color: var(--brand); }
+.values-box { margin-top: 32px; padding: 24px 28px; border: 1px solid var(--line, #e5e7eb); border-radius: 12px; background: #fafbfc; }
+.values-box h2 { margin-top: 0; }
+.values-box .values { margin-bottom: 0; }

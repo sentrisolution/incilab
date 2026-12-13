@@ -95,6 +95,8 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 25 | Evdə nümunə: konkret xidmət ərazisi, gəliş saatları, tarif | /evde-numune | Yüksək | Rəhbərlik | Təsdiq | Hazırda "müraciət zamanı operator dəqiqləşdirir" |
 | 25 | Suallar: nəticə gecikəndə, başqa filial, uşaqlar, ödəniş, şikayət; hər cavabda aidiyyəti səhifəyə keçid; təsdiqlənməmiş iddialar (aclıq saatı, "həmin gün hazır", "istənilən filialda") çıxarıldı | /suallar | Yüksək | Sentri | Hazır | Admin: [netice-portali] qısa kodu |
 | 25 | Ödəniş üsulları, uşaqlardan nümunə alınan filial, şikayətə cavab müddəti | /suallar | Orta | Rəhbərlik | Təsdiq | Təsdiqlənsə cavablara yazılacaq |
+| 26 | Missiya (bugünkü fəaliyyət) və baxış (gələcəkdə seçilən istinad laboratoriyası) məzmuna görə yerindədir | /baxisimiz-ve-missiyamiz | Orta | Sentri | Hazır | |
+| 26 | Dəyərlər (qayğı, dəqiqlik, təhlükəsizlik, cavabdehlik) bir qısa bölmədə, təsdiqə qədər gizli | /baxisimiz-ve-missiyamiz | Orta | Rəhbərlik | Təsdiq | Admin: Parametrlər, Ümumi, "Dəyərlər təsdiqlənib"; "Dəqiqlik" izahında daxili və xarici keyfiyyət nəzarəti iddiası da təsdiqlənsin |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |

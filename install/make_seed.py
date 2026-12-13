@@ -133,7 +133,7 @@ row = {'id': P_VISION, 'template': 'about', 'sort': 2, 'status': 1}
 with_slug(row, 'title', T('Missiyamız və baxışımız', 'Our mission and vision', 'Наша миссия и видение'))
 row['slug_az'], row['slug_en'], row['slug_ru'] = 'baxisimiz-ve-missiyamiz', 'our-vision-and-mission', 'nashe-videnie-i-missiya'
 vals = {l: '<ul class="values">' + ''.join(f'<li><strong>{t[l]}</strong>: {d[l]}</li>' for t, d in C.VALUES['items']) + '</ul>' for l in ('az', 'en', 'ru')}
-i18n(row, 'content', {l: f'<h2>{h["Missiyamız"][l]}</h2><p>{mission[l]}</p><h2>{h["Baxışımız"][l]}</h2><p>{vision[l]}</p><h2>{C.VALUES["title"][l]}</h2>{vals[l]}' for l in ('az', 'en', 'ru')})
+i18n(row, 'content', {l: f'<h2>{h["Missiyamız"][l]}</h2><p>{mission[l]}</p><h2>{h["Baxışımız"][l]}</h2><p>{vision[l]}</p>[deyerler]<h2>{C.VALUES["title"][l]}</h2>{vals[l]}[/deyerler]' for l in ('az', 'en', 'ru')})
 add('pages', row)
 
 
@@ -432,7 +432,7 @@ def s18(k, v):
 s18('site_name', T('İnci Laboratoriyaları'))
 s18('tagline', T('Sağlamlığınız üçün daim xidmətinizdəyik.'))
 S.update({
-    'logo': 'assets/img/logo.png', 'logo_light': '', 'favicon': 'assets/img/favicon.png',
+    'logo': 'assets/img/logo.png', 'logo_light': '', 'favicon': 'assets/img/favicon.png', 'values_approved': '0',
     'hotline': '*1113', 'phone': '(012) 464 89 20', 'phone2': '', 'whatsapp': '994512294980', 'email': 'info@incilab.az',
     'contact_recipient': 'info@incilab.az',
     'results_url': 'https://neticeler.origo.az', 'results_org_url': 'https://his.origo.az', 'booking_url': '',

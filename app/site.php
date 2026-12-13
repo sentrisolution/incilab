@@ -199,6 +199,9 @@ function faq_answer(array $f): string
 /** Səhifə mətnindəki [tarixce] və [standartlar] yerinə ayrıca bölmələrdən idarə olunan bloklar qoyulur. */
 function page_blocks(string $html): string
 {
+    // [deyerler]...[/deyerler]: rəhbərlik təsdiqləyənə qədər gizli
+    $html = preg_replace_callback('#(?:<p>)?\[deyerler\](?:</p>)?(.*?)(?:<p>)?\[/deyerler\](?:</p>)?#su',
+        fn($m) => setting('values_approved') ? '<section class="values-box">' . $m[1] . '</section>' : '', $html);
     if (strpos($html, '[tarixce]') !== false) {
         $rows = active_rows('history', '', [], 'sort ASC, year ASC, id ASC');
         $b = '';

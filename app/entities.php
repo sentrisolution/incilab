@@ -63,7 +63,7 @@ return [
             ['name' => 'slug', 'label' => 'URL (slug)', 'type' => 'slug', 'i18n' => true, 'from' => 'title'],
             ['name' => 'excerpt', 'label' => 'Qısa təsvir', 'type' => 'textarea', 'i18n' => true],
             ['name' => 'content', 'label' => 'Məzmun', 'type' => 'html', 'i18n' => true,
-             'hint' => 'Tarixçə və standartlar ayrıca bölmədən idarə olunur: mətndə [tarixce] və [standartlar] yazdığınız yerdə göstərilir.'],
+             'hint' => 'Tarixçə və standartlar ayrıca bölmədən idarə olunur: mətndə [tarixce] və [standartlar] yazdığınız yerdə göstərilir. [deyerler]...[/deyerler] arasındakı mətn yalnız Parametrlər, Ümumi bölməsində "Dəyərlər təsdiqlənib" yanılı olanda görünür.'],
             ['name' => 'image', 'label' => 'Şəkil', 'type' => 'image'],
             ['name' => 'attachment', 'label' => 'Fayl (PDF və s.)', 'type' => 'file'],
             ['name' => 'template', 'label' => 'Şablon', 'type' => 'select', 'options' => ['default' => 'Standart', 'about' => 'Haqqımızda (üstünlüklər və statistika ilə)', 'home_sampling' => 'Evdə nümunə (müraciət forması ilə)', 'doctors' => 'Həkimlər və laboratoriyalar üçün (kataloq və portal ilə)', 'companies' => 'Şirkətlər üçün (korporativ müraciət forması ilə)']],
