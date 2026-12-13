@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 19:05:55",
+ "generated": "2026-12-13 19:13:40",
  "source": "incilab (statik sayt) + incilab.az",
  "tables": {
   "history": [
@@ -14,8 +14,8 @@
     "note_en": "",
     "note_ru": "",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "year": "2018",
@@ -28,8 +28,8 @@
     "note_en": "",
     "note_ru": "",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "year": "2019",
@@ -42,8 +42,8 @@
     "note_en": "",
     "note_ru": "",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "year": "2020",
@@ -56,8 +56,8 @@
     "note_en": "",
     "note_ru": "",
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "standards": [
@@ -70,8 +70,8 @@
     "text_en": "Alignment with accreditation requirements for medical laboratories",
     "text_ru": "Соответствие требованиям аккредитации медицинских лабораторий",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "name": "EUCAST",
@@ -82,8 +82,8 @@
     "text_en": "European standards for antimicrobial susceptibility testing",
     "text_ru": "Европейские стандарты тестов на антимикробную чувствительность",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "name": "CLSI",
@@ -94,8 +94,8 @@
     "text_en": "Clinical and Laboratory Standards Institute",
     "text_ru": "Институт клинических и лабораторных стандартов",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "pages": [
@@ -117,8 +117,8 @@
     "content_az": "<p>İnci Laboratoriyaları klinik laborator diaqnostikanın bütün sahələrində, biokimya, mikrobiologiya, immunologiya və molekulyar genetika üzrə xidmət göstərir. Laboratoriyamızda tam avtomatlaşdırılmış biokimyəvi, mikrobioloji, immunoloji və genetik analizatorlardan istifadə olunur.</p><p>Xidmətlərimizdə müstəqil qurumların keyfiyyət standartları əsas götürülür. Onların siyahısı aşağıda verilib.</p><h2>Tariximiz</h2><p>[tarixce]</p><h2>Etibar edilən standartlar</h2><p>[standartlar]</p>",
     "content_en": "<p>İnci Laboratories provides services in every field of clinical laboratory diagnostics: biochemistry, microbiology, immunology and molecular genetics. Our laboratory uses fully automated biochemical, microbiological, immunological and genetic analysers.</p><p>Our work follows quality standards set by independent bodies, listed below.</p><h2>Our history</h2><p>[tarixce]</p><h2>Standards you can trust</h2><p>[standartlar]</p>",
     "content_ru": "<p>Лаборатории İnci оказывают услуги во всех областях клинической лабораторной диагностики: биохимии, микробиологии, иммунологии и молекулярной генетике. В нашей лаборатории используются полностью автоматизированные биохимические, микробиологические, иммунологические и генетические анализаторы.</p><p>В работе мы опираемся на стандарты качества независимых организаций; их список приведён ниже.</p><h2>Наша история</h2><p>[tarixce]</p><h2>Стандарты, которым доверяют</h2><p>[standartlar]</p>",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 2,
@@ -134,8 +134,8 @@
     "content_az": "<h2>Missiyamız</h2><p>Qabaqcıl klinik laboratoriya xidmətləri göstərərək tərəfdaş səhiyyə müəssisələrində xəstə baxımı və təhlükəsizliyində mükəmməlliyi təmin etməyə töhfə vermək və pasiyentlərin etimadını qazanmaq.</p><h2>Baxışımız</h2><p>Yüksək keyfiyyətli və etibarlı laboratoriya xidmətləri əsasında Azərbaycanda və regionda ən çox seçilən istinad klinik laboratoriyası olmaq.</p>[deyerler]<h2>Dəyərlərimiz</h2><ul class=\"values\"><li><strong>Qayğı</strong>: Hər pasiyentə və hər nümunəyə eyni diqqətlə yanaşırıq.</li><li><strong>Dəqiqlik</strong>: Nəticələrin etibarlılığını daxili və xarici keyfiyyət nəzarəti ilə qoruyuruq.</li><li><strong>Təhlükəsizlik</strong>: Pasiyent, əməkdaş və məlumat təhlükəsizliyini prioritet sayırıq.</li><li><strong>Cavabdehlik</strong>: Gördüyümüz işə və verdiyimiz nəticəyə görə məsuliyyət daşıyırıq.</li></ul>[/deyerler]",
     "content_en": "<h2>Our mission</h2><p>To help partner healthcare providers achieve excellence in patient care and safety through advanced clinical laboratory services, and to earn the trust of patients.</p><h2>Our vision</h2><p>To become the most trusted reference clinical laboratory in Azerbaijan and the region through high-quality, reliable services.</p>[deyerler]<h2>Our values</h2><ul class=\"values\"><li><strong>Care</strong>: We treat every patient and every sample with the same attention.</li><li><strong>Accuracy</strong>: We protect the reliability of results with internal and external quality control.</li><li><strong>Safety</strong>: We put the safety of patients, staff and data first.</li><li><strong>Accountability</strong>: We take responsibility for our work and the results we issue.</li></ul>[/deyerler]",
     "content_ru": "<h2>Наша миссия</h2><p>Предоставляя передовые клинические лабораторные услуги, способствовать высокому качеству ухода и безопасности пациентов в партнёрских медицинских учреждениях и завоёвывать доверие пациентов.</p><h2>Наше видение</h2><p>Стать самой востребованной референс-лабораторией в Азербайджане и регионе благодаря качественным и надёжным услугам.</p>[deyerler]<h2>Наши ценности</h2><ul class=\"values\"><li><strong>Забота</strong>: Мы одинаково внимательно относимся к каждому пациенту и каждому образцу.</li><li><strong>Точность</strong>: Мы обеспечиваем надёжность результатов внутренним и внешним контролем качества.</li><li><strong>Безопасность</strong>: Безопасность пациентов, сотрудников и данных для нас приоритет.</li><li><strong>Ответственность</strong>: Мы несём ответственность за свою работу и выдаваемые результаты.</li></ul>[/deyerler]",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 3,
@@ -155,8 +155,8 @@
     "content_az": "<h2>Analiz üzrə məlumat</h2><p>Mütəxəssislərimiz həkiminizin göndərişindəki analizi kataloqda tapmağa kömək edir və onun hazırlıq qaydası, nümunə növü, qəbul edən filial və nəticə müddəti barədə məlumat verir. Hansı analizin lazım olduğuna və nəticənin nə demək olduğuna isə həkiminiz qərar verir: biz analiz seçmirik və diaqnoz qoymuruq. Analizi <a href=\"{{BASE}}/analizler\">analiz axtarışında</a> da tapa bilərsiniz.</p><h2>Evdə nümunə alma</h2><p>Laboratoriyaya gəlməyə imkanınız yoxdursa, nümunəni ünvanınızda götürürük. <a href=\"{{BASE}}/evde-numune\">Ətraflı və müraciət</a></p><h2>Bakıdan kənardasınız?</h2><p>Nümunəni özünüz göndərməyin. Əvvəlcə <a href=\"{{BASE}}/elaqe\">laboratoriya ilə əlaqə saxlayın</a>: hansı nümunənin qəbul edildiyini, onun necə götürülüb saxlanmalı olduğunu və hansı daşınma üsulunun mümkün olduğunu laboratoriya dəqiqləşdirəcək.</p><h2>Onlayn nəticə</h2><p>Nəticəniz hazır olduqda onu saytın yuxarısındakı \"Onlayn nəticə\" bölməsindən, nümunə verərkən sizə təqdim olunan məlumatlarla yoxlaya bilərsiniz.</p>",
     "content_en": "<h2>Test information</h2><p>Our specialists help you find the test on your doctor's referral in our catalogue and tell you about its preparation, sample type, which branch accepts it and how long the result takes. Which test you need and what the result means is for your doctor to decide: we do not choose tests or make diagnoses. You can also find a test in our <a href=\"{{BASE}}/en/tests\">test search</a>.</p><h2>Home sampling</h2><p>If you cannot come to the laboratory, we collect the sample at your address. <a href=\"{{BASE}}/en/home-sampling\">Details and booking</a></p><h2>Outside Baku?</h2><p>Please do not send a sample on your own. First <a href=\"{{BASE}}/en/contact\">contact the laboratory</a>: we will confirm which samples are accepted, how they must be collected and stored, and which transport option is available.</p><h2>Online results</h2><p>When your result is ready, check it under \"Online results\" at the top of the site with the details you received when giving the sample.</p>",
     "content_ru": "<h2>Информация об анализах</h2><p>Наши специалисты помогут найти в каталоге анализ из направления врача и расскажут о подготовке, типе образца, филиале, где его принимают, и сроке выполнения. Какой анализ нужен и что означает результат, решает ваш врач: мы не подбираем анализы и не ставим диагноз. Анализ можно найти и в <a href=\"{{BASE}}/ru/analizy\">поиске анализов</a>.</p><h2>Забор на дому</h2><p>Если вы не можете приехать в лабораторию, мы возьмём образец по вашему адресу. <a href=\"{{BASE}}/ru/zabor-na-domu\">Подробнее и заявка</a></p><h2>Вы за пределами Баку?</h2><p>Не отправляйте образец самостоятельно. Сначала <a href=\"{{BASE}}/ru/kontakty\">свяжитесь с лабораторией</a>: мы уточним, какие образцы принимаются, как их нужно взять и хранить и какой способ доставки возможен.</p><h2>Результаты онлайн</h2><p>Когда результат готов, проверьте его в разделе «Результаты онлайн» вверху сайта по данным, полученным при сдаче образца.</p>",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 4,
@@ -176,8 +176,8 @@
     "content_az": "<p>Şirkət və təşkilatlarla müqavilə əsasında işçilərin laborator müayinələrini təşkil edirik.</p><h2>Müqaviləli xidmətlər</h2><ul><li>İşə qəbul və dövri işçi müayinələri</li><li>Peşə xəstəliklərinin laborator skrininqi</li><li>Müayinələrin iş yerində və ya filiallarda təşkili</li></ul><h2>Korporativ əlaqə</h2><p>Təklif almaq üçün aşağıdakı formanı doldurun: şirkətin adı, işçi sayı və maraqlandığınız müayinələri qeyd edin. Korporativ menecerimiz sizinlə əlaqə saxlayacaq.</p>",
     "content_en": "<p>We organise laboratory testing for employees under contract with companies and organisations.</p><h2>Contract services</h2><ul><li>Pre-employment and periodic employee testing</li><li>Laboratory screening for occupational diseases</li><li>Testing at your workplace or at our branches</li></ul><h2>Corporate contact</h2><p>To get an offer, fill in the form below with your company name, number of employees and the tests you are interested in. Our corporate manager will contact you.</p>",
     "content_ru": "<p>Мы организуем лабораторные обследования сотрудников по договору с компаниями и организациями.</p><h2>Услуги по договору</h2><ul><li>Обследования при приёме на работу и периодические</li><li>Лабораторный скрининг профессиональных заболеваний</li><li>Проведение обследований на рабочем месте или в филиалах</li></ul><h2>Корпоративный контакт</h2><p>Чтобы получить предложение, заполните форму ниже: укажите название компании, число сотрудников и интересующие исследования. Наш корпоративный менеджер свяжется с вами.</p>",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 5,
@@ -197,8 +197,8 @@
     "content_az": "<p>Mütəxəssisimiz razılaşdırılmış vaxtda ünvanınıza gəlir, nümunəni götürür və laboratoriyaya çatdırır. Nəticəni onlayn və ya filialda əldə edə bilərsiniz.</p><h2>Necə işləyir?</h2><ol><li>Aşağıdakı formanı doldurun və ya qaynar xəttə zəng edin.</li><li>Operator analizləri, ünvanı, vaxtı və hazırlıq qaydalarını sizinlə dəqiqləşdirir.</li><li>Mütəxəssis razılaşdırılmış vaxtda gəlib nümunəni götürür.</li><li>Nəticə hazır olduqda onu onlayn yoxlayırsınız.</li></ol><h2>Xidmət ərazisi və saatlar</h2><p>Xidmət göstərilən ərazi və gəliş saatları filialların iş qrafikinə uyğun olaraq müraciət zamanı operator tərəfindən dəqiqləşdirilir.</p><h2>Əvvəlcədən müraciət</h2><p>Gəliş vaxtını planlaşdırmaq üçün müraciəti əvvəlcədən edin. Aclıq tələb edən analizlər üçün səhər saatları seçilir.</p><h2>Tarif</h2><p>Evdə nümunə alma xidmətinin tarifi ünvana və analizlərin sayına görə müraciət zamanı bildirilir.</p><h2>Xidmətin mümkün olmadığı hallar</h2><ul><li>Bəzi analizlər üçün nümunə yalnız laboratoriyada götürülə bilər; bu halda operator sizə xəbər verəcək.</li><li>Təcili tibbi yardım tələb edən vəziyyətlərdə evdə nümunə alma xidməti əvəzinə 103 nömrəsinə zəng edin.</li></ul>",
     "content_en": "<p>Our specialist comes to your address at the agreed time, takes the sample and brings it to the laboratory. You can get your result online or at a branch.</p><h2>How it works</h2><ol><li>Fill in the form below or call our hotline.</li><li>Our operator confirms the tests, address, time and preparation with you.</li><li>The specialist arrives at the agreed time and takes the sample.</li><li>You check your result online when it is ready.</li></ol><h2>Area and hours</h2><p>The service area and visiting hours are confirmed by the operator when you apply, in line with our branches' working hours.</p><h2>Book in advance</h2><p>Please apply in advance so we can plan the visit. Morning slots are used for tests that require fasting.</p><h2>Price</h2><p>The price of home sampling depends on the address and the number of tests and is given when you apply.</p><h2>When the service is not available</h2><ul><li>For some tests the sample can only be taken at the laboratory; the operator will tell you if this applies.</li><li>In an emergency, call 103 instead of booking home sampling.</li></ul>",
     "content_ru": "<p>Наш специалист приезжает по вашему адресу в согласованное время, берёт образец и доставляет его в лабораторию. Результат можно получить онлайн или в филиале.</p><h2>Как это работает</h2><ol><li>Заполните форму ниже или позвоните на горячую линию.</li><li>Оператор уточнит анализы, адрес, время и правила подготовки.</li><li>Специалист приезжает в согласованное время и берёт образец.</li><li>Когда результат готов, вы проверяете его онлайн.</li></ol><h2>Зона обслуживания и часы</h2><p>Зону обслуживания и часы выезда оператор уточняет при обращении в соответствии с графиком работы филиалов.</p><h2>Предварительная запись</h2><p>Оформите заявку заранее, чтобы мы могли запланировать выезд. Для анализов натощак выбираются утренние часы.</p><h2>Стоимость</h2><p>Стоимость выезда зависит от адреса и количества анализов и сообщается при обращении.</p><h2>Когда услуга недоступна</h2><ul><li>Для некоторых анализов образец можно взять только в лаборатории; оператор предупредит вас об этом.</li><li>В экстренной ситуации звоните 103, а не оформляйте выезд.</li></ul>",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 6,
@@ -218,8 +218,8 @@
     "content_az": "<p>İnci Laboratoriyaları digər laboratoriya və klinikalar üçün istinad laboratoriyası kimi geniş test bazası təqdim edir.</p><h2>Test kataloqu</h2><p>Hər test üçün nümunə növü, qabı, miqdarı, metod, nümunədən imtina meyarları və referens intervalları kataloqda göstərilir. Aşağıdakı axtarışdan istifadə edin.</p><h2>Tərəfdaşlığa qoşulma</h2><p>Klinika və laboratoriyalar müqavilə əsasında nümunə göndərə və nəticələri təşkilat portalı vasitəsilə ala bilər. Tərəfdaşlıq üçün aşağıdakı sorğu formasını doldurun.</p><h2>Laborator konsultasiya</h2><p>Testin seçilməsi, nümunənin hazırlanması və nəticənin şərhi ilə bağlı klinik suallar üçün laboratoriya mütəxəssislərimizlə əlaqə saxlayın. Pasiyentə aid tibbi məlumatı açıq formada göndərməyin; lazım olduqda təhlükəsiz kanal ayrıca razılaşdırılır.</p><h2>Daşıyıcılıq müayinəsi</h2><p>İrsi xəstəliklərin daşıyıcılığının laborator müayinəsi \"Tibbi genetika\" bölməsində təqdim olunur.</p>",
     "content_en": "<p>İnci Laboratories offers a wide range of tests as a reference laboratory for other laboratories and clinics.</p><h2>Test catalogue</h2><p>For each test the catalogue lists sample type, container, volume, method, rejection criteria and reference ranges. Use the search below.</p><h2>Becoming a partner</h2><p>Clinics and laboratories can send samples under contract and receive results through the organisation portal. Fill in the request form below to discuss a partnership.</p><h2>Laboratory consultation</h2><p>For clinical questions on test selection, sample preparation and interpretation, contact our laboratory specialists. Do not send patient medical data through an open form; a secure channel is agreed separately where needed.</p><h2>Carrier testing</h2><p>Laboratory testing for carrier status of inherited conditions is provided under \"Medical genetics\".</p>",
     "content_ru": "<p>Лаборатории İnci предлагают широкий спектр тестов как референс-лаборатория для других лабораторий и клиник.</p><h2>Каталог тестов</h2><p>Для каждого теста в каталоге указаны вид образца, контейнер, объём, метод, критерии отказа и референсные интервалы. Воспользуйтесь поиском ниже.</p><h2>Партнёрство</h2><p>Клиники и лаборатории могут отправлять образцы по договору и получать результаты через портал для организаций. Для обсуждения партнёрства заполните форму запроса ниже.</p><h2>Лабораторная консультация</h2><p>По клиническим вопросам выбора теста, подготовки образца и интерпретации результатов свяжитесь с нашими специалистами. Не отправляйте медицинские данные пациентов через открытую форму; при необходимости защищённый канал согласуется отдельно.</p><h2>Исследование носительства</h2><p>Лабораторное исследование носительства наследственных заболеваний проводится в разделе «Медицинская генетика».</p>",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "services": [
@@ -251,8 +251,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "shield",
@@ -282,8 +282,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "microscope",
@@ -313,8 +313,8 @@
     "where_note_ru": "Перед доставкой патологического материала уточните по горячей линии, в каком филиале и в какие часы его принимают.",
     "doctor_contact": "",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "droplet",
@@ -344,8 +344,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "ribbon",
@@ -375,8 +375,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 5,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "allergy",
@@ -406,8 +406,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 6,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "pill",
@@ -437,8 +437,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 7,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "baby",
@@ -468,8 +468,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 8,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "virus",
@@ -499,8 +499,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 9,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "dna",
@@ -530,8 +530,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 10,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "cells",
@@ -561,8 +561,8 @@
     "where_note_ru": "",
     "doctor_contact": "",
     "id": 11,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "branches": [
@@ -607,8 +607,8 @@
     "closed_note_en": "",
     "closed_note_ru": "",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "phone": "",
@@ -651,8 +651,8 @@
     "closed_note_en": "",
     "closed_note_ru": "",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "phone": "",
@@ -695,8 +695,8 @@
     "closed_note_en": "",
     "closed_note_ru": "",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "phone": "",
@@ -739,8 +739,8 @@
     "closed_note_en": "",
     "closed_note_ru": "",
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "team": [
@@ -761,8 +761,8 @@
     "degree_ru": "Доктор философии по медицине (PhD)",
     "branch_id": 1,
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/02.jpg",
@@ -781,8 +781,8 @@
     "degree_ru": "",
     "branch_id": 2,
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/03.jpg",
@@ -801,8 +801,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/04.jpg",
@@ -821,8 +821,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/05.jpg",
@@ -841,8 +841,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 5,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/06.jpg",
@@ -861,8 +861,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 6,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/07.png",
@@ -881,8 +881,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 7,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/08.jpg",
@@ -901,8 +901,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 8,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/09.jpeg",
@@ -921,8 +921,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 9,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/10.jpeg",
@@ -941,8 +941,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 10,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/11.jpeg",
@@ -961,8 +961,8 @@
     "degree_ru": "Доктор философии (PhD)",
     "branch_id": 0,
     "id": 11,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/12.jpg",
@@ -981,8 +981,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 12,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/13.jpg",
@@ -1001,8 +1001,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 13,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/14.png",
@@ -1021,8 +1021,8 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 14,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "photo": "uploads/seed/team/15.png",
@@ -1041,13 +1041,14 @@
     "degree_ru": "",
     "branch_id": 0,
     "id": 15,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "categories": [
    {
     "sort": 1,
+    "medical": 0,
     "name_az": "Xəbərlər",
     "name_en": "News",
     "name_ru": "Новости",
@@ -1055,11 +1056,12 @@
     "slug_en": "news",
     "slug_ru": "novosti",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 2,
+    "medical": 1,
     "name_az": "Məlumatlar",
     "name_en": "Health info",
     "name_ru": "Полезно знать",
@@ -1067,11 +1069,12 @@
     "slug_en": "health-info",
     "slug_ru": "polezno-znat",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 3,
+    "medical": 0,
     "name_az": "Kampaniya",
     "name_en": "Offers",
     "name_ru": "Акции",
@@ -1079,8 +1082,8 @@
     "slug_en": "offers",
     "slug_ru": "aktsii",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "posts": [
@@ -1103,8 +1106,8 @@
     "content_en": "<p>İnci Laboratories has introduced the <b>HYDRASYS 2 SCAN</b> system, which automates protein electrophoresis and immunofixation. These tests used to be sent to laboratories abroad and are now performed in our laboratory.</p><h2>Why are these tests ordered?</h2><h3>1. Multiple myeloma and other monoclonal gammopathies</h3><p>To detect a monoclonal protein (paraprotein) and Bence Jones protein in serum and urine:</p><ul><li>Serum protein electrophoresis (SPEP)</li><li>Serum and urine immunofixation (IFE)</li></ul><p>Monoclonal gammopathies are a group of conditions: multiple myeloma, Waldenström macroglobulinaemia, AL amyloidosis and monoclonal gammopathy of undetermined significance (MGUS) all belong to it. MGUS is only one of these conditions. Your doctor interprets the result together with other clinical and laboratory findings.</p><h3>2. Oligoclonal bands in cerebrospinal fluid</h3><p><b>Oligoclonal bands</b> in cerebrospinal fluid and serum are compared in parallel using isoelectric focusing. When certain neurological conditions such as multiple sclerosis are suspected, this test supports the diagnosis. It cannot establish a diagnosis on its own: a neurologist interprets it together with symptoms and MRI findings.</p><h2>What testing on site changes</h2><ul><li><b>Samples are not sent abroad:</b> less delay from long transport and less risk to sample quality.</li><li><b>Easier contact for doctors:</b> neurologists, haematologists and oncologists can ask the laboratory directly about a result.</li></ul><h2>How to get tested</h2><p>These tests are done on a doctor's referral. For oligoclonal bands, the cerebrospinal fluid sample is taken by a doctor and a blood sample is needed at the same time. Check in advance with our hotline which branch accepts the sample, how to prepare and how long the result takes.</p>",
     "content_ru": "<p>Лаборатории İnci ввели в работу систему <b>HYDRASYS 2 SCAN</b>, которая автоматизирует электрофорез белков и иммунофиксацию. Эти анализы раньше отправляли в зарубежные лаборатории, теперь они выполняются в нашей лаборатории.</p><h2>Для чего назначают эти анализы?</h2><h3>1. Множественная миелома и другие моноклональные гаммапатии</h3><p>Для выявления моноклонального белка (парапротеина) и белка Бенс-Джонса в сыворотке крови и моче:</p><ul><li>Электрофорез белков сыворотки (SPEP)</li><li>Иммунофиксация сыворотки и мочи (IFE)</li></ul><p>Моноклональные гаммапатии: это группа состояний, в которую входят множественная миелома, макроглобулинемия Вальденстрема, AL-амилоидоз и моноклональная гаммапатия неопределённого значения (MGUS). MGUS лишь одно из этих состояний. Результат врач оценивает вместе с другими клиническими и лабораторными данными.</p><h3>2. Олигоклональные полосы в ликворе</h3><p><b>Олигоклональные полосы</b> в ликворе и сыворотке крови сравниваются параллельно методом изоэлектрического фокусирования. При подозрении на некоторые неврологические состояния, например рассеянный склероз, этот анализ помогает в диагностике. Только по нему диагноз не ставится: невролог оценивает его вместе с симптомами и данными МРТ.</p><h2>Что даёт выполнение анализов на месте</h2><ul><li><b>Образец не отправляется за рубеж:</b> меньше задержек из-за долгой транспортировки и меньше риск для качества образца.</li><li><b>Проще связь для врачей:</b> неврологи, гематологи и онкологи могут напрямую задать вопросы по результату лаборатории.</li></ul><h2>Как пройти обследование?</h2><p>Эти анализы выполняются по направлению врача. Для олигоклональных полос образец ликвора берёт врач, одновременно нужен и образец крови. Заранее уточните по горячей линии, в каком филиале принимают образец, как подготовиться и сколько времени займёт результат.</p>",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "category_id": 1,
@@ -1121,12 +1124,12 @@
     "excerpt_az": "Aprel ayında Heydər Əliyev Mərkəzində keçirilən beynəlxalq konfransda İnci Laboratoriyaları xüsusi stendi ilə təmsil olundu.",
     "excerpt_en": "In April, İnci Laboratories took part with its own stand in an international conference at the Heydar Aliyev Centre.",
     "excerpt_ru": "В апреле Лаборатории İnci были представлены собственным стендом на международной конференции в Центре Гейдара Алиева.",
-    "content_az": "<p>Heydər Əliyev Mərkəzində Daxili Xəstəliklər Dərnəyinin və Türk Dövlətləri Nefroloji Federasiyasının birgə təşkilatçılığı ilə beynəlxalq konfrans keçirildi. Ölkənin qabaqcıl laborator şəbəkələrindən olan İnci Laboratoriyaları da bu tədbirdə xüsusi stendi ilə təmsil olundu.</p><p>Üç gün davam edən konfrans çərçivəsində İnci Laboratoriyalarının komandası ziyarətçilərə və tibb mütəxəssislərinə müasir laborator diaqnostika imkanları barədə məlumat verdi. Əsas hədəfimiz sadəcə analiz nəticələri təqdim etmək deyil, həm də həkimlərin klinik qərarlarında onlara ən doğru elmi dəstəyi göstərməkdir.</p><blockquote>“Biz bu mötəbər konfransda iştirak etməkdən böyük məmnunluq duyuruq. İnci Laboratoriyaları olaraq məqsədimiz laborator nəticələrin verilməsindən daha genişdir: biz klinik qərarların düzgün şərh olunmasına öz töhfəmizi veririk. Müasir texnologiyalarımız, beynəlxalq standartlara cavab verən keyfiyyətə nəzarət sistemlərimiz və peşəkar komandamızla həkimlərin ən etibarlı tərəfdaşı olmağa hazırıq.” <br><b>Dr. Leyla Məmmədova, tibb üzrə fəlsəfə doktoru</b></blockquote><p>Konfrans çərçivəsində stendimizi ziyarət edən həkim və mütəxəssislərə təşəkkür edirik. Laboratoriya xidmətləri və əməkdaşlıq imkanları barədə suallarınız üçün bizimlə əlaqə saxlaya bilərsiniz.</p>",
-    "content_en": "<p>An international conference jointly organised by the Society of Internal Medicine and the Nephrology Federation of Turkic States was held at the Heydar Aliyev Centre. İnci Laboratories, one of the country's leading laboratory networks, took part with its own stand.</p><p>Over the three days of the conference, the İnci Laboratories team told visitors and medical professionals about modern laboratory diagnostics. Our goal is not only to deliver test results but also to give doctors the most accurate scientific support for their clinical decisions.</p><blockquote>\"We are delighted to take part in this distinguished conference. At İnci Laboratories our aim goes beyond delivering results: we help ensure clinical decisions are interpreted correctly. With our modern technology, quality control systems that meet international standards and our professional team, we are ready to be doctors' most reliable partner.\" <br><b>Dr. Leyla Mammadova, PhD in Medicine</b></blockquote><p>We thank the doctors and specialists who visited our stand. For questions about our laboratory services and partnership opportunities, please get in touch.</p>",
-    "content_ru": "<p>В Центре Гейдара Алиева прошла международная конференция, организованная Обществом внутренних болезней и Нефрологической федерацией тюркских государств. Лаборатории İnci, одна из ведущих лабораторных сетей страны, были представлены на мероприятии собственным стендом.</p><p>В течение трёх дней конференции команда Лабораторий İnci рассказывала посетителям и медицинским специалистам о возможностях современной лабораторной диагностики. Наша цель не только выдавать результаты анализов, но и оказывать врачам точную научную поддержку в клинических решениях.</p><blockquote>«Мы очень рады участвовать в этой авторитетной конференции. Цель Лабораторий İnci шире, чем выдача результатов: мы помогаем правильно интерпретировать данные для клинических решений. Благодаря современным технологиям, системам контроля качества по международным стандартам и профессиональной команде мы готовы быть самым надёжным партнёром врачей». <br><b>Д-р Лейла Мамедова, доктор философии по медицине</b></blockquote><p>Благодарим врачей и специалистов, посетивших наш стенд. По вопросам лабораторных услуг и сотрудничества свяжитесь с нами.</p>",
+    "content_az": "<p>Heydər Əliyev Mərkəzində Daxili Xəstəliklər Dərnəyinin və Türk Dövlətləri Nefroloji Federasiyasının birgə təşkilatçılığı ilə beynəlxalq konfrans keçirildi. Ölkənin qabaqcıl laborator şəbəkələrindən olan İnci Laboratoriyaları da bu tədbirdə xüsusi stendi ilə təmsil olundu.</p><p>Üç gün davam edən konfrans çərçivəsində İnci Laboratoriyalarının komandası ziyarətçilərə və tibb mütəxəssislərinə müasir laborator diaqnostika imkanları barədə məlumat verdi. Əsas hədəfimiz sadəcə analiz nəticələri təqdim etmək deyil, həm də həkimlərin klinik qərarlarında onlara ən doğru elmi dəstəyi göstərməkdir.</p><blockquote>“Biz bu mötəbər konfransda iştirak etməkdən böyük məmnunluq duyuruq. İnci Laboratoriyaları olaraq məqsədimiz laborator nəticələrin verilməsindən daha genişdir: biz klinik qərarların düzgün şərh olunmasına öz töhfəmizi veririk. Müasir texnologiyalarımız, beynəlxalq standartlara cavab verən keyfiyyətə nəzarət sistemlərimiz və peşəkar komandamızla həkimlərin ən etibarlı tərəfdaşı olmağa hazırıq.” <br><b>Leyla Məmmədova, tibb üzrə fəlsəfə doktoru (PhD), şöbə müdiri</b></blockquote><p>Konfrans çərçivəsində stendimizi ziyarət edən həkim və mütəxəssislərə təşəkkür edirik. Laboratoriya xidmətləri və əməkdaşlıq imkanları barədə suallarınız üçün bizimlə əlaqə saxlaya bilərsiniz.</p>",
+    "content_en": "<p>An international conference jointly organised by the Society of Internal Medicine and the Nephrology Federation of Turkic States was held at the Heydar Aliyev Centre. İnci Laboratories, one of the country's leading laboratory networks, took part with its own stand.</p><p>Over the three days of the conference, the İnci Laboratories team told visitors and medical professionals about modern laboratory diagnostics. Our goal is not only to deliver test results but also to give doctors the most accurate scientific support for their clinical decisions.</p><blockquote>\"We are delighted to take part in this distinguished conference. At İnci Laboratories our aim goes beyond delivering results: we help ensure clinical decisions are interpreted correctly. With our modern technology, quality control systems that meet international standards and our professional team, we are ready to be doctors' most reliable partner.\" <br><b>Leyla Mammadova, PhD in Medicine, Head of department</b></blockquote><p>We thank the doctors and specialists who visited our stand. For questions about our laboratory services and partnership opportunities, please get in touch.</p>",
+    "content_ru": "<p>В Центре Гейдара Алиева прошла международная конференция, организованная Обществом внутренних болезней и Нефрологической федерацией тюркских государств. Лаборатории İnci, одна из ведущих лабораторных сетей страны, были представлены на мероприятии собственным стендом.</p><p>В течение трёх дней конференции команда Лабораторий İnci рассказывала посетителям и медицинским специалистам о возможностях современной лабораторной диагностики. Наша цель не только выдавать результаты анализов, но и оказывать врачам точную научную поддержку в клинических решениях.</p><blockquote>«Мы очень рады участвовать в этой авторитетной конференции. Цель Лабораторий İnci шире, чем выдача результатов: мы помогаем правильно интерпретировать данные для клинических решений. Благодаря современным технологиям, системам контроля качества по международным стандартам и профессиональной команде мы готовы быть самым надёжным партнёром врачей». <br><b>Лейла Мамедова, доктор философии по медицине (PhD), заведующая отделением</b></blockquote><p>Благодарим врачей и специалистов, посетивших наш стенд. По вопросам лабораторных услуг и сотрудничества свяжитесь с нами.</p>",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "category_id": 1,
@@ -1147,8 +1150,8 @@
     "content_en": "<p>Odlar Yurdu University and İnci Laboratories have signed a memorandum of cooperation. Its aim is to develop students' practical knowledge and skills in laboratory and clinical settings and to give them first-hand experience of real work.</p><p>Under the memorandum, the university's biology students will complete work placements at İnci Laboratories. Training sessions and seminars on laboratory processes, modern analytical methods and diagnostic procedures will be organised for them. Involving students in research and running joint scientific projects and events are also key areas of the cooperation.</p><p>The memorandum was signed by Professor Samir Valiyev, Chairman of the Board of Odlar Yurdu University, and Elnara Afandiyeva, Administrative Director of İnci Laboratories LLC.</p><p>Professor Samir Valiyev noted that gaining experience in a real working environment is of great importance for students' professional development and future careers.</p><blockquote>\"Working with the university matters to us too. Seeing real laboratory work up close will make an important contribution to students' professional development.\" <br><b>Elnara Afandiyeva, Administrative Director, İnci Laboratories LLC</b></blockquote><p>Founded in 2017, İnci Laboratories is one of Azerbaijan's leading clinical laboratory networks, offering a wide range of services including medical biochemistry, immunology, haematology, microbiology, molecular diagnostics and pathology.</p>",
     "content_ru": "<p>Университет Одлар Юрду и Лаборатории İnci подписали меморандум о сотрудничестве. Его цель: развитие практических знаний и навыков студентов в лабораторной и клинической среде и знакомство с реальным рабочим процессом.</p><p>Согласно меморандуму, студенты биологических специальностей университета будут проходить производственную практику в Лабораториях İnci. Для них будут организованы тренинги и семинары по лабораторным процессам, современным методикам анализа и диагностическим процедурам. Участие студентов в научно-исследовательской работе, совместные научные проекты и мероприятия также входят в основные направления сотрудничества.</p><p>Меморандум подписали председатель Правления Университета Одлар Юрду профессор Самир Велиев и административный директор ООО «Лаборатории İnci» Эльнара Эфендиева.</p><p>Профессор Самир Велиев отметил, что опыт работы в реальной среде очень важен для профессионального развития и будущей карьеры студентов.</p><blockquote>«Сотрудничество с университетом важно и для нас. Знакомство с реальной работой лаборатории внесёт значительный вклад в профессиональное становление студентов». <br><b>Эльнара Эфендиева, административный директор ООО «Лаборатории İnci»</b></blockquote><p>Лаборатории İnci, работающие с 2017 года, являются одной из ведущих сетей клинической лабораторной диагностики в Азербайджане. Они предлагают широкий спектр услуг, включая медицинскую биохимию, иммунологию, гематологию, микробиологию, молекулярную диагностику и патологию.</p>",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "category_id": 2,
@@ -1169,8 +1172,8 @@
     "content_en": "<p>Because iodine deficiency is a serious problem today, goitre is widespread in the country.</p><p>All patients with goitre should have their blood TSH, free T4 and T3 levels measured and an ultrasound scan. In many cases a test for anti-thyroid peroxidase antibodies may also be recommended, so it is important to see a doctor in good time.</p><p>These tests are carried out by specialists at every İnci Laboratories branch.</p><p><b>Stay one step ahead of the disease!</b></p>",
     "content_ru": "<p>Поскольку дефицит йода сегодня является серьёзной проблемой, зоб широко распространён в стране.</p><p>Всем пациентам с зобом необходимо определить уровень ТТГ, свободного Т4 и Т3 в крови и пройти УЗИ. Во многих случаях также рекомендуется анализ на антитела к тиреопероксидазе, поэтому важно вовремя обратиться к врачу.</p><p>Эти анализы выполняются специалистами во всех филиалах Лабораторий İnci.</p><p><b>Опередите болезнь!</b></p>",
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "category_id": 2,
@@ -1191,8 +1194,8 @@
     "content_en": "<p>Anaemia means that the blood haemoglobin level is below the threshold set for the child's age. Normal haemoglobin in children varies with age, so the result is compared with an age-specific threshold. The red blood cell count may also be low, but anaemia is not defined by that alone. Anaemia is common in children and, if not detected and treated in time, can cause serious problems. A doctor makes the diagnosis based on clinical and laboratory findings.</p><p>The anaemia panel helps find the cause: besides iron deficiency, it checks for other causes such as vitamin B12 or folic acid deficiency. The doctor decides which tests are needed based on the child's age and condition.</p><h3>Tests in the panel</h3><ul><li>Complete blood count + reticulocytes</li><li>Iron</li><li>Ferritin</li><li>UIBC</li><li>TIBC</li><li>Vitamin B12</li><li>Folic acid</li><li>Peripheral blood smear</li></ul><p>This article was published in 2022. Please check with our hotline whether the panel is currently offered, what it includes and which branch provides it.</p>",
     "content_ru": "<p>Анемия означает, что уровень гемоглобина в крови ниже порога, установленного для возраста ребёнка. Норма гемоглобина у детей меняется с возрастом, поэтому результат сравнивают с возрастным порогом. Количество эритроцитов тоже может снижаться, но анемия определяется не только этим. Анемия часто встречается у детей и, если её не выявить и не лечить вовремя, может привести к серьёзным проблемам. Диагноз ставит врач на основе клинических и лабораторных данных.</p><p>Панель на анемию помогает выяснить причину: помимо дефицита железа проверяются и другие причины, например дефицит витамина B12 или фолиевой кислоты. Какие тесты нужны, решает врач с учётом возраста и состояния ребёнка.</p><h3>Тесты в панели</h3><ul><li>Общий анализ крови + ретикулоциты</li><li>Железо</li><li>Ферритин</li><li>НЖСС</li><li>ОЖСС</li><li>Витамин B12</li><li>Фолиевая кислота</li><li>Мазок периферической крови</li></ul><p>Статья опубликована в 2022 году. Актуальность панели, её состав и филиал, где её можно сдать, уточните по горячей линии.</p>",
     "id": 5,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "category_id": 2,
@@ -1213,8 +1216,8 @@
     "content_en": "<p>Hair loss is a problem many people face. Its causes include heredity, immune and endocrine disorders, stress, vitamin and mineral deficiency, scalp conditions and poor nutrition.</p><p>Because the causes differ, the same tests are not needed in every case. If your hair is falling out quickly and you do not know why, see a dermatologist or trichologist first. The doctor considers your symptoms and examination, identifies the likely cause and orders only the tests that fit it.</p><p>You can find preparation rules and which branch accepts the tests your doctor orders in our test search or through our hotline.</p>",
     "content_ru": "<p>Выпадение волос: проблема, с которой сталкиваются многие. Среди причин наследственность, иммунные и эндокринные заболевания, стресс, дефицит витаминов и минералов, болезни кожи головы и неправильное питание.</p><p>Поскольку причины разные, одни и те же анализы нужны не во всех случаях. Если волосы быстро выпадают и вы не знаете почему, сначала обратитесь к дерматологу или трихологу. Врач с учётом жалоб и осмотра определит вероятную причину и назначит только подходящие анализы.</p><p>Правила подготовки и филиал, где принимают назначенные врачом анализы, можно узнать в поиске анализов или по горячей линии.</p>",
     "id": 6,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "slides": [
@@ -1236,8 +1239,8 @@
     "button_text_en": "Online results",
     "button_text_ru": "Результаты онлайн",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "button_link": "@services",
@@ -1257,8 +1260,8 @@
     "button_text_en": "Fields of service",
     "button_text_ru": "Направления",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "button_link": "@page:5",
@@ -1278,8 +1281,8 @@
     "button_text_en": "Learn more",
     "button_text_ru": "Подробнее",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "quicklinks": [
@@ -1296,8 +1299,8 @@
     "text_en": "Check your test result online",
     "text_ru": "Проверьте результат онлайн",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "pin",
@@ -1312,8 +1315,8 @@
     "text_en": "Addresses, hours and map",
     "text_ru": "Адреса, часы работы и карта",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "home",
@@ -1328,8 +1331,8 @@
     "text_en": "We collect the sample at your address",
     "text_ru": "Возьмём образец по вашему адресу",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "features": [
@@ -1344,8 +1347,8 @@
     "text_en": "Modern equipment for biochemistry, immunology, microbiology and genetics keeps human error to a minimum.",
     "text_ru": "Современное оборудование для биохимии, иммунологии, микробиологии и генетики сводит к минимуму человеческие ошибки.",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "award",
@@ -1358,8 +1361,8 @@
     "text_en": "Internal and external quality control based on standards of independent bodies. The list is on our About page.",
     "text_ru": "Внутренний и внешний контроль качества по стандартам независимых организаций. Список на странице «О нас».",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "flask",
@@ -1372,8 +1375,8 @@
     "text_en": "A wide range of tests, from routine analyses to specialised molecular and pathology studies.",
     "text_ru": "Широкий спектр тестов: от рутинных анализов до специализированных молекулярных и патологических исследований.",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "users",
@@ -1386,8 +1389,8 @@
     "text_en": "An experienced team of doctors in clinical biochemistry, microbiology and pathology.",
     "text_ru": "Опытная команда врачей по клинической биохимии, микробиологии и патологии.",
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "results",
@@ -1400,8 +1403,8 @@
     "text_en": "Get your results online from anywhere, without visiting the laboratory.",
     "text_ru": "Получайте результаты онлайн из любой точки, не приезжая в лабораторию.",
     "id": 5,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "icon": "home",
@@ -1414,8 +1417,8 @@
     "text_en": "Our specialists collect your sample at home or at work.",
     "text_ru": "Наши специалисты возьмут образец у вас дома или на работе.",
     "id": 6,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "gallery": [
@@ -1435,8 +1438,8 @@
     "context_en": "",
     "context_ru": "",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "image": "uploads/seed/lab/lab-5.jpg",
@@ -1454,8 +1457,8 @@
     "context_en": "",
     "context_ru": "",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "image": "uploads/seed/lab/lab-4.jpg",
@@ -1473,8 +1476,8 @@
     "context_en": "",
     "context_ru": "",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "image": "uploads/seed/lab/lab-2.jpg",
@@ -1492,8 +1495,8 @@
     "context_en": "",
     "context_ru": "",
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "image": "uploads/seed/svc/svc-biokimya.jpg",
@@ -1511,8 +1514,8 @@
     "context_en": "",
     "context_ru": "",
     "id": 5,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "image": "uploads/seed/svc/svc-hematologiya.jpg",
@@ -1530,8 +1533,8 @@
     "context_en": "",
     "context_ru": "",
     "id": 6,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "image": "uploads/seed/news/konfrans.png",
@@ -1549,8 +1552,8 @@
     "context_en": "International conference, Heydar Aliyev Centre, April 2026",
     "context_ru": "Международная конференция, Центр Гейдара Алиева, апрель 2026",
     "id": 7,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "image": "uploads/seed/news/odlar-yurdu-memorandum.jpg",
@@ -1568,8 +1571,8 @@
     "context_en": "Memorandum with Odlar Yurdu University, March 2026",
     "context_ru": "Меморандум с Университетом Одлар Юрду, март 2026",
     "id": 8,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "faqs": [
@@ -1583,8 +1586,8 @@
     "answer_en": "<p>Preparation depends on the test: some need fasting, others a particular time or a break from medicines. The preparation for each test is shown on its card in the test search; if nothing is listed, please check with our hotline. Do not stop a medicine without talking to your doctor.</p><p><a href=\"{{BASE}}/en/tests\">Find a test</a></p>",
     "answer_ru": "<p>Подготовка зависит от анализа: для одних нужно голодание, для других определённое время или перерыв в приёме лекарств. Правила подготовки указаны в карточке анализа в поиске; если их нет, уточните по горячей линии. Не прекращайте приём лекарств без консультации с врачом.</p><p><a href=\"{{BASE}}/ru/analizy\">Поиск анализов</a></p>",
     "id": 1,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 2,
@@ -1596,8 +1599,8 @@
     "answer_en": "<p>The time depends on the test. If the catalogue lists it, it is shown on the test card; otherwise you are told when you give the sample. You can check your result online when it is ready.</p><p><a href=\"{{BASE}}/en/tests\">Find a test</a> · [netice-portali]</p>",
     "answer_ru": "<p>Срок зависит от анализа. Если он указан в каталоге, он есть в карточке анализа; если нет, его сообщат при сдаче образца. Готовый результат можно проверить онлайн.</p><p><a href=\"{{BASE}}/ru/analizy\">Поиск анализов</a> · [netice-portali]</p>",
     "id": 2,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 3,
@@ -1609,8 +1612,8 @@
     "answer_en": "<p>Fill in the request form on the \"Home sampling\" page or call our hotline. The operator confirms the tests, address, time, preparation and price with you.</p><p><a href=\"{{BASE}}/en/home-sampling#muraciet\">Request home sampling</a></p>",
     "answer_ru": "<p>Заполните форму заявки на странице «Забор на дому» или позвоните на горячую линию. Оператор уточнит анализы, адрес, время, подготовку и стоимость.</p><p><a href=\"{{BASE}}/ru/zabor-na-domu#muraciet\">Заявка на забор на дому</a></p>",
     "id": 3,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 4,
@@ -1622,8 +1625,8 @@
     "answer_en": "<p>Online results are on a separate portal. Use the \"Online results\" button at the top of the site or the link below, and sign in with the details you were given when your sample was taken.</p><p>[netice-portali]</p>",
     "answer_ru": "<p>Онлайн-результаты находятся на отдельном портале. Перейдите по кнопке «Результаты онлайн» вверху сайта или по ссылке ниже и введите данные, полученные при сдаче образца.</p><p>[netice-portali]</p>",
     "id": 4,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 5,
@@ -1635,8 +1638,8 @@
     "answer_en": "<p>The expected time for each test is shown on its <a href=\"{{BASE}}/en/tests\">card</a> or given when you provide the sample. If it has passed, call our hotline with your name and sample date ready, or write to us via the <a href=\"{{BASE}}/en/contact\">contact page</a>.</p>",
     "answer_ru": "<p>Ожидаемый срок каждого анализа указан в его <a href=\"{{BASE}}/ru/analizy\">карточке</a> или сообщается при сдаче образца. Если срок прошёл, позвоните на горячую линию, назвав имя и дату сдачи, или напишите через <a href=\"{{BASE}}/ru/kontakty\">страницу контактов</a>.</p>",
     "id": 5,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 6,
@@ -1648,8 +1651,8 @@
     "answer_en": "<p>The branch that accepts a sample can differ by test. See \"Collection points\" on the test card or check with our hotline before you come. <a href=\"{{BASE}}/en/branches\">Branch addresses and hours</a> · <a href=\"{{BASE}}/en/tests\">Find a test</a></p>",
     "answer_ru": "<p>Филиал, принимающий образец, может зависеть от анализа. Смотрите раздел «Пункты приёма» в карточке анализа или уточните по горячей линии перед визитом. <a href=\"{{BASE}}/ru/filialy\">Адреса и часы работы филиалов</a> · <a href=\"{{BASE}}/ru/analizy\">Поиск анализов</a></p>",
     "id": 6,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 7,
@@ -1661,8 +1664,8 @@
     "answer_en": "<p>A child must come with a parent or legal guardian. Please check in advance with our hotline which branch takes samples from children, especially babies, and the right time and preparation, or <a href=\"{{BASE}}/en/appointment\">request an appointment</a>. <a href=\"{{BASE}}/en/branches\">Branches</a></p>",
     "answer_ru": "<p>Ребёнок должен прийти с родителем или законным представителем. Филиал, где берут анализы у детей, особенно у младенцев, удобное время и подготовку уточните заранее по горячей линии или <a href=\"{{BASE}}/ru/zapis\">оставьте заявку на запись</a>. <a href=\"{{BASE}}/ru/filialy\">Филиалы</a></p>",
     "id": 7,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 8,
@@ -1674,8 +1677,8 @@
     "answer_en": "<p>Ask our hotline, or when you apply, about accepted payment methods and test prices. Where publishing the price has been approved, it is shown on the test card. <a href=\"{{BASE}}/en/tests\">Find a test</a> · <a href=\"{{BASE}}/en/contact\">Contact</a></p>",
     "answer_ru": "<p>Способы оплаты и стоимость анализов уточните по горячей линии или при обращении. Если публикация цены утверждена, она указана в карточке анализа. <a href=\"{{BASE}}/ru/analizy\">Поиск анализов</a> · <a href=\"{{BASE}}/ru/kontakty\">Контакты</a></p>",
     "id": 8,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "sort": 9,
@@ -1687,8 +1690,8 @@
     "answer_en": "<p>Send your complaint or suggestion via the <a href=\"{{BASE}}/en/contact\">contact form</a>, writing \"Complaint\" in the subject, or call our hotline. Your request is recorded and we will get back to you. Please do not attach test results or other medical documents.</p>",
     "answer_ru": "<p>Отправьте жалобу или предложение через <a href=\"{{BASE}}/ru/kontakty\">форму обратной связи</a>, указав в теме «Жалоба», или позвоните на горячую линию. Обращение регистрируется, и мы свяжемся с вами. Не прикладывайте результаты анализов и другие медицинские документы.</p>",
     "id": 9,
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ],
   "menu_items": [
@@ -1702,8 +1705,8 @@
     "label_az": "Haqqımızda",
     "label_en": "About us",
     "label_ru": "О нас",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 2,
@@ -1715,8 +1718,8 @@
     "label_az": "Xidmətlər",
     "label_en": "Services",
     "label_ru": "Услуги",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 3,
@@ -1728,8 +1731,8 @@
     "label_az": "Analiz axtarışı",
     "label_en": "Find a test",
     "label_ru": "Поиск анализов",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 4,
@@ -1738,11 +1741,11 @@
     "new_tab": 0,
     "sort": 4,
     "status": 1,
-    "label_az": "Xəbərlər",
-    "label_en": "News",
-    "label_ru": "Новости",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "label_az": "Xəbərlər və məlumatlar",
+    "label_en": "News and health info",
+    "label_ru": "Новости и полезное",
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 5,
@@ -1754,8 +1757,8 @@
     "label_az": "Filiallar",
     "label_en": "Branches",
     "label_ru": "Филиалы",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 6,
@@ -1767,8 +1770,8 @@
     "label_az": "Əlaqə",
     "label_en": "Contact",
     "label_ru": "Контакты",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 11,
@@ -1780,8 +1783,8 @@
     "label_az": "Biz kimik?",
     "label_en": "Who are we?",
     "label_ru": "Кто мы?",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 12,
@@ -1793,8 +1796,8 @@
     "label_az": "Missiyamız və baxışımız",
     "label_en": "Our mission and vision",
     "label_ru": "Наша миссия и видение",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 13,
@@ -1806,8 +1809,8 @@
     "label_az": "Mütəxəssislərimiz",
     "label_en": "Our specialists",
     "label_ru": "Наши специалисты",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 14,
@@ -1819,8 +1822,8 @@
     "label_az": "Qalereya",
     "label_en": "Gallery",
     "label_ru": "Галерея",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 15,
@@ -1832,8 +1835,8 @@
     "label_az": "Suallar",
     "label_en": "FAQ",
     "label_ru": "Вопросы и ответы",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 21,
@@ -1845,8 +1848,8 @@
     "label_az": "Laborator istiqamətlər",
     "label_en": "Laboratory fields",
     "label_ru": "Лабораторные направления",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 22,
@@ -1858,8 +1861,8 @@
     "label_az": "Pasiyentlər üçün",
     "label_en": "For patients",
     "label_ru": "Для пациентов",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 23,
@@ -1871,8 +1874,8 @@
     "label_az": "Evdə nümunə alma",
     "label_en": "Home sampling",
     "label_ru": "Забор на дому",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 24,
@@ -1884,8 +1887,8 @@
     "label_az": "Həkimlər və laboratoriyalar üçün",
     "label_en": "For doctors and laboratories",
     "label_ru": "Для врачей и лабораторий",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 26,
@@ -1897,8 +1900,8 @@
     "label_az": "Şirkətlər üçün",
     "label_en": "For companies",
     "label_ru": "Для компаний",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 27,
@@ -1910,8 +1913,8 @@
     "label_az": "Randevu al",
     "label_en": "Book a visit",
     "label_ru": "Записаться",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 41,
@@ -1923,8 +1926,8 @@
     "label_az": "Xəbərlər",
     "label_en": "News",
     "label_ru": "Новости",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 43,
@@ -1936,8 +1939,8 @@
     "label_az": "Məlumatlar",
     "label_en": "Health info",
     "label_ru": "Полезно знать",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    },
    {
     "id": 42,
@@ -1949,8 +1952,8 @@
     "label_az": "E-bülleten",
     "label_en": "E-bulletin",
     "label_ru": "Э-бюллетень",
-    "created_at": "2026-12-13 19:05:55",
-    "updated_at": "2026-12-13 19:05:55"
+    "created_at": "2026-12-13 19:13:40",
+    "updated_at": "2026-12-13 19:13:40"
    }
   ]
  },

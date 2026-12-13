@@ -127,6 +127,15 @@ switch ($r) {
         }
         $commonGaps = array_keys(array_filter(['nümunə qəbul saatı' => 'sample_hours_az', 'həftəsonu və bayram rejimi' => 'holiday_hours_az'],
             fn($k) => (string)DB::val('SELECT v FROM settings WHERE k = ?', [$k]) === ''));
+        // Elmi yazılarda çatışmayan tibbi redaktor, istinad, son baxış tarixi
+        $postGaps = [];
+        foreach (DB::all('SELECT p.* FROM posts p JOIN categories c ON c.id = p.category_id WHERE c.medical = 1 AND p.status = 1 ORDER BY p.published_at DESC') as $p) {
+            $g = [];
+            if (trim((string)$p['medical_editor_az']) === '') $g[] = 'tibbi redaktor';
+            if (trim(strip_tags((string)$p['sources_az'])) === '') $g[] = 'istinadlar';
+            if (trim((string)$p['reviewed_at']) === '') $g[] = 'son baxış tarixi';
+            if ($g) $postGaps[] = ['id' => $p['id'], 'name' => $p['title_az'], 'gaps' => $g];
+        }
         require ROOT . '/app/catalog.php';
         $catalog = catalog_data();
         $title = 'İdarə paneli';

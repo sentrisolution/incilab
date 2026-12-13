@@ -233,7 +233,7 @@ for i, (n, p, dg, br, home) in enumerate(TEAM):
 # ------------------------------------------------------------------ Xəbərlər
 CATS = [T('Xəbərlər', 'News', 'Новости'), T('Məlumatlar', 'Health info', 'Полезно знать'), T('Kampaniya', 'Offers', 'Акции')]
 for i, c in enumerate(CATS, 1):
-    row = {'sort': i}
+    row = {'sort': i, 'medical': 1 if i == 2 else 0}
     with_slug(row, 'name', c)
     row.pop('updated_at', None)
     add('categories', row)
@@ -397,7 +397,7 @@ MENU = [
     (1, 0, T('Haqqımızda'), f'@page:{P_ABOUT}', 0),
     (2, 0, T('Xidmətlər'), '@services', 0),
     (3, 0, T('Analiz axtarışı', 'Find a test', 'Поиск анализов'), '@tests', 0),
-    (4, 0, T('Xəbərlər'), '@blog', 0),
+    (4, 0, T('Xəbərlər və məlumatlar', 'News and health info', 'Новости и полезное'), '@blog', 0),
     (5, 0, T('Filiallar'), '@branches', 0),
     (6, 0, T('Əlaqə'), '@contact', 0),
     (11, 1, T('Biz kimik?'), f'@page:{P_ABOUT}', 0),

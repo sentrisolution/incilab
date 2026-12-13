@@ -9,7 +9,7 @@ return [
     // Naviqasiya və ümumi
     'home'              => ['az' => 'Ana səhifə', 'en' => 'Home', 'ru' => 'Главная'],
     'services'          => ['az' => 'Xidmət sahələri', 'en' => 'Fields of service', 'ru' => 'Направления'],
-    'blog'              => ['az' => 'Xəbərlər', 'en' => 'News', 'ru' => 'Новости'],
+    'blog'              => ['az' => 'Xəbərlər və məlumatlar', 'en' => 'News and health info', 'ru' => 'Новости и полезная информация'],
     'team'              => ['az' => 'Mütəxəssislərimiz', 'en' => 'Our specialists', 'ru' => 'Наши специалисты'],
     'branches'          => ['az' => 'Filiallar', 'en' => 'Branches', 'ru' => 'Филиалы'],
     'gallery'           => ['az' => 'Qalereya', 'en' => 'Gallery', 'ru' => 'Галерея'],
@@ -80,7 +80,7 @@ return [
     'main_lab'          => ['az' => 'Mərkəzi laboratoriya', 'en' => 'Central laboratory', 'ru' => 'Центральная лаборатория'],
 
     // Xəbərlər
-    'all_categories'    => ['az' => 'Bütün xəbərlər', 'en' => 'All news', 'ru' => 'Все новости'],
+    'all_categories'    => ['az' => 'Hamısı', 'en' => 'All', 'ru' => 'Все'],
     'related_posts'     => ['az' => 'Digər xəbərlər', 'en' => 'More news', 'ru' => 'Другие новости'],
     'no_posts'          => ['az' => 'Hələlik xəbər yoxdur.', 'en' => 'No news yet.', 'ru' => 'Пока нет новостей.'],
     'views'             => ['az' => 'baxış', 'en' => 'views', 'ru' => 'просмотров'],

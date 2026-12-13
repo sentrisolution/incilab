@@ -137,6 +137,7 @@ return [
         'fields' => [
             ['name' => 'name', 'label' => 'Ad', 'type' => 'text', 'i18n' => true, 'required' => true],
             ['name' => 'slug', 'label' => 'URL (slug)', 'type' => 'slug', 'i18n' => true, 'from' => 'name'],
+            ['name' => 'medical', 'label' => 'Elmi yazılar (tibbi redaktor, istinad və son baxış tarixi tələb olunur)', 'type' => 'bool'],
             $sort,
         ],
     ],
@@ -155,7 +156,8 @@ return [
             ['name' => 'content', 'label' => 'Məzmun', 'type' => 'html', 'i18n' => true],
             ['name' => 'image', 'label' => 'Əsas şəkil', 'type' => 'image'],
             ['name' => 'published_at', 'label' => 'Dərc tarixi', 'type' => 'datetime'],
-            ['name' => 'medical_editor', 'label' => 'Tibbi redaktor (elmi yazılar üçün)', 'type' => 'text', 'i18n' => true],
+            ['name' => 'medical_editor', 'label' => 'Tibbi redaktor (elmi yazılar üçün)', 'type' => 'text', 'i18n' => true,
+             'hint' => 'Ad, soyad və dərəcə, məs.: Leyla Məmmədova, tibb üzrə fəlsəfə doktoru (PhD). Elmi kateqoriyada boş qalsa idarə panelində xəbərdarlıq görünür.'],
             ['name' => 'sources', 'label' => 'İstinadlar (elmi yazılar üçün)', 'type' => 'html', 'i18n' => true, 'mini' => true],
             ['name' => 'reviewed_at', 'label' => 'Son tibbi baxış tarixi', 'type' => 'datetime'],
             $seoT, $seoD,

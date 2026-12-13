@@ -352,8 +352,15 @@ function site_blog(?string $catSlug = null): void
 {
     $l = lang();
     // Köhnə ?cat= parametri yol əsaslı URL-ə yönləndirilir (statik önizləmədə də işləsin)
-    if ($catSlug === null && !empty($_GET['cat'])) {
-        $c = DB::row("SELECT * FROM categories WHERE slug_$l = ? OR slug_az = ? LIMIT 1", [(string)$_GET['cat'], (string)$_GET['cat']]);
+    // Köhnə saytın parametr adları: ?kateqoriya=, ?category=, ?kat= (slug, ad və ya id ilə)
+    $qc = $_GET['cat'] ?? $_GET['kateqoriya'] ?? $_GET['category'] ?? $_GET['kat'] ?? '';
+    if ($catSlug === null && is_string($qc) && $qc !== '') {
+        $c = null;
+        foreach (DB::all('SELECT * FROM categories') as $row) {
+            foreach (array_keys(LANGS) as $cl) {
+                if ($qc === (string)$row['id'] || $qc === $row["slug_$cl"] || mb_strtolower($qc) === mb_strtolower((string)$row["name_$cl"]) || slugify($qc) === $row["slug_$cl"]) { $c = $row; break 2; }
+            }
+        }
         redirect($c ? cat_url($c) : url('blog'), 301);
     }
     $per = 9;

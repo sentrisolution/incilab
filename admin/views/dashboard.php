@@ -1,7 +1,7 @@
 <?php
 defined('ROOT') || exit;
-/** @var array $counts @var int $unread @var array $messages @var array $missing @var array $popular @var array $branchGaps @var array $commonGaps */
-$labels = ['posts' => ['Xəbərlər', 'pen'], 'services' => ['Xidmət sahələri', 'flask'], 'team' => ['Komandamız', 'users'], 'branches' => ['Filiallar', 'pin'], 'gallery' => ['Qalereya', 'camera']];
+/** @var array $counts @var int $unread @var array $messages @var array $missing @var array $popular @var array $branchGaps @var array $commonGaps @var array $postGaps */
+$labels = ['posts' => ['Xəbərlər', 'pen'], 'services' => ['Xidmət sahələri', 'flask'], 'team' => ['Mütəxəssislərimiz', 'users'], 'branches' => ['Filiallar', 'pin'], 'gallery' => ['Qalereya', 'camera']];
 ?>
 <div class="cards">
   <a class="stat-card stat-card--accent" href="<?= e(admin_url('messages')) ?>"><?= icon('inbox') ?><div><b><?= $unread ?></b><span>Oxunmamış müraciət</span></div></a>
@@ -39,6 +39,12 @@ $labels = ['posts' => ['Xəbərlər', 'pen'], 'services' => ['Xidmət sahələri
     <form method="post" action="<?= e(admin_url('catalog_sync')) ?>" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='Yenilənir...'">
       <?= csrf_field() ?><button class="btn btn--sm" type="submit"><?= icon('refresh') ?>Kataloqu indi yenilə</button>
     </form>
+    <?php if ($postGaps): ?>
+    <div class="panel__head" style="margin-top:22px"><h2>Elmi yazılarda çatışmayan məlumat</h2><a href="<?= e(admin_url('list', ['e' => 'posts'])) ?>">Xəbərlər</a></div>
+    <ul class="muted">
+      <?php foreach ($postGaps as $pg): ?><li><a href="<?= e(admin_url('edit', ['e' => 'posts', 'id' => $pg['id']])) ?>"><?= e(str_limit($pg['name'], 60)) ?></a>: <?= e(implode(', ', $pg['gaps'])) ?></li><?php endforeach; ?>
+    </ul>
+    <?php endif; ?>
     <?php if ($branchGaps || $commonGaps): ?>
     <div class="panel__head" style="margin-top:22px"><h2>Filiallarda təsdiqlənməli məlumat</h2><a href="<?= e(admin_url('list', ['e' => 'branches'])) ?>">Filiallar</a></div>
     <ul class="muted">

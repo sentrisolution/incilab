@@ -100,6 +100,11 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 27 | Komanda vahid formatda: ad titulsuz ("Dr.", "Д-р" yoxdur), dərəcə ayrıca sətirdə tam yazılışla, vəzifə, filial; başlıq "Mütəxəssislərimiz" | /komandamiz | Orta | Sentri | Hazır | 3 dildə eyni |
 | 27 | Hər əməkdaşın adı (EN/RU transliterasiya), dərəcəsi, vəzifəsi, filialı | Admin: Mütəxəssislərimiz | Yüksək | Rəhbərlik / HR | Təsdiq | Hazırda dərəcə 2 nəfərdə, filial 2 nəfərdə |
 | 27 | Qısa profillər (2-3 cümlə) | Admin: Mütəxəssislərimiz | Orta | Rəhbərlik / HR | Gözləyir | Profil yalnız "Məlumatlar təsdiqlənib" açarı yanılı olanda görünür |
+| 28 | Xəbərlər (2) və Məlumatlar (4) ayrı; kök səhifə "Xəbərlər və məlumatlar", düymə "Hamısı"; köhnə ?kateqoriya=, ?category=, ?cat= parametrləri düzgün kateqoriyaya 301 | /xeberler | Yüksək | Sentri | Hazır | Brauzerdə kliklə 3 dildə yoxlanılıb: aktiv düymə, siyahı, say, yazıdakı kateqoriya keçidi və geri qayıdış eyni kateqoriya |
+| 28 | Aprel konfransı: mətn keçmiş zamandadır ("keçirildi", "stendimizi ziyarət edənlərə təşəkkür"); sitat imzası komanda formatında | /xeberler/inci-laboratoriyalari-beynelxalq-konfransda | Orta | Sentri | Hazır | |
+| 28 | Konfransın tam adı və tarixi (hazırda "beynəlxalq konfrans", "üç gün", dərc 10.04.2026) | Xəbər yazısı | Orta | Marketinq | Təsdiq | Təsdiqlənsə başlığa və ilk cümləyə yazılacaq |
+| 28 | Elmi yazılar (Məlumatlar kateqoriyası, 4 yazı): tibbi redaktor, istinadlar, son baxış tarixi | Admin: Xəbərlər | Yüksək | Laboratoriya | Gözləyir | Sahələr var, doldurulanda yazının sonunda görünür; boş olanlar idarə panelinin ana səhifəsində siyahılanır |
+| 28 | "Baxış" sayğacı ictimai hissədə göstərilmir (yalnız admin paneldə) | Bütün yazılar | Aşağı | Sentri | Hazır | |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
