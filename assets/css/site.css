@@ -795,3 +795,6 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 .svc-test__meta span { display: block; }
 .svc-cat { margin-bottom: 28px; }
 .svc-doc { margin: 28px 0 8px; }
+.hero__text p a, .sec-head__text a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.hero__text p a:hover { color: #fff; text-decoration-thickness: 2px; }
+.sec-head__text a:hover { color: var(--brand); }

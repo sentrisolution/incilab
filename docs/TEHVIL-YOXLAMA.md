@@ -20,7 +20,7 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 09 | Qiymət | Analiz kartı | Aşağı | Rəhbərlik | Gözləyir | Açıqlanma təsdiqi olmadan göstərilmir |
 | 10 | 11 xidmət səhifəsi: "Nəyi müayinə edirik?", "Əsas analizlər", "Harada müraciət etmək olar?", kataloq keçidi | /xidmetler | Yüksək | Sentri | Hazır | 78 analiz keçidinin hamısı nəticə qaytarır |
 | 10 | Tibbi mətnlər (terminlər, təhlükəsizlik qeydləri) | /xidmetler | Yüksək | Tibbi redaktor | Təsdiq | anticisim, kultural müayinə, PZR; yoxlanmalıdır |
-| 10 | Tibbi genetika ayrıca bölmə | /xidmetler/tibbi-genetika | Orta | Laboratoriya | Təsdiq | Xidmətin ayrıca olduğu təsdiqlənməlidir |
+| 10 | Tibbi genetika ayrıca bölmə | /xidmetler/tibbi-genetika | Orta | Laboratoriya | Təsdiq | Xidmətin ayrıca olduğu təsdiqlənməlidir. Ana səhifədəki "tibbi genetikaya" qeydi xidmət səhifəsinə, o da kataloq kateqoriyasına (6 test) bağlıdır; xidmət ayrıca deyilsə admin paneldə deaktiv edilsin, keçid avtomatik götürülür |
 | 10 | Patologiya: material qəbul yeri, həkim əlaqəsi, IHC / ikinci rəy | /xidmetler/patologiya | Orta | Laboratoriya | Təsdiq | IHC və ikinci rəy mətni hazırdır, gizlidir: xidmət varsa admin paneldə "Təsdiq gözləyən bölmələri göstər" yandırılsın; qəbul yeri "Materialın qəbul yeri" sahəsinə yazılsın |
 | 11 | Evdə nümunə alma səhifəsi və müraciət forması | /evde-numune | Yüksək | Sentri | Hazır | Ünvan sahəsi ilə forma |
 | 11 | Ərazi, saatlar, tarif | /evde-numune | Yüksək | Laboratoriya | Təsdiq | Konkret məlumat verilsə mətnə əlavə ediləcək |
@@ -89,6 +89,8 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 23 | Toksikologiya və dərman monitorinqi: iki xidmətin fərqi, ayrı qruplar | /xidmetler/toksikologiya-ve-derman-monitorinqi | Orta | Sentri | Hazır | |
 | 23 | Hamiləlik və neonatal: infeksiya müayinələri, prenatal genetik diaqnostika (skrininq deyil), neonatal skrininq ayrı; skrininqin diaqnoz olmadığı izah edilib | /xidmetler/hamilelik-ve-neonatal-skrininq | Yüksək | Sentri | Hazır | Kataloqda onkomarker kimi təsvir olunan AFP hamiləlik siyahısından çıxarıldı |
 | 23 | Prenatal skrininq testləri (ikili, üçlü test, hamiləlikdə AFP) | test.incilab.az | Orta | Kataloq komandası | Gözləyir | Kataloqa əlavə edilsə xidmət siyahısına salınacaq |
+| 24 | Mikrobiologiya: "kultural müayinə (mikrobioloji əkmə)"; molekulyar: ilk istifadədə "polimeraza zəncir reaksiyası (PZR; PCR)", sərhəd: yalnız infeksiyaların molekulyar diaqnostikası | /xidmetler | Orta | Sentri | Hazır | Saytda "əkmə üsulu" qalmayıb |
+| 24 | Ana səhifədə slayd və xidmətlər mətnindəki xidmət adları öz səhifələrinə keçiddir (şəkilçi və RU hallanma ilə) | Ana səhifə | Orta | Sentri | Hazır | 3 dildə yoxlanılıb |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |

@@ -22,7 +22,7 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
         <div class="hero__text<?= $k === 0 ? ' is-active' : '' ?>" data-slide-text="<?= $k ?>"<?= $k ? ' aria-hidden="true"' : '' ?>>
           <?php if (tr($s, 'kicker')): ?><span class="kicker kicker--light"><?= e(up(tr($s, 'kicker'))) ?></span><?php endif; ?>
           <?php if ($k === 0): ?><h1><?= e(tr($s, 'title')) ?></h1><?php else: ?><p class="h1"><?= e(tr($s, 'title')) ?></p><?php endif; ?>
-          <?php if (tr($s, 'subtitle')): ?><p><?= e(tr($s, 'subtitle')) ?></p><?php endif; ?>
+          <?php if (tr($s, 'subtitle')): ?><p><?= link_services(tr($s, 'subtitle')) ?></p><?php endif; ?>
           <?php if (tr($s, 'button_text')): $bh = resolve_link($s['button_link']); ?>
             <div class="hero__btns"><a class="btn btn--outline-light" href="<?= e($bh) ?>"<?= is_external($bh) ? ' target="_blank" rel="noopener"' : '' ?><?= $k ? ' tabindex="-1"' : '' ?>><?= e(tr($s, 'button_text')) ?><?= icon('arrow-right') ?></a></div>
           <?php endif; ?>
@@ -70,7 +70,7 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
       <div>
         <span class="kicker"><?= e(up(setting('services_kicker', true, t('services_kicker')))) ?></span>
         <h2><?= e(setting('services_title', true, t('services_title'))) ?></h2>
-        <?php if (setting('services_text', true)): ?><p class="sec-head__text"><?= e(setting('services_text', true)) ?></p><?php endif; ?>
+        <?php if (setting('services_text', true)): ?><p class="sec-head__text"><?= link_services(setting('services_text', true)) ?></p><?php endif; ?>
       </div>
       <a class="btn btn--line" href="<?= e(url('services')) ?>"><?= e(t('view_all')) ?><?= icon('arrow-right') ?></a>
     </div>

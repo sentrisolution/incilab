@@ -117,6 +117,24 @@ function branch_hours(array $b, string $field, bool $own = false): string
     return setting($map[$field] ?? $field, true);
 }
 
+/**
+ * Mətndəki xidmət adlarını (şəkilçi ilə də: "tibbi genetikaya") həmin xidmətin səhifəsinə keçid edir.
+ * Mətn əvvəlcə HTML üçün təhlükəsizləşdirilir. Hər xidmət bir dəfə keçid olur.
+ */
+function link_services(string $text): string
+{
+    $html = e($text);
+    foreach (active_rows('services') as $s) {
+        $title = tr($s, 'title');
+        if (mb_strlen($title) < 5) continue;
+        // hər söz kökü ilə (son 2 hərf hallanır): "Медицинская биохимия" = "медицинской биохимии"
+        $words = array_map(fn($w) => preg_quote(mb_strlen($w) > 5 ? mb_substr($w, 0, -2) : $w, '/') . '\p{L}*', preg_split('/\s+/u', e($title)));
+        $re = '/(?<![\p{L}>])(' . implode('\s+', $words) . ')/iu';
+        $html = preg_replace($re, '<a href="' . e(item_url('services', $s)) . '">$1</a>', $html, 1);
+    }
+    return $html;
+}
+
 /** Həkimin filialı: Filiallar bölməsindəki ad (yalnız fəaliyyətdə olan filial). */
 function member_branch(array $m): string
 {
