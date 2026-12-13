@@ -54,6 +54,11 @@ return [
             ['name' => 'tests_special', 'label' => 'Xüsusi qəbul şərti olan testlər (hər sətir bir test adı)', 'type' => 'lines'],
             ['name' => 'catalog_branch_note', 'label' => 'Test kartında "Qəbul edən filial" mətni', 'type' => 'textarea', 'i18n' => true],
             ['name' => 'catalog_tat_note', 'label' => 'Test kartında "Nəticə müddəti" mətni (kataloqda müddət yoxdursa)', 'type' => 'textarea', 'i18n' => true],
+            ['name' => 'catalog_tat_basis', 'label' => 'Nəticə müddəti nədən hesablanır (məs. nümunə laboratoriyaya çatdığı gündən, iş günü ilə)', 'type' => 'text', 'i18n' => true,
+             'hint' => 'Laboratoriya təsdiqləyənə qədər boş saxlayın: kartda "müraciət zamanı dəqiqləşdirin" yazılır.'],
+            ['name' => 'prices_public', 'label' => 'Qiymətlər saytda göstərilsin (rəhbərlik açıqlanmanı təsdiqləyib)', 'type' => 'bool'],
+            ['name' => 'test_prices', 'label' => 'Qiymətlər (hər sətir: "TSH = 15 AZN"), kataloqda qiymət yoxdursa', 'type' => 'lines',
+             'hint' => 'Kataloqda "Qiymət" sahəsi olarsa o əsas götürülür. Açar söndürülübsə heç bir qiymət göstərilmir.'],
         ],
     ],
     'social' => [

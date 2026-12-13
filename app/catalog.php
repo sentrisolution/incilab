@@ -211,6 +211,30 @@ function catalog_parse(string $pv): array
     return $items;
 }
 
+/** Pasiyent üçün qısa izah: "İstifadəsi" mətninin ilk cümləsi (240 simvola qədər) */
+function catalog_short(string $html): string
+{
+    $txt = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags(str_replace('&shy;', '', $html)), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+    if ($txt === '') return '';
+    if (preg_match('/^(.{20,240}?[.!?])(\s|$)/u', $txt, $m)) return $m[1];
+    return mb_strlen($txt) > 240 ? rtrim(mb_substr($txt, 0, 237)) . '...' : $txt;
+}
+
+/** Qiymət: yalnız açıqlanma təsdiqlənibsə. Əvvəl kataloqdakı "Qiymət" sahəsi, sonra admin siyahısı. */
+function catalog_price(array $it): string
+{
+    if (setting('prices_public') !== '1') return '';
+    foreach ($it['fields'] as [$lb, $h]) {
+        if (preg_match('/^Qiym[əe]t/u', $lb)) return trim(html_entity_decode(strip_tags($h), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+    }
+    foreach (lines_to_array(setting('test_prices')) as $line) {
+        if (strpos($line, '=') === false) continue;
+        [$n, $p] = array_map('trim', explode('=', $line, 2));
+        if ($p !== '' && catalog_compact($n) === $it['k_name']) return $p;
+    }
+    return '';
+}
+
 /** Saytın yazı qaydası: uzun tire işlədilmir */
 function catalog_nodash(string $s): string
 {

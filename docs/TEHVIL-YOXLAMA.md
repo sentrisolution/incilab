@@ -60,6 +60,12 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 18 | Sinonimlər: yalnız təsdiqlənmiş siyahı işləyir, təkliflər ayrıca siyahıda | Admin: Parametrlər | Yüksək | Sentri | Hazır | TTQ, ТТГ, тиреотропный гормон, glucose təsdiq gözləyir; təsdiqdən sonra sınaq tam keçir |
 | 18 | Sinonim təklifləri (TTQ, ТТГ, ümumi qan, şəkər, D vitamini, kolesterin, PCR, glucose) | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | |
 | 18 | Test kodu və EN/RU adları kataloqda yoxdur | test.incilab.az | Orta | Kataloq komandası | Gözləyir | "Test kodu" sahəsi əlavə edilsə sayt avtomatik axtarır |
+| 19 | Pasiyent kartı: ad, qısa izah (kataloqdakı "İstifadəsi"nin ilk cümləsi), hazırlıq, nümunə növü, qəbul edən filial, müddət və hesablanma əsası, qiymət (təsdiq olunubsa), müraciət | Analiz kartı | Yüksək | Sentri | Hazır | Tam klinik mətn "Həkim üçün" hissəsinə keçdi |
+| 19 | Kənar laboratoriya və xüsusi qəbul şərti: nişan + pasiyent üçün izah | Analiz kartı, siyahı | Yüksək | Sentri | Hazır | Test siyahısı admin paneldə doldurulur |
+| 19 | Nəticə müddəti nədən hesablanır (nümunə verildiyi, yoxsa laboratoriyaya çatdığı an; iş günü ilə və ya təqvim günü ilə) | Admin: Parametrlər, Analiz kataloqu | Yüksək | Laboratoriya | Təsdiq | Boşdur; kartda "müraciət zamanı dəqiqləşdirin" yazılır. Təsdiqlənməmiş "laboratoriyaya daxil olduğu andan" ifadəsi götürüldü |
+| 19 | Qiymətlərin açıqlanması və qiymət mənbəyi | Admin: Parametrlər | Orta | Rəhbərlik | Təsdiq | Açar söndürülüb; kataloqa "Qiymət" sahəsi əlavə edilsə o əsas götürülür |
+| 19 | Kənar laboratoriyada icra edilən və xüsusi şərtli testlərin siyahısı | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | Boşdur |
+| 19 | Nəticə müddəti kataloqda yalnız 7 testdə var | test.incilab.az | Orta | Kataloq komandası | Gözləyir | Əlavə edilsə kartda avtomatik görünəcək |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |

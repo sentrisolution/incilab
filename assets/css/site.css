@@ -635,7 +635,7 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 .tlist__meta em { display: inline-flex; align-items: center; gap: 5px; font-style: normal; font-size: .8rem; color: var(--text); }
 
 /* ---------- Analiz kartı ---------- */
-.tcard__flags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.tcard__flags { margin-bottom: 14px; }
 .tcard__h { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; margin: 0 0 14px; }
 .tcard__h .ic { color: var(--brand); }
 .tcard__lead { margin-bottom: 18px; }
@@ -785,3 +785,6 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
   .footer__bottom { padding-bottom: 72px; }
 }
 .prose a.btn, .prose .btn { text-decoration: none; }
+.tcard__flags p { margin: 0 0 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.tcard__flags small { font-size: .88rem; color: var(--muted); }
+.tcard__basis { display: block; margin-top: 6px; font-size: .84rem; color: var(--muted); }
