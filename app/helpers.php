@@ -249,7 +249,7 @@ function link_choices(): array
 {
     $out = [
         '@home' => 'Ana səhifə', '@services' => 'Xidmət sahələri (siyahı)',
-        '@blog' => 'Xəbərlər', '@team' => 'Komandamız', '@branches' => 'Filiallar', '@gallery' => 'Qalereya',
+        '@blog' => 'Xəbərlər', '@team' => 'Mütəxəssislərimiz', '@branches' => 'Filiallar', '@gallery' => 'Qalereya',
         '@partners' => 'Tərəfdaşlar', '@faq' => 'Suallar', '@contact' => 'Əlaqə', '@appointment' => 'Randevu forması',
         '@results' => 'Onlayn nəticə (parametrlərdəki link)', '@results_org' => 'Təşkilatlar üçün nəticə (parametrlərdəki link)',
         '@tests' => 'Analiz axtarışı (saytda)', '@catalog' => 'Tam test kataloqu (saytda)', '@bulletin' => 'E-bülleten (parametrlərdəki link)',

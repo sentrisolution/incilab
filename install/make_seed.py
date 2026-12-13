@@ -197,33 +197,33 @@ BRANCH_ID = {b[0]: i for i, b in enumerate(BRANCHES, 1)}
 
 # ------------------------------------------------------------------ Komanda (incilab.az/komandamiz)
 # Vahid format: ad sahəsində "Dr." (RU "Д-р"), elmi dərəcə ayrıca sahədə, filial ayrıca sahədə
-PHD_MED = ('Tibb üzrə fəlsəfə doktoru', 'PhD in Medicine', 'Доктор философии по медицине')
+PHD_MED = ('Tibb üzrə fəlsəfə doktoru (PhD)', 'PhD in Medicine', 'Доктор философии по медицине (PhD)')
 PHD = ('Fəlsəfə doktoru (PhD)', 'PhD', 'Доктор философии (PhD)')
 B_MAIN = BRANCH_ID['Mərkəzi Laboratoriya']
 B_GANJ = BRANCH_ID['Gənclik filialı']
 NONE3 = ('', '', '')
 TEAM = [
     # (ad az, en, ru), (vəzifə az, en, ru), dərəcə, filial, ana səhifə
-    (('Dr. Leyla Məmmədova', 'Dr. Leyla Mammadova', 'Д-р Лейла Мамедова'), ('Şöbə müdiri', 'Head of department', 'Заведующая отделением'), PHD_MED, B_MAIN, 1),
-    (('Dr. Lalə Qəhrəmanlı', 'Dr. Lala Gahramanli', 'Д-р Лала Гахраманлы'), ('Şöbə müdiri', 'Head of department', 'Заведующая отделением'), NONE3, B_GANJ, 1),
-    (('Dr. Xətai Quliyev', 'Dr. Khatai Guliyev', 'Д-р Хатаи Гулиев'), ('Şöbə müdiri', 'Head of department', 'Заведующий отделением'), NONE3, 0, 0),
-    (('Dr. Aynurə Zeynalova', 'Dr. Aynura Zeynalova', 'Д-р Айнура Зейналова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 1),
-    (('Dr. Mahirə Nəzirova', 'Dr. Mahira Nazirova', 'Д-р Махира Назирова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 1),
-    (('Dr. Müslüm Xanalıbəyli', 'Dr. Muslum Khanalibeyli', 'Д-р Муслюм Ханалыбейли'), ('Epidemioloq', 'Epidemiologist', 'Эпидемиолог'), NONE3, 0, 0),
-    (('Dr. Əfsanə Namazova', 'Dr. Afsana Namazova', 'Д-р Афсана Намазова'), ('Keyfiyyətə nəzarət koordinatoru', 'Quality control coordinator', 'Координатор по контролю качества'), NONE3, 0, 0),
-    (('Dr. Nicat Səlimzadə', 'Dr. Nijat Salimzade', 'Д-р Ниджат Салимзаде'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
-    (('Dr. Vüsalə Əhmədzadə', 'Dr. Vusala Ahmadzade', 'Д-р Вусала Ахмедзаде'), ('Klinik mikrobiologiya mütəxəssisi', 'Clinical microbiology specialist', 'Специалист по клинической микробиологии'), NONE3, 0, 0),
-    (('Dr. Gülyaz Budaqova', 'Dr. Gulyaz Budagova', 'Д-р Гюльяз Будагова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 0),
+    (('Leyla Məmmədova', 'Leyla Mammadova', 'Лейла Мамедова'), ('Şöbə müdiri', 'Head of department', 'Заведующая отделением'), PHD_MED, B_MAIN, 1),
+    (('Lalə Qəhrəmanlı', 'Lala Gahramanli', 'Лала Гахраманлы'), ('Şöbə müdiri', 'Head of department', 'Заведующая отделением'), NONE3, B_GANJ, 1),
+    (('Xətai Quliyev', 'Khatai Guliyev', 'Хатаи Гулиев'), ('Şöbə müdiri', 'Head of department', 'Заведующий отделением'), NONE3, 0, 0),
+    (('Aynurə Zeynalova', 'Aynura Zeynalova', 'Айнура Зейналова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 1),
+    (('Mahirə Nəzirova', 'Mahira Nazirova', 'Махира Назирова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 1),
+    (('Müslüm Xanalıbəyli', 'Muslum Khanalibeyli', 'Муслюм Ханалыбейли'), ('Epidemioloq', 'Epidemiologist', 'Эпидемиолог'), NONE3, 0, 0),
+    (('Əfsanə Namazova', 'Afsana Namazova', 'Афсана Намазова'), ('Keyfiyyətə nəzarət koordinatoru', 'Quality control coordinator', 'Координатор по контролю качества'), NONE3, 0, 0),
+    (('Nicat Səlimzadə', 'Nijat Salimzade', 'Ниджат Салимзаде'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
+    (('Vüsalə Əhmədzadə', 'Vusala Ahmadzade', 'Вусала Ахмедзаде'), ('Klinik mikrobiologiya mütəxəssisi', 'Clinical microbiology specialist', 'Специалист по клинической микробиологии'), NONE3, 0, 0),
+    (('Gülyaz Budaqova', 'Gulyaz Budagova', 'Гюльяз Будагова'), ('Patoloq', 'Pathologist', 'Патолог'), NONE3, 0, 0),
     (('Ruqiyyə Səmədzadə', 'Rugiyya Samadzade', 'Ругия Самедзаде'), ('Mikrobiologiya mütəxəssisi', 'Microbiology specialist', 'Специалист по микробиологии'), PHD, 0, 0),
-    (('Dr. Leyla İbrahimxanlı', 'Dr. Leyla Ibrahimkhanli', 'Д-р Лейла Ибрагимханлы'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
-    (('Dr. Səkinə Ağayeva', 'Dr. Sakina Agayeva', 'Д-р Сакина Агаева'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
-    (('Dr. Sevinc Ağakişiyeva', 'Dr. Sevinj Agakishiyeva', 'Д-р Севиндж Агакишиева'), ('Həkim-laborant', 'Laboratory physician', 'Врач-лаборант'), NONE3, 0, 0),
-    (('Dr. Firuz Mikailov', 'Dr. Firuz Mikayilov', 'Д-р Фируз Микаилов'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
+    (('Leyla İbrahimxanlı', 'Leyla Ibrahimkhanli', 'Лейла Ибрагимханлы'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
+    (('Səkinə Ağayeva', 'Sakina Agayeva', 'Сакина Агаева'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
+    (('Sevinc Ağakişiyeva', 'Sevinj Agakishiyeva', 'Севиндж Агакишиева'), ('Həkim-laborant', 'Laboratory physician', 'Врач-лаборант'), NONE3, 0, 0),
+    (('Firuz Mikailov', 'Firuz Mikayilov', 'Фируз Микаилов'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
 ]
 photos = sorted((ROOT / 'uploads/seed/team').iterdir())
 for i, (n, p, dg, br, home) in enumerate(TEAM):
     # Gəncə filialı saytdan çıxarıldığı üçün həmin şöbə müdiri deaktiv saxlanılır
-    row = {'photo': 'uploads/seed/team/' + photos[i].name, 'home': home, 'sort': i + 1, 'status': 0 if i == 2 else 1}
+    row = {'photo': 'uploads/seed/team/' + photos[i].name, 'home': home, 'sort': i + 1, 'status': 0 if i == 2 else 1, 'verified': 0}
     i18n(row, 'name', T(*n))
     i18n(row, 'position', T(*p))
     i18n(row, 'degree', T(*dg))
@@ -402,7 +402,7 @@ MENU = [
     (6, 0, T('Əlaqə'), '@contact', 0),
     (11, 1, T('Biz kimik?'), f'@page:{P_ABOUT}', 0),
     (12, 1, T('Missiyamız və baxışımız', 'Our mission and vision', 'Наша миссия и видение'), f'@page:{P_VISION}', 0),
-    (13, 1, T('Komandamız', 'Our team', 'Наша команда'), '@team', 0),
+    (13, 1, T('Mütəxəssislərimiz', 'Our specialists', 'Наши специалисты'), '@team', 0),
     (14, 1, T('Qalereya', 'Gallery', 'Галерея'), '@gallery', 0),
     (15, 1, T('Suallar', 'FAQ', 'Вопросы и ответы'), '@faq', 0),
     (21, 2, T('Laborator istiqamətlər'), '@services', 0),

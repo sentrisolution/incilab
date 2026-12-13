@@ -107,7 +107,7 @@ return [
             ['name' => 'video_url', 'label' => 'Tanıtım videosu (YouTube linki)', 'type' => 'url'],
             ['name' => 'show_services', 'label' => 'Bölmə: Xidmət sahələri', 'type' => 'bool', 'default' => 1],
             ['name' => 'show_about', 'label' => 'Bölmə: Haqqımızda + statistika', 'type' => 'bool', 'default' => 1],
-            ['name' => 'show_team', 'label' => 'Bölmə: Komandamız', 'type' => 'bool', 'default' => 1],
+            ['name' => 'show_team', 'label' => 'Bölmə: Mütəxəssislərimiz', 'type' => 'bool', 'default' => 1],
             ['name' => 'show_blog', 'label' => 'Bölmə: Son yeniliklər', 'type' => 'bool', 'default' => 1],
             ['name' => 'show_lab', 'label' => 'Bölmə: Laboratoriyamız (üstünlüklər + şəkillər)', 'type' => 'bool', 'default' => 1],
             ['name' => 'show_testimonials', 'label' => 'Bölmə: Pasiyent rəyləri', 'type' => 'bool', 'default' => 1],

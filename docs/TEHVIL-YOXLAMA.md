@@ -97,6 +97,9 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 25 | Ödəniş üsulları, uşaqlardan nümunə alınan filial, şikayətə cavab müddəti | /suallar | Orta | Rəhbərlik | Təsdiq | Təsdiqlənsə cavablara yazılacaq |
 | 26 | Missiya (bugünkü fəaliyyət) və baxış (gələcəkdə seçilən istinad laboratoriyası) məzmuna görə yerindədir | /baxisimiz-ve-missiyamiz | Orta | Sentri | Hazır | |
 | 26 | Dəyərlər (qayğı, dəqiqlik, təhlükəsizlik, cavabdehlik) bir qısa bölmədə, təsdiqə qədər gizli | /baxisimiz-ve-missiyamiz | Orta | Rəhbərlik | Təsdiq | Admin: Parametrlər, Ümumi, "Dəyərlər təsdiqlənib"; "Dəqiqlik" izahında daxili və xarici keyfiyyət nəzarəti iddiası da təsdiqlənsin |
+| 27 | Komanda vahid formatda: ad titulsuz ("Dr.", "Д-р" yoxdur), dərəcə ayrıca sətirdə tam yazılışla, vəzifə, filial; başlıq "Mütəxəssislərimiz" | /komandamiz | Orta | Sentri | Hazır | 3 dildə eyni |
+| 27 | Hər əməkdaşın adı (EN/RU transliterasiya), dərəcəsi, vəzifəsi, filialı | Admin: Mütəxəssislərimiz | Yüksək | Rəhbərlik / HR | Təsdiq | Hazırda dərəcə 2 nəfərdə, filial 2 nəfərdə |
+| 27 | Qısa profillər (2-3 cümlə) | Admin: Mütəxəssislərimiz | Orta | Rəhbərlik / HR | Gözləyir | Profil yalnız "Məlumatlar təsdiqlənib" açarı yanılı olanda görünür |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
