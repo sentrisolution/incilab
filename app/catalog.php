@@ -22,7 +22,23 @@ function catalog_data(): array
     $file = is_file(CATALOG_FILE) ? CATALOG_FILE : (is_file(CATALOG_SNAPSHOT) ? CATALOG_SNAPSHOT : '');
     $data = $file ? (json_decode((string)file_get_contents($file), true) ?: []) : [];
     $data += ['synced_at' => null, 'source' => '', 'items' => []];
+    foreach ($data['items'] as &$it) $it = catalog_index($it);
+    unset($it);
     return $data;
+}
+
+/** Axtarış açarları: ad, qısaltma, sinonim, test kodu, istifadə mətni (HTML işarələri açılmış) */
+function catalog_index(array $it): array
+{
+    $it += ['syn' => [], 'abbr' => [], 'code' => '', 'fields' => []];
+    $it['k_name'] = catalog_compact($it['name']);
+    $it['k_abbr'] = array_values(array_filter(array_map('catalog_compact', $it['abbr'])));
+    $it['k_syn'] = array_values(array_filter(array_map('catalog_compact', $it['syn'])));
+    $it['k_code'] = catalog_compact((string)$it['code']);
+    $use = '';
+    foreach ($it['fields'] as [$lb, $h]) if ($lb === 'İstifadəsi') $use = html_entity_decode(strip_tags($h), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+    $it['k_text'] = catalog_compact(mb_substr($use, 0, 400));
+    return $it;
 }
 
 /** Axtarış üçün normallaşdırma: kiçik hərf, diakritikasız, kiril latına, q=g */
@@ -36,7 +52,7 @@ function catalog_norm(string $s): string
         'а' => 'a', 'б' => 'b', 'в' => 'v', 'г' => 'g', 'д' => 'd', 'е' => 'e', 'ё' => 'e', 'ж' => 'j', 'з' => 'z',
         'и' => 'i', 'й' => 'y', 'к' => 'k', 'л' => 'l', 'м' => 'm', 'н' => 'n', 'о' => 'o', 'п' => 'p', 'р' => 'r',
         'с' => 's', 'т' => 't', 'у' => 'u', 'ф' => 'f', 'х' => 'x', 'ц' => 's', 'ч' => 'c', 'ш' => 's', 'щ' => 's',
-        'ъ' => '', 'ы' => 'i', 'ь' => '', 'э' => 'e', 'ю' => 'yu', 'я' => 'ya',
+        'ъ' => '', 'ы' => 'i', 'ь' => '', 'э' => 'e', 'ю' => 'u', 'я' => 'ya',
         'α' => 'alfa', 'β' => 'beta', 'γ' => 'gamma', 'δ' => 'delta', 'κ' => 'kappa', 'λ' => 'lambda', 'μ' => 'm',
         'â' => 'a', 'é' => 'e', 'è' => 'e', 'ä' => 'a',
     ];
@@ -50,11 +66,14 @@ function catalog_compact(string $s): string
     return str_replace(' ', '', catalog_norm($s));
 }
 
-/** Admin paneldə təsdiqlənmiş əlavə sinonimlər: "TTQ, ТТГ = TSH" */
-function catalog_synonyms(): array
+/**
+ * Admin paneldə əlavə sinonimlər: "TTQ, ТТГ = TSH". Axtarışda yalnız təsdiqlənmiş siyahı (test_synonyms)
+ * işləyir; təklif olunanlar (test_synonyms_pending) laboratoriya təsdiqləyənə qədər işləmir.
+ */
+function catalog_synonyms(string $key = 'test_synonyms'): array
 {
     $out = [];
-    foreach (lines_to_array(setting('test_synonyms')) as $line) {
+    foreach (lines_to_array(setting($key)) as $line) {
         if (strpos($line, '=') === false) continue;
         [$aliases, $target] = array_map('trim', explode('=', $line, 2));
         if ($target === '') continue;
@@ -106,7 +125,7 @@ function catalog_search(string $q, int $limit = 50): array
             $score = 0;
             $short = strlen($t) <= 3; // qısa sorğu (INR, ALT) yalnız sözün əvvəlində axtarılır
             if ($short && $words === null) $words = ' ' . catalog_norm($it['name'] . ' ' . implode(' ', $it['syn']));
-            if ($it['k_name'] === $t || in_array($t, $it['k_abbr'], true)) $score = 100;
+            if ($it['k_name'] === $t || in_array($t, $it['k_abbr'], true) || ($it['k_code'] !== '' && $it['k_code'] === $t)) $score = 100;
             elseif (strpos($it['k_name'], $t) === 0) $score = 85;
             elseif (in_array($t, $it['k_syn'], true)) $score = 80;
             elseif ($short ? strpos($words, ' ' . $t) !== false : strpos($it['k_name'], $t) !== false) $score = 70;
@@ -173,7 +192,9 @@ function catalog_parse(string $pv): array
             $fields[] = [$label, $html];
         }
         $syn = [];
+        $code = '';
         foreach ($fields as [$lb, $h]) {
+            if (preg_match('/^(Test kodu|Kod|Test kod)$/u', $lb)) $code = trim(html_entity_decode(strip_tags($h), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
             if ($lb === 'Sinonim') {
                 foreach (preg_split('/[;,]+/', html_entity_decode(strip_tags($h), ENT_QUOTES | ENT_HTML5, 'UTF-8')) as $s) {
                     $s = catalog_nodash(trim(str_replace("\u{00AD}", '', $s), " \u{00A0}."));
@@ -185,7 +206,7 @@ function catalog_parse(string $pv): array
         if (preg_match('/^([^()]+?)\s*\(([^()]+)\)\s*$/u', $name, $pm)) {
             $abbr = [trim($pm[1]), trim($pm[2])];
         }
-        $items[] = ['name' => $name, 'syn' => $syn, 'abbr' => $abbr, 'fields' => array_values(array_filter($fields, fn($f) => $f[0] !== 'Sinonim'))];
+        $items[] = ['name' => $name, 'code' => $code, 'syn' => $syn, 'abbr' => $abbr, 'fields' => array_values(array_filter($fields, fn($f) => $f[0] !== 'Sinonim'))];
     }
     return $items;
 }
@@ -232,12 +253,7 @@ function catalog_sync(?callable $log = null): int
         for ($n = 2; isset($used[$s]); $n++) $s = $slug . '-' . $n;
         $used[$s] = 1;
         $it['slug'] = $s;
-        $it['k_name'] = catalog_compact($it['name']);
-        $it['k_abbr'] = array_values(array_filter(array_map('catalog_compact', $it['abbr'])));
-        $it['k_syn'] = array_values(array_filter(array_map('catalog_compact', $it['syn'])));
-        $use = '';
-        foreach ($it['fields'] as [$lb, $h]) if ($lb === 'İstifadəsi') $use = strip_tags($h);
-        $it['k_text'] = catalog_compact(mb_substr($use, 0, 400));
+        $it = catalog_index($it);
     }
     unset($it);
     $out = ['synced_at' => date('Y-m-d H:i:s'), 'source' => $base, 'count' => count($all), 'items' => $all];

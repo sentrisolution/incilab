@@ -46,7 +46,10 @@ return [
         'fields' => [
             ['name' => 'catalog_owner', 'label' => 'Kataloq məlumatlarının sahibi (məs. Keyfiyyət şöbəsi)', 'type' => 'text'],
             ['name' => 'catalog_reviewed', 'label' => 'Kataloqa son tibbi baxış tarixi (məs. 2026-12-08)', 'type' => 'text'],
-            ['name' => 'test_synonyms', 'label' => 'Əlavə sinonimlər, yalnız laboratoriyanın təsdiqlədikləri (hər sətir: "TTQ, ТТГ = TSH")', 'type' => 'lines'],
+            ['name' => 'test_synonyms', 'label' => 'Təsdiqlənmiş sinonimlər: saytda axtarışda işləyir (hər sətir: "TTQ, ТТГ = TSH")', 'type' => 'lines',
+             'hint' => 'Yalnız laboratoriyanın təsdiqlədiyi sətirləri bura yazın. Yoxlama: php app/catalog_check.php'],
+            ['name' => 'test_synonyms_pending', 'label' => 'Təklif olunan sinonimlər: təsdiq gözləyir, saytda işləmir', 'type' => 'lines',
+             'hint' => 'Laboratoriya sətri təsdiqlədikdən sonra onu yuxarıdakı siyahıya köçürün.'],
             ['name' => 'tests_external', 'label' => 'Kənar laboratoriyada icra edilən testlər (hər sətir bir test adı, kataloqdakı kimi)', 'type' => 'lines'],
             ['name' => 'tests_special', 'label' => 'Xüsusi qəbul şərti olan testlər (hər sətir bir test adı)', 'type' => 'lines'],
             ['name' => 'catalog_branch_note', 'label' => 'Test kartında "Qəbul edən filial" mətni', 'type' => 'textarea', 'i18n' => true],

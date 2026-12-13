@@ -448,14 +448,17 @@ s18('services_title', T('Analizlər və laborator müayinələr', 'Tests and lab
 s18('services_text', T('Tibbi biokimyadan tibbi genetikaya qədər laborator istiqamətlər bir ünvanda.',
                        'From medical biochemistry to medical genetics: laboratory fields under one roof.',
                        'От медицинской биохимии до медицинской генетики: лабораторные направления в одном месте.'))
-# Analiz kataloqu: yalnız laboratoriyanın təsdiqlədiyi sinonimlər (TTQ və ТТГ təsdiq gözləyir)
-S['test_synonyms'] = '\n'.join([
+# Analiz kataloqu: saytda yalnız təsdiqlənmiş sinonimlər işləyir. Aşağıdakılar təklifdir, laboratoriya
+# təsdiqləyəndə admin paneldə "Təsdiqlənmiş sinonimlər" siyahısına köçürülür.
+S['test_synonyms'] = ''
+S['test_synonyms_pending'] = '\n'.join([
     'TTQ, ТТГ, тиреотропный гормон = TSH',
     'ümumi qan, ümumi qan analizi, общий анализ крови, ОАК = tam qan sayılması',
     'qan şəkəri, şəkər, сахар, сахар крови = qlükoza',
     'D vitamini, витамин D, витамин Д = vitamin D',
     'kolesterin, kolesterol, холестерин, cholesterol = xolesterol',
     'PCR, ПЦР = PZR',
+    'glucose = qlükoza',
 ])
 S.update({'catalog_owner': '', 'catalog_reviewed': '', 'tests_external': '', 'tests_special': ''})
 s18('about_kicker', T('Biz kimik'))

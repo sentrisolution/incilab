@@ -24,3 +24,4 @@ interfeys tərcümələri, müraciətlər və randevular (CSV ixracı), media ki
 - `admin/`: admin panel, `install/`: quraşdırma və ilkin məzmun (`seed.json`)
 - İlkin məzmunu yeniləmək: `python3 install/make_seed.py` (`seed_i18n.py`, `seed_posts.py` faylları əsasında)
 - Köhnə statik URL-lər (`xeberler.html`, `en/index.html` və s.) yeni səhifələrə 301 ilə yönləndirilir.
+- Analiz axtarışının qəbul sınağı: `php app/catalog_check.php` (TSH, TTQ/ТТГ, ferritin, hs-CRP, diakritikasız yazılışlar və s.).

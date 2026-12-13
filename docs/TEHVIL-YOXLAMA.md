@@ -13,7 +13,7 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 08 | "Sağlamlığınıza bu gün diqqət edin" bloku səhifədə bir dəfə | Daxili səhifələr | Orta | Sentri | Hazır | Yan blok olan səhifədə footer bloku gizlənir |
 | 09 | Analiz axtarışı saytın daxilində, kataloq vahid mənbədən | /analizler | Yüksək | Sentri | Hazır | 1059 test, test.incilab.az ilə sinxron |
 | 09 | Ad, abreviatura, sinonim, AZ/EN/RU, diakritiksiz yazılışla axtarış | /analizler | Yüksək | Sentri | Hazır | TSH, ttq, ТТГ, ferritin, ферритин, hs-CRP, hscrp, glukoza, ümumi qan |
-| 09 | TTQ / ТТГ sinonimi | Admin: Parametrlər, Analiz kataloqu | Yüksək | Laboratoriya | Təsdiq | Sinonim əlavə edilib, laboratoriya təsdiqləməlidir |
+| 09 | TTQ / ТТГ sinonimi | Admin: Parametrlər, Analiz kataloqu | Yüksək | Laboratoriya | Təsdiq | "Təklif olunan sinonimlər" siyahısındadır, saytda işləmir; təsdiqdən sonra "Təsdiqlənmiş sinonimlər"ə köçürülür |
 | 09 | Pasiyent kartı və "Həkim və tərəfdaşlar üçün" hissəsi | Analiz kartı | Yüksək | Sentri | Hazır | Nümunə, hazırlıq, filial, müddət, müraciət düyməsi |
 | 09 | Kənar laboratoriya / xüsusi şərtli testlərin işarələnməsi | Admin: Parametrlər | Orta | Laboratoriya | Təsdiq | Siyahılar boşdur, laboratoriya doldurmalıdır |
 | 09 | Məlumat sahibi və son yoxlama tarixi | Admin: Parametrlər | Orta | Laboratoriya | Təsdiq | Sahələr var, doldurulmalıdır |
@@ -55,6 +55,11 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 17 | "4000+ test" və "10 istiqamət" mətnlərdən çıxarıldı | Slayd, SEO, üstünlüklər | Orta | Sentri | Hazır | Başqa müəssisənin göstəricisi ilə qarışmasın deyə |
 | 17 | 4000+ test və 50+ əməkdaş | Admin: Parametrlər, Statistika | Orta | Rəhbərlik | Təsdiq | Yalnız İnci Laboratoriyalarına aid və təsdiqlənmiş rəqəm yazılsın; o vaxta qədər göstərilmir |
 | 17 | Acıbadem Labmed əməkdaşlığının cari statusu | Admin: Tariximiz, Keyfiyyət | Orta | Rəhbərlik | Təsdiq | Yalnız tarixçədə 2019 hadisəsi kimi qalıb ("2002-ci ildən" ifadəsi çıxarıldı); keyfiyyət siyahısından götürüldü |
+| 18 | Test bələdçisi saytın əsas funksiyası: ana səhifədən axtarış, test.incilab.az-a keçid yoxdur, məlumat oradan sinxron olunur | Ana səhifə, /analizler | Yüksək | Sentri | Hazır | Saytda kənar kataloqa aparan link qalmayıb |
+| 18 | Axtarış: ad, qısaltma, sinonim, test kodu (kataloqda olarsa), AZ/RU yazılış, diakritikasız | /analizler | Yüksək | Sentri | Hazır | `php app/catalog_check.php`: 22 sorğu, xəta 0 |
+| 18 | Sinonimlər: yalnız təsdiqlənmiş siyahı işləyir, təkliflər ayrıca siyahıda | Admin: Parametrlər | Yüksək | Sentri | Hazır | TTQ, ТТГ, тиреотропный гормон, glucose təsdiq gözləyir; təsdiqdən sonra sınaq tam keçir |
+| 18 | Sinonim təklifləri (TTQ, ТТГ, ümumi qan, şəkər, D vitamini, kolesterin, PCR, glucose) | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | |
+| 18 | Test kodu və EN/RU adları kataloqda yoxdur | test.incilab.az | Orta | Kataloq komandası | Gözləyir | "Test kodu" sahəsi əlavə edilsə sayt avtomatik axtarır |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
@@ -74,7 +79,7 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 
 ## 3. Kənar komandalara bildiriş
 
-- **Kataloq komandası (test.incilab.az):** səhifə `lang="en"` elan edir, mətn isə azərbaycancadır. Ekran oxuyucular mətni səhv tələffüz edir; `lang="az"` olmalıdır. EN/RU sorğuları da AZ mətn qaytarır.
+- **Kataloq komandası (test.incilab.az):** səhifə `lang="en"` elan edir (13.12.2026 yenidən yoxlanıldı: /az səhifəsi hələ də `<html lang="en">`), mətn isə azərbaycancadır. Ekran oxuyucular mətni səhv tələffüz edir; `lang="az"` olmalıdır. EN/RU sorğuları da AZ mətn qaytarır.
 - **Kataloqda olmayan məlumat:** test kodu, kateqoriya, qiymət, qəbul edən filial, əksər testlər üçün nəticə müddəti. Bunlar əlavə edilsə sayt avtomatik göstərəcək; hazırda admin paneldəki ümumi qeydlər işlədilir.
 - **Kataloqda tapılmayan testlər:** anti-dsDNA, sidik / qan / nəcis kulturası, HE4, vankomisin, ikili / üçlü test, sitoloji və histopatoloji müayinə. Bu testlər varsa kataloqa əlavə edilməlidir.
 
