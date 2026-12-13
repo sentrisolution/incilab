@@ -348,30 +348,29 @@ for i, (img, album, cap, alt, ctx, home, st) in enumerate(GALLERY, 1):
 # ------------------------------------------------------------------ FAQ
 FAQS = [
     (T('Analiz verməzdən əvvəl necə hazırlaşmalıyam?', 'How should I prepare before a test?', 'Как подготовиться к сдаче анализов?'),
-     T('Əksər qan analizləri üçün səhər saatlarında, 8-12 saatlıq aclıqdan sonra gəlmək tövsiyə olunur. Su içmək olar. Hər testin xüsusi hazırlıq qaydalarını analiz axtarışında testin kartından və ya qaynar xətt *1113-dən öyrənə bilərsiniz.',
-       'For most blood tests we recommend coming in the morning after 8-12 hours of fasting. You may drink water. Specific preparation rules for each test are on its card in the test search or available via the *1113 hotline.',
-       'Для большинства анализов крови рекомендуется приходить утром натощак (8-12 часов без еды). Воду пить можно. Правила подготовки к каждому тесту есть в справочнике тестов или на горячей линии *1113.')),
+     T('Hazırlıq analizə görə fərqlənir: bəzi testlər aclıq, bəziləri müəyyən vaxt və ya dərman qəbuluna fasilə tələb edə bilər. Hər analizin hazırlıq qaydası analiz axtarışında onun kartında göstərilir; kartda qeyd yoxdursa, qaynar xətt vasitəsilə dəqiqləşdirin. Dərmanı həkiminizlə məsləhətləşmədən dayandırmayın.',
+       'Preparation depends on the test: some need fasting, others a particular time or a break from medicines. The preparation for each test is shown on its card in the test search; if nothing is listed, please check with our hotline. Do not stop a medicine without talking to your doctor.',
+       'Подготовка зависит от анализа: для одних нужно голодание, для других определённое время или перерыв в приёме лекарств. Правила подготовки указаны в карточке анализа в поиске; если их нет, уточните по горячей линии. Не прекращайте приём лекарств без консультации с врачом.')),
     (T('Nəticələr nə vaxt hazır olur?', 'When will my results be ready?', 'Когда будут готовы результаты?'),
-     T('Rutin analizlərin nəticələri adətən həmin gün hazır olur. Spesifik testlərin müddəti test bələdçisində göstərilib. Nəticə hazır olduqda onu onlayn yoxlaya bilərsiniz.',
-       'Routine test results are usually ready the same day. Turnaround times for specialised tests are listed in the test guide. You can check your results online as soon as they are ready.',
-       'Результаты рутинных анализов обычно готовы в тот же день. Сроки для специализированных тестов указаны в справочнике тестов. Готовый результат можно проверить онлайн.')),
+     T('Müddət analizə görə dəyişir. Kataloqda göstərilibsə analizin kartında yazılır, göstərilməyibsə nümunə verərkən sizə bildirilir. Nəticə hazır olduqda onu onlayn yoxlaya bilərsiniz.',
+       'The time depends on the test. If the catalogue lists it, it is shown on the test card; otherwise you are told when you give the sample. You can check your result online when it is ready.',
+       'Срок зависит от анализа. Если он указан в каталоге, он есть в карточке анализа; если нет, его сообщат при сдаче образца. Готовый результат можно проверить онлайн.')),
     (T('Evdə nümunə alma xidmətindən necə istifadə edə bilərəm?', 'How do I book home sampling?', 'Как заказать забор анализов на дому?'),
-     T('Randevu formasında "Evdə nümunə alma" seçimini qeyd edin və ya *1113-ə zəng edin. Mütəxəssisimiz razılaşdırılmış vaxtda ünvanınıza gələcək.',
-       'Tick "Home sampling" in the booking form or call *1113. Our specialist will come to your address at the agreed time.',
-       'Отметьте «Забор на дому» в форме записи или позвоните по номеру *1113. Наш специалист приедет по вашему адресу в согласованное время.')),
+     T('"Evdə nümunə alma" səhifəsindəki müraciət formasını doldurun və ya qaynar xəttə zəng edin. Operator analizləri, ünvanı, vaxtı, hazırlığı və tarifi sizinlə dəqiqləşdirir.',
+       'Fill in the request form on the "Home sampling" page or call our hotline. The operator confirms the tests, address, time, preparation and price with you.',
+       'Заполните форму заявки на странице «Забор на дому» или позвоните на горячую линию. Оператор уточнит анализы, адрес, время, подготовку и стоимость.')),
     (T('Nəticəmi onlayn necə görə bilərəm?', 'How can I see my results online?', 'Как посмотреть результаты онлайн?'),
-     T('Saytın yuxarı hissəsindəki "Onlayn nəticə" bölməsinə daxil olun və nümunə verərkən sizə təqdim olunan məlumatlarla nəticənizi yoxlayın.',
-       'Open "Online results" at the top of the site and check your result with the details you were given when your sample was taken.',
-       'Перейдите в раздел «Результаты онлайн» вверху сайта и проверьте результат по данным, которые вы получили при сдаче анализа.')),
+     T('Onlayn nəticə ayrıca portalda yerləşir. Saytın yuxarısındakı "Onlayn nəticə" düyməsi və ya aşağıdakı keçidlə portala keçin və nümunə verərkən sizə təqdim olunan məlumatlarla nəticənizi yoxlayın.',
+       'Online results are on a separate portal. Use the "Online results" button at the top of the site or the link below, and sign in with the details you were given when your sample was taken.',
+       'Онлайн-результаты находятся на отдельном портале. Перейдите по кнопке «Результаты онлайн» вверху сайта или по ссылке ниже и введите данные, полученные при сдаче образца.')),
 ]
 LINK_T = {'tests': {'az': 'Analiz axtarışı', 'en': 'Find a test', 'ru': 'Поиск анализов'},
-          'home': {'az': 'Evdə nümunə alma', 'en': 'Home sampling', 'ru': 'Забор на дому'},
-          'results': {'az': 'Pasiyentlər üçün', 'en': 'For patients', 'ru': 'Для пациентов'}}
+          'home': {'az': 'Evdə nümunə üçün müraciət', 'en': 'Request home sampling', 'ru': 'Заявка на забор на дому'}}
 FAQ_LINKS = [
     {l: f'<a href="{U(l, "tests")}">{LINK_T["tests"][l]}</a>' for l in ('az', 'en', 'ru')},
-    {l: f'<a href="{U(l, "tests")}">{LINK_T["tests"][l]}</a>' for l in ('az', 'en', 'ru')},
-    {l: f'<a href="{{{{BASE}}}}{LP[l]}/{C.HOME_SAMPLING["slug"][l]}">{LINK_T["home"][l]}</a>' for l in ('az', 'en', 'ru')},
-    {l: f'<a href="{{{{BASE}}}}{LP[l]}/{C.INDIVIDUAL["slug"][l]}">{LINK_T["results"][l]}</a>' for l in ('az', 'en', 'ru')},
+    {l: f'<a href="{U(l, "tests")}">{LINK_T["tests"][l]}</a> · [netice-portali]' for l in ('az', 'en', 'ru')},
+    {l: f'<a href="{{{{BASE}}}}{LP[l]}/{C.HOME_SAMPLING["slug"][l]}#muraciet">{LINK_T["home"][l]}</a>' for l in ('az', 'en', 'ru')},
+    {l: '[netice-portali]' for l in ('az', 'en', 'ru')},
 ]
 for i, (q, a) in enumerate(FAQS, 1):
     row = {'sort': i, 'status': 1}

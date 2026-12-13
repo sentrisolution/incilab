@@ -247,7 +247,8 @@ return [
         'list' => ['question', 'sort', 'status'],
         'fields' => [
             ['name' => 'question', 'label' => 'Sual', 'type' => 'text', 'i18n' => true, 'required' => true],
-            ['name' => 'answer', 'label' => 'Cavab', 'type' => 'html', 'i18n' => true, 'mini' => true],
+            ['name' => 'answer', 'label' => 'Cavab', 'type' => 'html', 'i18n' => true, 'mini' => true,
+             'hint' => 'Hər cavabın sonunda aidiyyəti səhifəyə keçid verin. [netice-portali] yazsanız, Parametrlərdəki onlayn nəticə ünvanına keçid qoyulur.'],
             $sort, $status,
         ],
     ],

@@ -10,7 +10,7 @@ require ROOT . '/templates/partials/page-hero.php';
       <?php foreach ($faqs as $i => $f): ?>
         <details class="faq__item reveal"<?= $i === 0 ? ' open' : '' ?>>
           <summary><span><?= e(tr($f, 'question')) ?></span><i><?= icon('plus') ?></i></summary>
-          <div class="faq__a prose"><?= tr($f, 'answer') ?></div>
+          <div class="faq__a prose"><?= faq_answer($f) ?></div>
         </details>
       <?php endforeach; ?>
     </div>

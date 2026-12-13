@@ -185,6 +185,17 @@ function site_stats(): array
     return $out;
 }
 
+/** FAQ cavabı: [netice-portali] onlayn nəticə portalına keçidlə əvəz olunur (ünvan yoxdursa silinir). */
+function faq_answer(array $f): string
+{
+    $html = tr($f, 'answer');
+    if (strpos($html, '[netice-portali]') === false) return $html;
+    $url = setting('results_url');
+    $link = $url ? '<a href="' . e($url) . '" target="_blank" rel="noopener">' . e(t('online_results')) . '<span class="sr-only"> (' . e(t('new_window')) . ')</span></a>' : '';
+    $html = str_replace('[netice-portali]', $link, $html);
+    return preg_replace(['#\s*·\s*</p>#u', '#<p>\s*</p>#u'], ['</p>', ''], $html);
+}
+
 /** Səhifə mətnindəki [tarixce] və [standartlar] yerinə ayrıca bölmələrdən idarə olunan bloklar qoyulur. */
 function page_blocks(string $html): string
 {
@@ -543,7 +554,7 @@ function site_faq(): void
     $faqs = active_rows('faqs');
     $schema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => []];
     foreach ($faqs as $f) {
-        $schema['mainEntity'][] = ['@type' => 'Question', 'name' => tr($f, 'question'), 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags(tr($f, 'answer'))]];
+        $schema['mainEntity'][] = ['@type' => 'Question', 'name' => tr($f, 'question'), 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags(faq_answer($f))]];
     }
     render('faq', ['faqs' => $faqs], [
         'title' => page_title(t('faq')),

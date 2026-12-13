@@ -91,6 +91,10 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 23 | Prenatal skrininq testləri (ikili, üçlü test, hamiləlikdə AFP) | test.incilab.az | Orta | Kataloq komandası | Gözləyir | Kataloqa əlavə edilsə xidmət siyahısına salınacaq |
 | 24 | Mikrobiologiya: "kultural müayinə (mikrobioloji əkmə)"; molekulyar: ilk istifadədə "polimeraza zəncir reaksiyası (PZR; PCR)", sərhəd: yalnız infeksiyaların molekulyar diaqnostikası | /xidmetler | Orta | Sentri | Hazır | Saytda "əkmə üsulu" qalmayıb |
 | 24 | Ana səhifədə slayd və xidmətlər mətnindəki xidmət adları öz səhifələrinə keçiddir (şəkilçi və RU hallanma ilə) | Ana səhifə | Orta | Sentri | Hazır | 3 dildə yoxlanılıb |
+| 25 | Evdə nümunə: ayrıca səhifə və birbaşa müraciət forması (ana səhifə, menyu, pasiyentlər səhifəsi, FAQ oraya aparır); ərazi, saatlar, əvvəlcədən müraciət, tarif, mümkün olmayan hallar | /evde-numune | Yüksək | Sentri | Hazır | Köhnə "Fərdi xidmətlər" keçidi qalmayıb |
+| 25 | Evdə nümunə: konkret xidmət ərazisi, gəliş saatları, tarif | /evde-numune | Yüksək | Rəhbərlik | Təsdiq | Hazırda "müraciət zamanı operator dəqiqləşdirir" |
+| 25 | Suallar: nəticə gecikəndə, başqa filial, uşaqlar, ödəniş, şikayət; hər cavabda aidiyyəti səhifəyə keçid; təsdiqlənməmiş iddialar (aclıq saatı, "həmin gün hazır", "istənilən filialda") çıxarıldı | /suallar | Yüksək | Sentri | Hazır | Admin: [netice-portali] qısa kodu |
+| 25 | Ödəniş üsulları, uşaqlardan nümunə alınan filial, şikayətə cavab müddəti | /suallar | Orta | Rəhbərlik | Təsdiq | Təsdiqlənsə cavablara yazılacaq |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
