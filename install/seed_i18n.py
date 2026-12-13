@@ -100,7 +100,7 @@ TR = {
     "Tibbi biokimya": ("Медицинская биохимия", "Medical biochemistry"),
     "Qan və digər bioloji mayelərdə qlükoza, lipidlər, fermentlər, qaraciyər və böyrək göstəriciləri kimi biokimyəvi parametrlərin təyini.": ("Определение биохимических показателей в крови и других биологических жидкостях: глюкоза, липиды, ферменты, печёночные и почечные показатели.", "Measurement of biochemical markers in blood and other body fluids, such as glucose, lipids, enzymes, and liver and kidney function."),
     "İmmunologiya": ("Иммунология", "Immunology"),
-    "İmmun sistemin vəziyyətinin, autoimmun xəstəliklərin və infeksiyalara qarşı antitellərin müayinəsi.": ("Исследование состояния иммунной системы, аутоиммунных заболеваний и антител к инфекциям.", "Testing of immune status, autoimmune diseases and antibodies to infections."),
+    "İmmun sistemin vəziyyətinin, autoimmun xəstəliklərin və infeksiyalara qarşı anticisimlərin müayinəsi.": ("Исследование состояния иммунной системы, аутоиммунных заболеваний и антител к инфекциям.", "Testing of immune status, autoimmune diseases and antibodies to infections."),
     "Patologiya": ("Патология", "Pathology"),
     "Toxuma və hüceyrə nümunələrinin histoloji və sitoloji müayinəsi ilə dəqiq diaqnoz.": ("Точный диагноз на основе гистологического и цитологического исследования тканей и клеток.", "Accurate diagnosis through histological and cytological examination of tissue and cell samples."),
     "Hematologiya və hemostaz": ("Гематология и гемостаз", "Haematology and haemostasis"),

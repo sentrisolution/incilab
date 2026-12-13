@@ -248,6 +248,57 @@ function catalog_review(array $it): array
     return ['owner' => setting('catalog_owner'), 'date' => setting('catalog_reviewed'), 'own' => false];
 }
 
+/** Sorğunun kataloqdakı əsas testi (yalnız etibarlı uyğunluq: ad, qısaltma, sinonim) */
+function catalog_resolve(string $q): ?array
+{
+    static $cache = [];
+    if (!array_key_exists($q, $cache)) {
+        $r = catalog_search($q, 1);
+        $cache[$q] = ($r && $r[0]['score'] >= 70) ? $r[0] : null;
+    }
+    return $cache[$q];
+}
+
+/** Kataloq sahəsinin düz mətni */
+function catalog_field(array $it, string $label): string
+{
+    foreach ($it['fields'] as [$lb, $h]) {
+        if ($lb === $label) return trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags(str_replace('&shy;', '', $h)), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+    }
+    return '';
+}
+
+/**
+ * Xidmət sahəsinin kateqoriyası: səhifənin "Əsas analizlər" siyahısındakı keçidlər (?q=...) kataloqda həll olunur.
+ * Kataloqda kateqoriya sahəsi olmadığı üçün kateqoriya laboratoriyanın təsdiqlədiyi bu siyahıdır.
+ * @return array<int, array{label:string, q:string, item:?array}>
+ */
+function service_main_tests(array $s): array
+{
+    $html = tr($s, 'content');
+    if (!preg_match_all('#<a href="[^"]*\?q=([^"]+)">(.*?)</a>#u', $html, $mm, PREG_SET_ORDER)) return [];
+    $out = [];
+    foreach ($mm as $m) {
+        $q = urldecode(html_entity_decode($m[1]));
+        $out[] = ['label' => strip_tags($m[2]), 'q' => $q, 'item' => catalog_resolve($q)];
+    }
+    return $out;
+}
+
+/** Xidmət səhifəsində analiz keçidləri birbaşa test kartına aparır, yanında nümunə və hazırlıq kataloqdan göstərilir */
+function service_enrich(string $html): string
+{
+    return preg_replace_callback('#<li><a href="([^"]*)\?q=([^"]+)">(.*?)</a></li>#u', function ($m) {
+        $it = catalog_resolve(urldecode(html_entity_decode($m[2])));
+        if (!$it) return $m[0];
+        $meta = [];
+        if ($v = catalog_field($it, 'Nümunə növü')) $meta[] = '<span>' . e(t('tf_sample')) . ': ' . e(str_limit($v, 60)) . '</span>';
+        $prep = catalog_field($it, 'Xəstənin hazırlanması');
+        $meta[] = '<span>' . e(t('tf_prep')) . ': ' . e($prep !== '' ? str_limit($prep, 140) : t('svc_prep_card')) . '</span>';
+        return '<li><a href="' . e(url('tests', $it['slug'])) . '">' . $m[3] . '</a><small class="svc-test__meta" lang="az">' . implode('', $meta) . '</small></li>';
+    }, $html);
+}
+
 /** Saytın yazı qaydası: uzun tire işlədilmir */
 function catalog_nodash(string $s): string
 {

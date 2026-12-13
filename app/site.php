@@ -217,6 +217,11 @@ function find_by_slug(string $table, string $slug): ?array
             if ($row) break;
         }
     }
+    if (!$row) {
+        // 13.12.2026-yə qədər seed "İ" hərfini "i-" kimi yazırdı (i-nci, i-mmunologiya): köhnə ünvan kanonikə yönlənir
+        $fixed = str_replace(['i-nci', 'i-mmun'], ['inci', 'immun'], $slug);
+        if ($fixed !== $slug) return find_by_slug($table, $fixed);
+    }
     return $row;
 }
 
@@ -463,6 +468,14 @@ function site_tests(): void
     require_once ROOT . '/app/catalog.php';
     $q = trim(mb_substr((string)($_GET['q'] ?? ''), 0, 80));
     $results = $q !== '' ? catalog_search($q, 60) : [];
+    // Xidmət sahəsinin kateqoriyası: /analizler?xidmet=<xidmətin slug-u>
+    $svc = null; $svcTests = [];
+    $xs = trim((string)($_GET['xidmet'] ?? ''));
+    if ($q === '' && $xs !== '') {
+        $l = lang();
+        $svc = DB::row("SELECT * FROM services WHERE status = 1 AND slug_$l = ? LIMIT 1", [$xs]);
+        if ($svc) $svcTests = service_main_tests($svc);
+    }
     if (($_GET['format'] ?? '') === 'json') {
         header('Content-Type: application/json; charset=utf-8');
         header('Cache-Control: public, max-age=600');
@@ -473,8 +486,8 @@ function site_tests(): void
         echo json_encode(['q' => $q, 'items' => $out, 'more' => count($results) > 8 ? url('tests', null, null, ['q' => $q]) : null], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
         return;
     }
-    render('tests', ['q' => $q, 'results' => $results, 'catalog' => catalog_data()], [
-        'title' => page_title(t('tests_title')),
+    render('tests', ['q' => $q, 'results' => $results, 'catalog' => catalog_data(), 'svc' => $svc, 'svcTests' => $svcTests], [
+        'title' => page_title($svc ? tr($svc, 'title') . ': ' . t('tests_title') : t('tests_title')),
         'desc' => t('tests_text'),
         'alt' => alt_route('tests'),
         'noindex' => $q !== '',

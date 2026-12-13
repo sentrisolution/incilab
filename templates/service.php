@@ -10,7 +10,8 @@ $cq = trim((string)$s['catalog_query']);
   <div class="container with-aside">
     <article class="prose reveal">
       <?php if ($s['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($s['image'])) ?>" alt="" width="1200" height="675" decoding="async"></figure><?php endif; ?>
-      <?= tr($s, 'content') ?>
+      <?php require_once ROOT . '/app/catalog.php'; ?>
+      <div class="svc-content"><?= service_enrich(tr($s, 'content')) ?></div>
       <?php if ($branchRows): ?>
       <h2><?= e(t('where_to_apply')) ?></h2>
       <ul class="br-mini">
@@ -22,7 +23,7 @@ $cq = trim((string)$s['catalog_query']);
       <p><a class="link-arrow" href="<?= e(url('branches')) ?>"><?= e(t('branches')) ?><?= icon('arrow-right') ?></a></p>
       <?php endif; ?>
       <div class="btn-row">
-        <a class="btn btn--primary" href="<?= e(url('tests', null, null, $cq !== '' ? ['q' => $cq] : [])) ?>"><?= icon('clipboard') ?><?= e(t('service_tests')) ?></a>
+        <?php if (array_filter(service_main_tests($s), fn($x) => $x['item'])): ?><a class="btn btn--primary" href="<?= e(url('tests', null, null, ['xidmet' => tr($s, 'slug')])) ?>"><?= icon('clipboard') ?><?= e(t('service_tests')) ?></a><?php endif; ?>
         <a class="btn btn--line" href="<?= e(url('appointment', null, null, ['s' => tr($s, 'title')])) ?>"><?= icon('calendar-check') ?><?= e(t('appointment')) ?></a>
       </div>
     </article>

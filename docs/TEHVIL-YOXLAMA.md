@@ -71,6 +71,14 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 20 | Məlumat sahibi, son baxış tarixi, qəbul meyarlarını təsdiqləyən | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | Boşdur; meyarlar hazırda "Mənbə: laboratoriyanın test kataloqu" kimi göstərilir |
 | 20 | Klinik əlaqə telefonu, e-poçtu, cavab verən və saatlar | Admin: Parametrlər | Yüksək | Laboratoriya | Təsdiq | Boşdur; ümumi e-poçt və "Həkimlər üçün" səhifəsi göstərilir |
 | 20 | Daxili test kodu | test.incilab.az | Yüksək | Kataloq komandası | Gözləyir | Kartda "kataloqda hələ kod yoxdur" yazılır; sahə əlavə edilsə avtomatik |
+| 21 | Xidmət səhifələrində "Əsas analizlər" birbaşa test kartına aparır, yanında nümunə növü və hazırlıq kataloqdan | /xidmetler | Yüksək | Sentri | Hazır | 10 sahədə 74 keçidin hamısı kataloqda tapılır |
+| 21 | "Bu sahənin analizləri" ümumi kataloq əvəzinə sahənin kateqoriyasını açır (/analizler?xidmet=...) | /xidmetler, /analizler | Yüksək | Sentri | Hazır | Kataloqda kateqoriya sahəsi yoxdur: kateqoriya "Əsas analizlər" siyahısıdır; əsas analizi olmayan sahədə (Patologiya) düymə gizlidir |
+| 21 | Biokimya: test qrupları və testə görə hazırlıq; ümumi "8-12 saat aclıq" cümləsi götürüldü | /xidmetler/tibbi-biokimya | Yüksək | Sentri | Hazır | Hazırlıq kataloqdan; 16 testdən 5-də kataloqda hazırlıq qeyd olunub |
+| 21 | İmmunologiya: autoanticisim, immunoqlobulin, seroloji ayrı qruplar, "anticisim" termini | /xidmetler/immunologiya | Yüksək | Sentri | Hazır | Saytda və kataloqda "antitel" yoxdur |
+| 21 | Dəqiqləşdirilən keçidlər: ANA, Bilirubin (Total), Rubella IgM və IgG (avidlik deyil), Kistik fibroz mutasiya (bağlantı deyil) | /xidmetler | Orta | Sentri | Hazır | |
+| 21 | İmmunologiya ünvanı /xidmetler/immunologiya ("i-mmunologiya" xətası), xəbər slug-larında "i-nci" | /xidmetler, /xeberler | Orta | Sentri | Hazır | Köhnə ünvanlar 301 ilə yönlənir |
+| 21 | Xidmət səhifələrinin əsas analiz siyahıları və test qrupları | /xidmetler | Yüksək | Laboratoriya | Təsdiq | |
+| 21 | Biokimya testlərinin çoxunda kataloqda hazırlıq qeyd olunmayıb (HbA1c, HDL, ALT, kreatinin və s.) | test.incilab.az | Orta | Kataloq komandası | Gözləyir | Kartda "müraciət zamanı dəqiqləşdirin" yazılır |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |

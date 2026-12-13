@@ -1,6 +1,6 @@
 <?php
 defined('ROOT') || exit;
-/** @var string $q @var array $results @var array $catalog */
+/** @var string $q @var array $results @var array $catalog @var array|null $svc @var array $svcTests */
 $heroTitle = t('tests_title'); $heroKicker = t('test_guide'); $heroText = t('tests_text'); $crumbs = [t('tests_title') => null];
 require ROOT . '/templates/partials/page-hero.php';
 $ext = catalog_flagged('tests_external');
@@ -41,7 +41,32 @@ $examples = ['TSH', 'Ferritin', 'hs-CRP', 'Vitamin D', 'HbA1c'];
       </ul>
     <?php endif; ?>
 
-    <?php if ($q === ''): $groups = catalog_groups(); ?>
+    <?php if (!empty($svc)): $cq = trim((string)$svc['catalog_query']); ?>
+      <div class="svc-cat">
+        <h2 class="search-count"><?= e(tr($svc, 'title')) ?>: <?= e(t('svc_cat_title')) ?></h2>
+        <p class="tcat__text"><?= e(t('svc_cat_text')) ?> <a href="<?= e(item_url('services', $svc)) ?>"><?= e(tr($svc, 'title')) ?></a></p>
+        <ul class="tlist">
+          <?php foreach ($svcTests as $st): $r = $st['item']; ?>
+            <li class="tlist__item">
+              <?php if ($r): $sample = catalog_field($r, 'Nümunə növü'); $prep = catalog_field($r, 'Xəstənin hazırlanması'); ?>
+              <a href="<?= e(url('tests', $r['slug'])) ?>">
+                <b><?= e($r['name']) ?></b>
+                <span class="tlist__meta">
+                  <?php if ($sample): ?><em><?= icon('tube', 'ic ic--xs') ?><?= e(str_limit($sample, 60)) ?></em><?php endif; ?>
+                  <?php if (in_array($r['k_name'], $ext, true)): ?><em class="badge badge--warn"><?= e(t('test_external')) ?></em><?php endif; ?>
+                  <?php if (in_array($r['k_name'], $spec, true)): ?><em class="badge badge--warn"><?= e(t('test_special')) ?></em><?php endif; ?>
+                </span>
+                <span><?= e(t('tf_prep')) ?>: <?= e($prep !== '' ? str_limit($prep, 160) : t('svc_prep_card')) ?></span>
+              </a>
+              <?php else: ?>
+              <a href="<?= e(url('tests', null, null, ['q' => $st['q']])) ?>"><b><?= e($st['label']) ?></b><span><?= e(t('svc_not_resolved')) ?></span></a>
+              <?php endif; ?>
+            </li>
+          <?php endforeach; ?>
+        </ul>
+        <?php if ($cq !== ''): ?><p><a class="link-arrow" href="<?= e(url('tests', null, null, ['q' => $cq])) ?>"><?= e(sprintf(t('svc_cat_more'), $cq)) ?><?= icon('arrow-right') ?></a></p><?php endif; ?>
+      </div>
+    <?php elseif ($q === ''): $groups = catalog_groups(); ?>
       <div class="tcat">
         <h2 class="tcat__title"><?= e(t('tests_catalog_title')) ?></h2>
         <p class="tcat__text"><?= e(sprintf(t('tests_catalog_text'), count($catalog['items']))) ?></p>

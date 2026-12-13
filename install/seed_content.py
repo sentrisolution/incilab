@@ -41,14 +41,14 @@ SERVICES = [
             ({'az': 'Lipid profili', 'en': 'Lipid profile', 'ru': 'Липидный профиль'},
              [('Ümumi xolesterol', 'Total cholesterol', 'Общий холестерин', 'xolesterol'), ('LDL xolesterol', 'LDL cholesterol', 'Холестерин ЛПНП', 'LDL xolesterol'), ('HDL xolesterol', 'HDL cholesterol', 'Холестерин ЛПВП', 'HDL'), ('Triqliseridlər', 'Triglycerides', 'Триглицериды', 'triqliserid')]),
             ({'az': 'Qaraciyər və böyrək göstəriciləri', 'en': 'Liver and kidney markers', 'ru': 'Показатели печени и почек'},
-             [('ALT', 'ALT', 'АЛТ', 'ALT'), ('AST', 'AST', 'АСТ', 'AST'), ('GGT', 'GGT', 'ГГТ', 'GGT'), ('Bilirubin', 'Bilirubin', 'Билирубин', 'bilirubin'), ('Kreatinin', 'Creatinine', 'Креатинин', 'kreatinin'), ('Urea nitrogeni', 'Urea nitrogen', 'Азот мочевины', 'urea')]),
+             [('ALT', 'ALT', 'АЛТ', 'ALT'), ('AST', 'AST', 'АСТ', 'AST'), ('GGT', 'GGT', 'ГГТ', 'GGT'), ('Bilirubin', 'Bilirubin', 'Билирубин', 'BİLİRUBİN (Total)'), ('Kreatinin', 'Creatinine', 'Креатинин', 'kreatinin'), ('Urea nitrogeni', 'Urea nitrogen', 'Азот мочевины', 'urea')]),
             ({'az': 'Minerallar və vitaminlər', 'en': 'Minerals and vitamins', 'ru': 'Минералы и витамины'},
              [('Dəmir', 'Iron', 'Железо', 'dəmir'), ('Ferritin', 'Ferritin', 'Ферритин', 'ferritin'), ('D vitamini', 'Vitamin D', 'Витамин D', 'vitamin D'), ('B12 vitamini', 'Vitamin B12', 'Витамин B12', 'B12')]),
         ],
         'notes': {
-            'az': ['Əksər biokimyəvi analizlər üçün nümunə səhər, 8-12 saatlıq aclıqdan sonra verilir. Su içmək olar.', 'Hər analizin hazırlıq qaydası onun kartında göstərilir; qəbul etdiyiniz dərmanları nümunə verərkən bildirin.'],
-            'en': ['For most biochemistry tests the sample is taken in the morning after 8 to 12 hours of fasting. You may drink water.', 'Preparation for each test is shown on its card; tell us about any medicines you take when giving the sample.'],
-            'ru': ['Для большинства биохимических анализов образец сдают утром натощак, через 8-12 часов после еды. Воду пить можно.', 'Подготовка к каждому анализу указана в его карточке; сообщите о принимаемых лекарствах при сдаче образца.'],
+            'az': ['Hazırlıq testə görə fərqlənir: aclıq müddəti və digər şərtlər yuxarıda hər analizin yanında kataloqdan göstərilib. Kataloqda hazırlıq qeyd olunmayıbsa, müraciət zamanı dəqiqləşdirin.', 'Qəbul etdiyiniz dərmanları nümunə verərkən bildirin.'],
+            'en': ['Preparation differs by test: fasting time and other conditions are shown next to each test above, from the catalogue. If the catalogue lists none, please check when you apply.', 'Tell us about any medicines you take when giving the sample.'],
+            'ru': ['Подготовка зависит от анализа: длительность голодания и другие условия указаны выше рядом с каждым анализом по данным каталога. Если в каталоге подготовка не указана, уточните при обращении.', 'Сообщите о принимаемых лекарствах при сдаче образца.'],
         },
     },
     {
@@ -66,11 +66,11 @@ SERVICES = [
         },
         'groups': [
             ({'az': 'Autoanticisimlər', 'en': 'Autoantibodies', 'ru': 'Аутоантитела'},
-             [('ANA (antinuklear anticisim)', 'ANA (antinuclear antibody)', 'ANA (антинуклеарные антитела)', 'ANA'), ('Anti-CCP', 'Anti-CCP', 'Анти-CCP', 'anti-CCP'), ('ENA paneli', 'ENA panel', 'Панель ENA', 'ENA'), ('Toxuma transqlütaminaza anticisimi IgA', 'Tissue transglutaminase antibody IgA', 'Антитела к тканевой трансглутаминазе IgA', 'transqlütaminaza')]),
+             [('ANA (antinuklear anticisim)', 'ANA (antinuclear antibody)', 'ANA (антинуклеарные антитела)', 'ANTİ-NUKLEAR ANTİCİSİM'), ('Anti-CCP', 'Anti-CCP', 'Анти-CCP', 'anti-CCP'), ('ENA paneli', 'ENA panel', 'Панель ENA', 'ENA'), ('Toxuma transqlütaminaza anticisimi IgA', 'Tissue transglutaminase antibody IgA', 'Антитела к тканевой трансглутаминазе IgA', 'transqlütaminaza')]),
             ({'az': 'İmmunoqlobulinlər', 'en': 'Immunoglobulins', 'ru': 'Иммуноглобулины'},
              [('İmmunoqlobulin A (IgA)', 'Immunoglobulin A (IgA)', 'Иммуноглобулин A (IgA)', 'IgA'), ('İmmunoqlobulin G (IgG)', 'Immunoglobulin G (IgG)', 'Иммуноглобулин G (IgG)', 'IgG'), ('İmmunoqlobulin M (IgM)', 'Immunoglobulin M (IgM)', 'Иммуноглобулин M (IgM)', 'IgM'), ('Ümumi IgE', 'Total IgE', 'Общий IgE', 'IgE')]),
             ({'az': 'Seroloji müayinələr', 'en': 'Serology', 'ru': 'Серологические исследования'},
-             [('HBsAg (hepatit B səthi antigeni)', 'HBsAg (hepatitis B surface antigen)', 'HBsAg (поверхностный антиген гепатита B)', 'HBsAg'), ('Anti-HCV', 'Anti-HCV', 'Анти-HCV', 'anti-HCV'), ('Rubella anticisimləri', 'Rubella antibodies', 'Антитела к краснухе', 'rubella'), ('Toksoplazma anticisimləri', 'Toxoplasma antibodies', 'Антитела к токсоплазме', 'toksoplazma anticisimləri')]),
+             [('HBsAg (hepatit B səthi antigeni)', 'HBsAg (hepatitis B surface antigen)', 'HBsAg (поверхностный антиген гепатита B)', 'HBsAg'), ('Anti-HCV', 'Anti-HCV', 'Анти-HCV', 'anti-HCV'), ('Rubella anticisimləri', 'Rubella antibodies', 'Антитела к краснухе', 'RUBELLA ANTİCİSİMLƏRİ IgM və IgG'), ('Toksoplazma anticisimləri', 'Toxoplasma antibodies', 'Антитела к токсоплазме', 'toksoplazma anticisimləri')]),
         ],
         'notes': {
             'az': ['Anticisimin aşkarlanması həmişə aktiv xəstəlik demək deyil. Nəticə şikayətlər və digər müayinələrlə birlikdə həkim tərəfindən qiymətləndirilir.'],
@@ -216,7 +216,7 @@ SERVICES = [
         },
         'groups': [
             ({'az': 'Prenatal (hamiləlik dövründə)', 'en': 'Prenatal (during pregnancy)', 'ru': 'Пренатальные (во время беременности)'},
-             [('Prenatal diaqnoz', 'Prenatal diagnosis', 'Пренатальная диагностика', 'prenatal diaqnoz'), ('Alfa-fetoprotein (hamiləlik)', 'Alpha-fetoprotein (pregnancy)', 'Альфа-фетопротеин (беременность)', 'alfa-fetoprotein'), ('Rubella anticisimləri', 'Rubella antibodies', 'Антитела к краснухе', 'rubella'), ('Toksoplazma anticisimləri', 'Toxoplasma antibodies', 'Антитела к токсоплазме', 'toksoplazma anticisimləri')]),
+             [('Prenatal diaqnoz', 'Prenatal diagnosis', 'Пренатальная диагностика', 'prenatal diaqnoz'), ('Alfa-fetoprotein (hamiləlik)', 'Alpha-fetoprotein (pregnancy)', 'Альфа-фетопротеин (беременность)', 'alfa-fetoprotein'), ('Rubella anticisimləri', 'Rubella antibodies', 'Антитела к краснухе', 'RUBELLA ANTİCİSİMLƏRİ IgM və IgG'), ('Toksoplazma anticisimləri', 'Toxoplasma antibodies', 'Антитела к токсоплазме', 'toksoplazma anticisimləri')]),
             ({'az': 'Yenidoğulmuş (neonatal) skrininq', 'en': 'Newborn screening', 'ru': 'Неонатальный скрининг'},
              [('Neonatal TSH', 'Neonatal TSH', 'Неонатальный ТТГ', 'neonatal TSH')]),
         ],
@@ -291,7 +291,7 @@ SERVICES = [
         },
         'groups': [
             ({'az': 'Mutasiya analizləri', 'en': 'Mutation analysis', 'ru': 'Анализ мутаций'},
-             [('Beta-talasemiya mutasiya analizi', 'Beta-thalassaemia mutation analysis', 'Анализ мутаций бета-талассемии', 'beta-talasemiya'), ('Kistik fibroz mutasiya analizi', 'Cystic fibrosis mutation analysis', 'Анализ мутаций муковисцидоза', 'kistik fibroz'), ('SMA mutasiya analizi', 'SMA mutation analysis', 'Анализ мутаций СМА', 'SMA mutasiya'), ('Faktor V Leiden mutasiya analizi', 'Factor V Leiden mutation analysis', 'Анализ мутации фактора V Лейден', 'faktor V leiden'), ('Protrombin gen mutasiya analizi', 'Prothrombin gene mutation analysis', 'Анализ мутации гена протромбина', 'protrombin gen')]),
+             [('Beta-talasemiya mutasiya analizi', 'Beta-thalassaemia mutation analysis', 'Анализ мутаций бета-талассемии', 'beta-talasemiya'), ('Kistik fibroz mutasiya analizi', 'Cystic fibrosis mutation analysis', 'Анализ мутаций муковисцидоза', 'KİSTİK FİBROZ (CF) MUTASİYA ANALİZİ'), ('SMA mutasiya analizi', 'SMA mutation analysis', 'Анализ мутаций СМА', 'SMA mutasiya'), ('Faktor V Leiden mutasiya analizi', 'Factor V Leiden mutation analysis', 'Анализ мутации фактора V Лейден', 'faktor V leiden'), ('Protrombin gen mutasiya analizi', 'Prothrombin gene mutation analysis', 'Анализ мутации гена протромбина', 'protrombin gen')]),
             ({'az': 'Xromosom müayinələri', 'en': 'Chromosome tests', 'ru': 'Хромосомные исследования'},
              [('Kariotip analizi', 'Karyotype analysis', 'Кариотипирование', 'kariotip')]),
         ],

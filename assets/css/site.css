@@ -791,3 +791,6 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 .tcard__sub { margin: 18px 18px 8px; font-size: 1rem; }
 .tcard__note { margin: 0 18px 14px; font-size: .82rem; color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .tcard__contact a { display: inline-flex; align-items: center; gap: 4px; }
+.svc-test__meta { display: block; font-size: .84rem; color: var(--muted); }
+.svc-test__meta span { display: block; }
+.svc-cat { margin-bottom: 28px; }
