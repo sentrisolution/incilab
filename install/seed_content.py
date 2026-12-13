@@ -91,6 +91,19 @@ SERVICES = [
             'en': 'A pathology examination is the microscopic study of material taken on a doctor\'s referral. The report is prepared by a pathologist and helps the treating doctor confirm the diagnosis.',
             'ru': 'Патологическое исследование это изучение под микроскопом материала, взятого по направлению врача. Заключение готовит врач-патолог, оно помогает лечащему врачу уточнить диагноз.',
         },
+        'optional_html': {
+            'az': '<h3>İmmunohistokimyəvi müayinə</h3><p>Histoloji müayinədən sonra lazım olduqda toxuma kəsiklərində xüsusi zülalların anticisimlərlə təyini. Şişin mənşəyini və növünü dəqiqləşdirməyə kömək edir; hansı markerlərin lazım olduğuna patoloq və müalicə edən həkim qərar verir.</p>'
+                  '<h3>İkinci rəy</h3><p>Başqa laboratoriyada hazırlanmış preparatların (şüşələr və parafin bloklar) patoloq tərəfindən yenidən qiymətləndirilməsi. Müraciət zamanı əvvəlki rəyin surəti və preparatlar təqdim olunur.</p>',
+            'en': '<h3>Immunohistochemistry</h3><p>When needed after histology, specific proteins are detected in tissue sections with antibodies. This helps clarify the origin and type of a tumour; the pathologist and treating doctor decide which markers are needed.</p>'
+                  '<h3>Second opinion</h3><p>A pathologist re-examines slides and paraffin blocks prepared at another laboratory. Please bring a copy of the previous report together with the slides and blocks.</p>',
+            'ru': '<h3>Иммуногистохимическое исследование</h3><p>При необходимости после гистологии в срезах ткани с помощью антител определяются специфические белки. Это помогает уточнить происхождение и тип опухоли; какие маркеры нужны, решают патолог и лечащий врач.</p>'
+                  '<h3>Второе мнение</h3><p>Патолог повторно оценивает стёкла и парафиновые блоки, подготовленные в другой лаборатории. При обращении предоставьте копию предыдущего заключения вместе со стёклами и блоками.</p>',
+        },
+        'where_note': {
+            'az': 'Patoloji materialın hansı filialda və hansı saatlarda qəbul olunduğunu təhvildən əvvəl qaynar xətt vasitəsilə dəqiqləşdirin.',
+            'en': 'Before delivering pathology material, please check with our hotline which branch accepts it and at what times.',
+            'ru': 'Перед доставкой патологического материала уточните по горячей линии, в каком филиале и в какие часы его принимают.',
+        },
         'groups_html': {
             'az': '<h3>Histoloji müayinə</h3><p>Biopsiya və əməliyyat zamanı götürülmüş toxuma nümunələrinin mikroskopik müayinəsi.</p>'
                   '<h3>Sitoloji müayinə</h3><p>Yaxmalarda, punksiya materialında və bioloji mayelərdə hüceyrələrin müayinəsi.</p>',
@@ -100,9 +113,9 @@ SERVICES = [
                   '<h3>Цитологическое исследование</h3><p>Исследование клеток в мазках, пунктатах и биологических жидкостях.</p>',
         },
         'notes': {
-            'az': ['Material həkimin göndərişi ilə və göndəriş vərəqəsi doldurulmuş halda təhvil verilir.', 'Materialın qəbul yeri, qabı və daşınma şərtlərini əvvəlcədən qaynar xətt vasitəsilə dəqiqləşdirin.', 'Həkimlər klinik suallar üçün "Həkimlər və laboratoriyalar üçün" səhifəsindəki əlaqə kanalından istifadə edə bilər.'],
-            'en': ['Material is accepted with a doctor\'s referral and a completed request form.', 'Please check the drop-off point, container and transport conditions with our hotline in advance.', 'Doctors can use the contact channel on the "For doctors and laboratories" page for clinical questions.'],
-            'ru': ['Материал принимается по направлению врача с заполненным бланком направления.', 'Место приёма, контейнер и условия доставки уточните заранее по горячей линии.', 'Врачи могут задать клинические вопросы через канал связи на странице «Для врачей и лабораторий».'],
+            'az': ['Material həkimin göndərişi ilə və göndəriş vərəqəsi doldurulmuş halda təhvil verilir.', 'Toxuma nümunəsi uyğun fiksasiya məhlulunda, sitoloji material isə laboratoriyanın göstərdiyi qabda gətirilir; qabı və daşınma şərtlərini əvvəlcədən soruşun.'],
+            'en': ['Material is accepted with a doctor\'s referral and a completed request form.', 'Tissue is brought in a suitable fixative and cytology material in the container the laboratory specifies; ask about the container and transport conditions in advance.'],
+            'ru': ['Материал принимается по направлению врача с заполненным бланком направления.', 'Ткань доставляется в подходящем фиксирующем растворе, цитологический материал в контейнере, указанном лабораторией; уточните контейнер и условия доставки заранее.'],
         },
     },
     {

@@ -150,6 +150,7 @@ return [
     'test_clinical_contact' => ['az' => 'Klinik və texniki suallar üçün:', 'en' => 'Clinical and technical questions:', 'ru' => 'Клинические и технические вопросы:'],
     'test_external'     => ['az' => 'Kənar laboratoriyada icra olunur', 'en' => 'Performed by a partner laboratory', 'ru' => 'Выполняется в партнёрской лаборатории'],
     'test_special'      => ['az' => 'Xüsusi qəbul şərti var', 'en' => 'Special acceptance conditions', 'ru' => 'Особые условия приёма'],
+    'svc_doctor_contact' => ['az' => 'Həkimlər üçün əlaqə', 'en' => 'Contact for doctors', 'ru' => 'Связь для врачей'],
     'svc_cat_title'     => ['az' => 'əsas analizlər', 'en' => 'key tests', 'ru' => 'основные анализы'],
     'svc_cat_text'      => ['az' => 'Bu sahənin əsas analizləri, nümunə növü və hazırlıq kataloqdan göstərilir. Sahə haqqında:', 'en' => 'Key tests in this field, with sample type and preparation from the catalogue. About the field:', 'ru' => 'Основные анализы направления, тип образца и подготовка из каталога. О направлении:'],
     'svc_cat_more'      => ['az' => 'Kataloqda "%s" üzrə bütün analizlər', 'en' => 'All tests for "%s" in the catalogue', 'ru' => 'Все анализы по запросу «%s» в каталоге'],

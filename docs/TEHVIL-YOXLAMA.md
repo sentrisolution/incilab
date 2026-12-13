@@ -21,7 +21,7 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 10 | 11 xidmət səhifəsi: "Nəyi müayinə edirik?", "Əsas analizlər", "Harada müraciət etmək olar?", kataloq keçidi | /xidmetler | Yüksək | Sentri | Hazır | 78 analiz keçidinin hamısı nəticə qaytarır |
 | 10 | Tibbi mətnlər (terminlər, təhlükəsizlik qeydləri) | /xidmetler | Yüksək | Tibbi redaktor | Təsdiq | anticisim, kultural müayinə, PZR; yoxlanmalıdır |
 | 10 | Tibbi genetika ayrıca bölmə | /xidmetler/tibbi-genetika | Orta | Laboratoriya | Təsdiq | Xidmətin ayrıca olduğu təsdiqlənməlidir |
-| 10 | Patologiya: material qəbul yeri, həkim əlaqəsi, IHC / ikinci rəy | /xidmetler/patologiya | Orta | Laboratoriya | Təsdiq | IHC və ikinci rəy təsdiqlənənə qədər yazılmayıb |
+| 10 | Patologiya: material qəbul yeri, həkim əlaqəsi, IHC / ikinci rəy | /xidmetler/patologiya | Orta | Laboratoriya | Təsdiq | IHC və ikinci rəy mətni hazırdır, gizlidir: xidmət varsa admin paneldə "Təsdiq gözləyən bölmələri göstər" yandırılsın; qəbul yeri "Materialın qəbul yeri" sahəsinə yazılsın |
 | 11 | Evdə nümunə alma səhifəsi və müraciət forması | /evde-numune | Yüksək | Sentri | Hazır | Ünvan sahəsi ilə forma |
 | 11 | Ərazi, saatlar, tarif | /evde-numune | Yüksək | Laboratoriya | Təsdiq | Konkret məlumat verilsə mətnə əlavə ediləcək |
 | 11 | FAQ: gecikən nəticə, başqa filial, uşaqlar, ödəniş, şikayət | /suallar | Orta | Sentri | Hazır | Hər cavabda keçid var |
@@ -79,6 +79,10 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 21 | İmmunologiya ünvanı /xidmetler/immunologiya ("i-mmunologiya" xətası), xəbər slug-larında "i-nci" | /xidmetler, /xeberler | Orta | Sentri | Hazır | Köhnə ünvanlar 301 ilə yönlənir |
 | 21 | Xidmət səhifələrinin əsas analiz siyahıları və test qrupları | /xidmetler | Yüksək | Laboratoriya | Təsdiq | |
 | 21 | Biokimya testlərinin çoxunda kataloqda hazırlıq qeyd olunmayıb (HbA1c, HDL, ALT, kreatinin və s.) | test.incilab.az | Orta | Kataloq komandası | Gözləyir | Kartda "müraciət zamanı dəqiqləşdirin" yazılır |
+| 22 | Patologiya: histologiya və sitologiya ayrıca; İHK və ikinci rəy ayrıca bölmə (təsdiqə qədər gizli) | /xidmetler/patologiya | Yüksək | Sentri | Hazır | Açar yandırılanda 3 dildə görünür (yoxlanılıb) |
+| 22 | Xidmət sahəsində materialın qəbul yeri və həkimlər üçün əlaqə | Admin: Xidmət sahələri | Yüksək | Sentri | Hazır | Qəbul yeri doldurulsa filiallar siyahısını əvəz edir; əlaqə boşdursa ümumi klinik əlaqə |
+| 22 | Patoloji materialın qəbul yeri, saatları, fiksasiya və qab tələbləri | Admin: Xidmət sahələri, Patologiya | Yüksək | Laboratoriya | Təsdiq | Hazırda "təhvildən əvvəl qaynar xətt vasitəsilə dəqiqləşdirin" |
+| 22 | Hematologiya: ümumi qan və laxtalanma ayrı qruplar; dərmanı dayandırma tövsiyəsi yoxdur ("həkimlə məsləhətləşmədən dayandırmayın") | /xidmetler/hematologiya-ve-hemostaz | Yüksək | Sentri | Hazır | Hazırlıq və nümunə hər testin yanında kataloqdan |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |

@@ -163,6 +163,12 @@ for i, svc in enumerate(C.SERVICES, 1):
     with_slug(row, 'title', svc['title'])
     i18n(row, 'excerpt', svc['excerpt'])
     i18n(row, 'content', C.service_html(svc))
+    E = {'az': '', 'en': '', 'ru': ''}
+    # İHK, ikinci rəy kimi bölmələr hazır yazılır, laboratoriya təsdiqləyənə qədər göstərilmir
+    i18n(row, 'optional_html', svc.get('optional_html', E))
+    row['optional_on'] = 0
+    i18n(row, 'where_note', svc.get('where_note', E))
+    row['doctor_contact'] = ''
     add('services', row)
 N_SERVICES = len(C.SERVICES)
 

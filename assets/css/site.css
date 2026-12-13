@@ -794,3 +794,4 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 .svc-test__meta { display: block; font-size: .84rem; color: var(--muted); }
 .svc-test__meta span { display: block; }
 .svc-cat { margin-bottom: 28px; }
+.svc-doc { margin: 28px 0 8px; }
