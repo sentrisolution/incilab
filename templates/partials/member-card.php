@@ -4,7 +4,7 @@ defined('ROOT') || exit;
 ?>
 <figure class="member reveal">
   <div class="member__photo">
-    <?php if ($m['photo']): ?><img src="<?= e(media_url($m['photo'])) ?>" alt="<?= e(tr($m, 'name')) ?>" loading="lazy"><?php else: ?><span><?= icon('user') ?></span><?php endif; ?>
+    <?php if ($m['photo']): ?><img src="<?= e(img_src($m['photo'])) ?>"<?= img_wh($m['photo']) ?> alt="<?= e(tr($m, 'name')) ?>" loading="lazy"><?php else: ?><span><?= icon('user') ?></span><?php endif; ?>
   </div>
   <figcaption>
     <b><?= e(tr($m, 'name')) ?></b>

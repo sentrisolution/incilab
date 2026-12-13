@@ -152,7 +152,7 @@ def page_from(pid, d, template, img, sort):
     add('pages', row)
 
 
-page_from(P_INDIVIDUAL, C.INDIVIDUAL, 'default', 'uploads/seed/lab/lab-1.jpg', 3)
+page_from(P_INDIVIDUAL, C.INDIVIDUAL, 'default', 'uploads/seed/lab/lab-4.jpg', 3)
 page_from(P_CORPORATE, C.COMPANIES, 'companies', 'uploads/seed/svc/svc-biokimya.jpg', 6)
 page_from(P_HOME, C.HOME_SAMPLING, 'home_sampling', 'uploads/seed/lab/lab-4.jpg', 4)
 page_from(P_DOCTORS, C.DOCTORS, 'doctors', 'uploads/seed/lab/lab-2.jpg', 5)
@@ -180,8 +180,8 @@ E3 = {'az': '', 'en': '', 'ru': ''}
 # və xidmətlər laboratoriya təsdiqləyəndə admin paneldən doldurulur; təxmini dəyər yazılmır.
 BRANCHES = [
     ('Mərkəzi Laboratoriya', 'Bakı', 'Əhməd Rəcəbli 19R', '', 1, ''),
-    ('Gənclik filialı', 'Bakı', '', 'HB Güven Klinikası', 0, 'uploads/seed/lab/lab-1.jpg'),
-    ('Tovuz filialı', 'Tovuz', '', 'İnci Clinic Tovuz', 0, 'uploads/seed/lab/lab-5.jpg'),
+    ('Gənclik filialı', 'Bakı', '', 'HB Güven Klinikası', 0, 'uploads/seed/lab/lab-2.jpg'),
+    ('Tovuz filialı', 'Tovuz', '', 'İnci Clinic Tovuz', 0, 'uploads/seed/lab/lab-4.jpg'),
     ('Zaqatala filialı', 'Zaqatala', '', '', 0, 'uploads/seed/svc/svc-hematologiya.jpg'),
 ]
 for i, (name, city, addr, venue, main, img) in enumerate(BRANCHES, 1):
@@ -220,7 +220,7 @@ TEAM = [
     (('Sevinc Ağakişiyeva', 'Sevinj Agakishiyeva', 'Севиндж Агакишиева'), ('Həkim-laborant', 'Laboratory physician', 'Врач-лаборант'), NONE3, 0, 0),
     (('Firuz Mikailov', 'Firuz Mikayilov', 'Фируз Микаилов'), ('Klinik biokimya mütəxəssisi', 'Clinical biochemistry specialist', 'Специалист по клинической биохимии'), NONE3, 0, 0),
 ]
-photos = sorted((ROOT / 'uploads/seed/team').iterdir())
+photos = sorted(p for p in (ROOT / 'uploads/seed/team').iterdir() if p.suffix.lower() != '.webp')  # .webp yalnız optimallaşdırılmış nüsxədir
 for i, (n, p, dg, br, home) in enumerate(TEAM):
     # Gəncə filialı saytdan çıxarıldığı üçün həmin şöbə müdiri deaktiv saxlanılır
     row = {'photo': 'uploads/seed/team/' + photos[i].name, 'home': home, 'sort': i + 1, 'status': 0 if i == 2 else 1, 'verified': 0}
@@ -250,12 +250,12 @@ SLIDES = [
      T('Klinik laborator diaqnostikanın bütün sahələrində xidmət: tam avtomatlaşdırılmış analizatorlar, beynəlxalq standartlar və saytda axtarıla bilən analiz kataloqu.',
        'Services in every field of clinical laboratory diagnostics: fully automated analysers, international standards and a searchable test catalogue.',
        'Услуги во всех областях клинической лабораторной диагностики: полностью автоматизированные анализаторы, международные стандарты и каталог анализов с поиском.'),
-     T('Onlayn nəticə'), '@results', 'uploads/seed/lab/lab-1.jpg'),
+     T('Onlayn nəticə'), '@results', 'uploads/seed/lab/lab-2.jpg'),
     (T('Xidmət sahələri'), T('Analizlər və laborator müayinələr', 'Tests and laboratory examinations', 'Анализы и лабораторные исследования'),
      T('Tibbi biokimyadan tibbi genetikaya qədər laborator istiqamətlər bir ünvanda.',
        'From medical biochemistry to medical genetics: laboratory fields under one roof.',
        'От медицинской биохимии до медицинской генетики: лабораторные направления в одном месте.'),
-     T('Xidmət sahələri'), '@services', 'uploads/seed/lab/lab-5.jpg'),
+     T('Xidmət sahələri'), '@services', 'uploads/seed/svc/svc-hematologiya.jpg'),
     (T('Evdə nümunə'), T('Laboratoriya sizin ünvanınızda', 'The laboratory comes to you', 'Лаборатория у вас дома'),
      T('Laboratoriyaya gəlməyə vaxtınız yoxdursa, nümunəni evinizdə və ya iş yerinizdə götürürük.'),
      T('Ətraflı', 'Learn more', 'Подробнее'), f'@page:{P_HOME}', 'uploads/seed/lab/lab-4.jpg'),
@@ -445,10 +445,10 @@ S.update({
     'tests_url': 'https://test.incilab.az', 'bulletin_url': 'https://e-bulleten.incilab.az',
     'facebook': 'https://facebook.com/incilaboratoriyalari', 'instagram': 'https://instagram.com/incilaboratoriyalari',
     'youtube': 'https://youtube.com/channel/UCB-Ap8qWDk0yJvkpTc0sm5Q', 'linkedin': '', 'tiktok': '', 'telegram': '',
-    'about_image': 'uploads/seed/lab/lab-1.jpg', 'about_badge_value': '',
+    'about_image': 'uploads/seed/lab/lab-2.jpg', 'about_badge_value': '',
     # Rəqəmlər mənbədən hesablanır; əməkdaş sayı rəhbərlik təsdiqləyənə qədər göstərilmir
     'stat1_value': '{tests}', 'stat2_value': '{services}', 'stat3_value': '{branches}', 'stat4_value': '',
-    'video_url': '', 'og_image': 'uploads/seed/lab/lab-1.jpg', 'head_code': '', 'body_code': '',
+    'video_url': '', 'og_image': 'uploads/seed/lab/lab-2.jpg', 'head_code': '', 'body_code': '',
     'show_services': '1', 'show_about': '1', 'show_team': '1',
     'show_blog': '1', 'show_lab': '1', 'show_testimonials': '1', 'show_partners': '0', 'show_video': '0',
 })

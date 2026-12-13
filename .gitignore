@@ -5,3 +5,7 @@ uploads/*
 !uploads/.htaccess
 !uploads/seed/
 dist/
+
+# Test alətləri
+node_modules
+tests/tehvil-yoxlama.json

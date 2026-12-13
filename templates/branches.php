@@ -27,7 +27,7 @@ $hl = setting('hotline');
         <?php if ($b['is_main'] && $map): ?>
           <div class="br__map"><iframe loading="lazy" title="<?= e(tr($b, 'name')) ?>" src="<?= e($map['embed']) ?>" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
         <?php elseif ($b['image']): ?>
-          <div class="br__img"><img src="<?= e(media_url($b['image'])) ?>" alt="<?= e(tr($b, 'name')) ?>" loading="lazy"></div>
+          <div class="br__img"><img src="<?= e(img_src($b['image'])) ?>"<?= img_wh($b['image']) ?> alt="<?= e(tr($b, 'name')) ?>" loading="lazy"></div>
         <?php endif; ?>
         <div class="br__body">
           <span class="br__city"><?= icon('pin', 'ic ic--xs') ?><?= e(tr($b, 'city')) ?><?php if ($b['is_main']): ?> · <?= e(t('main_lab')) ?><?php endif; ?></span>

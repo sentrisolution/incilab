@@ -9,7 +9,7 @@ $cq = trim((string)$s['catalog_query']);
 <section class="section">
   <div class="container with-aside">
     <article class="prose reveal">
-      <?php if ($s['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($s['image'])) ?>" alt="" width="1200" height="675" decoding="async"></figure><?php endif; ?>
+      <?php if ($s['image']): ?><figure class="prose__cover"><img src="<?= e(img_src($s['image'])) ?>" alt="" width="1200" height="675" decoding="async"></figure><?php endif; ?>
       <?php require_once ROOT . '/app/catalog.php'; ?>
       <div class="svc-content"><?= service_enrich(tr($s, 'content'), !empty($s['show_usage'])) ?></div>
       <?php if (!empty($s['optional_on']) && trim(strip_tags(tr($s, 'optional_html'))) !== ''): ?><div class="svc-content"><?= service_enrich(tr($s, 'optional_html')) ?></div><?php endif; ?>

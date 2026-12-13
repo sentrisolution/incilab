@@ -17,8 +17,8 @@ require ROOT . '/templates/partials/page-hero.php';
     <div class="masonry">
       <?php foreach ($items as $g): $alt = tr($g, 'alt') ?: tr($g, 'caption'); $ctx = tr($g, 'context'); $links = gallery_links($g); ?>
         <figure class="gitem">
-          <a class="masonry__item" href="<?= e(media_url($g['image'])) ?>" data-lightbox="gallery" data-caption="<?= e(gallery_caption($g)) ?>">
-            <img src="<?= e(media_url($g['image'])) ?>" alt="<?= e($alt) ?>" loading="lazy" decoding="async">
+          <a class="masonry__item" href="<?= e(img_src($g['image'])) ?>" data-lightbox="gallery" data-caption="<?= e(gallery_caption($g)) ?>">
+            <img src="<?= e(img_src($g['image'])) ?>"<?= img_wh($g['image']) ?> alt="<?= e($alt) ?>" loading="lazy" decoding="async">
             <span class="sr-only"><?= e(t('gallery_open')) ?></span>
             <?php if (!empty($g['illustrative'])): ?><em class="gitem__tag"><?= e(t('gallery_illustrative')) ?></em><?php endif; ?>
           </a>

@@ -1,16 +1,38 @@
-/* İnci Laboratoriyaları - sayt skriptləri (kitabxanasız) */
+/* İnci Laboratoriyaları: sayt skriptləri (kitabxanasız) */
 (function () {
   'use strict';
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
   /* Ümumi analitika hadisələri: yalnız hadisənin adı göndərilir, axtarış mətni, telefon və forma məzmunu yox */
-  function track(name) {
+  function track(name, params) {
     try {
-      if (typeof window.gtag === 'function') window.gtag('event', name);
-      else if (window.dataLayer && window.dataLayer.push) window.dataLayer.push({ event: name });
+      if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+      else if (window.dataLayer && window.dataLayer.push) window.dataLayer.push(Object.assign({ event: name }, params || {}));
     } catch (e) {}
   }
+
+  /* Real istifadəçi ölçüləri (LCP, INP, CLS): hər səhifə üçün bir dəfə, yalnız rəqəm və səhifə növü.
+     Analitikada 75-ci persentil: LCP <= 2500 ms, INP <= 200 ms, CLS <= 0,1. */
+  (function () {
+    if (!('PerformanceObserver' in window)) return;
+    var lcp = 0, cls = 0, inp = 0, sent = false;
+    var seg = location.pathname.replace(/^\/(en|ru)(?=\/|$)/, '').split('/')[1] || 'home';
+    var obs = function (type, cb, opts) { try { new PerformanceObserver(function (l) { l.getEntries().forEach(cb); }).observe(Object.assign({ type: type, buffered: true }, opts || {})); } catch (e) {} };
+    obs('largest-contentful-paint', function (e) { lcp = e.startTime; });
+    obs('layout-shift', function (e) { if (!e.hadRecentInput) cls += e.value; });
+    obs('event', function (e) { if (e.interactionId && e.duration > inp) inp = e.duration; }, { durationThreshold: 40 });
+    var send = function () {
+      if (sent || document.visibilityState !== 'hidden') return;
+      sent = true;
+      var base = { page_type: seg, non_interaction: true };
+      if (lcp) track('web_vitals', Object.assign({ metric_name: 'LCP', metric_value: Math.round(lcp) }, base));
+      track('web_vitals', Object.assign({ metric_name: 'CLS', metric_value: Math.round(cls * 1000) / 1000 }, base));
+      if (inp) track('web_vitals', Object.assign({ metric_name: 'INP', metric_value: Math.round(inp) }, base));
+    };
+    document.addEventListener('visibilitychange', send);
+    window.addEventListener('pagehide', send);
+  })();
   document.addEventListener('click', function (e) {
     var el = e.target.closest && e.target.closest('[data-track]');
     if (el) track(el.getAttribute('data-track'));
@@ -216,6 +238,10 @@
   /* Görünəndə animasiya + sayğaclar */
   var reveal = $$('.reveal');
   if ('IntersectionObserver' in window) {
+    // İlk ekranda görünənlər dərhal görünür qalır, animasiya yalnız aşağıdakılara
+    var vh = window.innerHeight || 800;
+    reveal = reveal.filter(function (el) { if (el.getBoundingClientRect().top < vh) { el.classList.add('is-in'); return false; } return true; });
+    document.documentElement.classList.add('reveal-on');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }

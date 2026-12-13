@@ -21,7 +21,7 @@ $shareUrl = site_url(ltrim(substr(item_url('blog', $post), strlen(base_path())),
 <section class="section section--tight">
   <div class="container post-layout">
     <article class="prose prose--article">
-      <?php if ($post['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($post['image'])) ?>" alt="<?= e($title) ?>"></figure><?php endif; ?>
+      <?php if ($post['image']): ?><figure class="prose__cover"><img src="<?= e(img_src($post['image'])) ?>"<?= img_wh($post['image']) ?> alt="<?= e($title) ?>"></figure><?php endif; ?>
       <?= $html ?>
       <?php $editor = tr($post, 'medical_editor', false); $src = tr($post, 'sources', false); if ($editor || $src || $post['reviewed_at']): ?>
       <aside class="med-review">

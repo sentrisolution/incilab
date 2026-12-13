@@ -9,7 +9,7 @@ $file = $page['attachment'];
 <section class="section">
   <div class="container with-aside">
     <article class="prose reveal">
-      <?php if ($page['image']): ?><figure class="prose__cover"><img src="<?= e(media_url($page['image'])) ?>" alt="<?= e(tr($page, 'title')) ?>"></figure><?php endif; ?>
+      <?php if ($page['image']): ?><figure class="prose__cover"><img src="<?= e(img_src($page['image'])) ?>"<?= img_wh($page['image']) ?> alt="<?= e(tr($page, 'title')) ?>"></figure><?php endif; ?>
       <?= page_blocks(tr($page, 'content')) ?>
       <?php if ($tpl === 'doctors'): ?>
         <div class="pro-box">

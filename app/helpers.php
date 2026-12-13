@@ -201,6 +201,28 @@ function media_url(?string $path): string
     return base_path() . '/' . ltrim($path, '/');
 }
 
+/** Şəkil ünvanı: yanında eyni adlı, daha kiçik .webp varsa onu verir (yüklənən faylın özü dəyişmir). */
+function img_src(?string $path): string
+{
+    if (!$path || preg_match('#^(https?:)?//#', $path) || !preg_match('#\.(jpe?g|png)$#i', $path)) return media_url($path);
+    $webp = preg_replace('#\.(jpe?g|png)$#i', '.webp', $path);
+    $f = ROOT . '/' . ltrim($webp, '/');
+    return is_file($f) ? media_url($webp) : media_url($path);
+}
+
+/** width və height atributları: brauzer yeri əvvəlcədən ayırır, şəkil yüklənəndə səhifə sürüşmür (CLS). */
+function img_wh(?string $path): string
+{
+    static $cache = [];
+    if (!$path || preg_match('#^(https?:)?//#', $path)) return '';
+    if (!isset($cache[$path])) {
+        $f = ROOT . '/' . ltrim($path, '/');
+        $d = is_file($f) ? @getimagesize($f) : false;
+        $cache[$path] = $d ? ' width="' . (int)$d[0] . '" height="' . (int)$d[1] . '"' : '';
+    }
+    return $cache[$path];
+}
+
 /**
  * Menyu linkini həll edir: "@services", "@page:3", "@service:2", "@post:5" və ya tam URL.
  */

@@ -12,7 +12,7 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
   <div class="hero__slides" data-slider aria-roledescription="carousel" aria-label="<?= e(t('banner')) ?>">
     <?php foreach ($slides as $k => $s): ?>
       <div class="hero__slide<?= $k === 0 ? ' is-active' : '' ?>" role="group" aria-roledescription="slide" aria-label="<?= $k + 1 ?>/<?= count($slides) ?>">
-        <?php if ($s['image']): ?><img class="hero__bg" src="<?= e(media_url($s['image'])) ?>" alt="" width="1600" height="900" <?= $k === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>><?php endif; ?>
+        <?php if ($s['image']): ?><img class="hero__bg" src="<?= e(img_src($s['image'])) ?>" alt="" width="1600" height="900" <?= $k === 0 ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"' ?>><?php endif; ?>
       </div>
     <?php endforeach; ?>
   </div>
@@ -87,7 +87,7 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
 <section class="section section--soft about">
   <div class="container about__grid">
     <div class="about__media reveal">
-      <?php if (setting('about_image')): ?><img src="<?= e(media_url(setting('about_image'))) ?>" alt="<?= e(setting('site_name', true)) ?>" loading="lazy"><?php endif; ?>
+      <?php if (setting('about_image')): ?><img src="<?= e(img_src(setting('about_image'))) ?>"<?= img_wh(setting('about_image')) ?> alt="<?= e(setting('site_name', true)) ?>" loading="lazy"><?php endif; ?>
       <?php $badge = setting('about_badge_value') ?: history_first_year(); if ($badge): ?>
       <div class="about__badge"><b><?= e($badge) ?></b><span><?= e(setting('about_badge_label', true)) ?></span></div>
       <?php endif; ?>
@@ -178,8 +178,8 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
     <?php if ($gallery): ?>
     <div class="lab-photos">
       <?php foreach ($gallery as $i => $g): ?>
-        <a class="lab-photo lab-photo--<?= $i + 1 ?> reveal" href="<?= e(media_url($g['image'])) ?>" data-lightbox="lab" data-caption="<?= e(gallery_caption($g)) ?>">
-          <img src="<?= e(media_url($g['image'])) ?>" alt="<?= e(tr($g, 'alt') ?: tr($g, 'caption')) ?>" loading="lazy" decoding="async">
+        <a class="lab-photo lab-photo--<?= $i + 1 ?> reveal" href="<?= e(img_src($g['image'])) ?>" data-lightbox="lab" data-caption="<?= e(gallery_caption($g)) ?>">
+          <img src="<?= e(img_src($g['image'])) ?>"<?= img_wh($g['image']) ?> alt="<?= e(tr($g, 'alt') ?: tr($g, 'caption')) ?>" loading="lazy" decoding="async">
           <?php if (tr($g, 'caption')): ?><span><?= e(tr($g, 'caption')) ?></span><?php endif; ?>
         </a>
       <?php endforeach; ?>

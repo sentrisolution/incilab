@@ -54,10 +54,11 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 <meta name="theme-color" content="#8a2c3c">
 <link rel="icon" href="<?= e(media_url($favicon)) ?>">
 <link rel="apple-touch-icon" href="<?= e(media_url($favicon)) ?>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<?php if (!empty($meta['preload'])): ?><link rel="preload" as="image" href="<?= e(media_url($meta['preload'])) ?>" fetchpriority="high"><?php endif; ?>
+<?php // Dilə görə yalnız ilk ekranda lazım olan şrift faylları (AZ: ə, ı, ş latin-ext-dədir; Inter latin-ext böyükdür, preload edilmir)
+foreach (['az' => ['manrope-latin', 'manrope-latin-ext', 'inter-latin'], 'en' => ['manrope-latin', 'inter-latin'], 'ru' => ['manrope-cyrillic', 'inter-cyrillic']][$l] ?? ['manrope-latin', 'inter-latin'] as $pf): ?>
+<link rel="preload" as="font" type="font/woff2" href="<?= base_path() ?>/assets/fonts/<?= $pf ?>.woff2" crossorigin>
+<?php endforeach; ?>
+<?php if (!empty($meta['preload'])): ?><link rel="preload" as="image" href="<?= e(img_src($meta['preload'])) ?>" fetchpriority="high"><?php endif; ?>
 <link rel="stylesheet" href="<?= asset('css/site.css') ?>">
 <script type="application/ld+json"><?= json_encode(array_filter([
     '@context' => 'https://schema.org',
@@ -76,6 +77,16 @@ $tgt = fn(string $href, $newTab = 0) => ($newTab || is_external($href)) ? ' targ
 <?php foreach (array_filter($meta['schema']) as $sc): ?>
 <script type="application/ld+json"><?= json_encode($sc, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endforeach; ?>
+<script>
+/* Analitikaya ünvan sorğu parametrsiz gedir: ?q= (axtarış mətni) və digər parametrlər ötürülmür */
+window.dataLayer = window.dataLayer || [];
+(function () {
+  var loc = location.origin + location.pathname, ref = document.referrer ? document.referrer.split(/[?#]/)[0] : '';
+  window.dataLayer.push({ page_location: loc, page_referrer: ref });
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('set', { page_location: loc, page_referrer: ref });
+})();
+</script>
 <?= setting('head_code') ?>
 </head>
 <body class="<?= e($meta['body_class']) ?>">

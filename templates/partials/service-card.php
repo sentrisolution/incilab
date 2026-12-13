@@ -5,7 +5,7 @@ $href = item_url('services', $s);
 ?>
 <a class="svc reveal" href="<?= e($href) ?>">
   <span class="svc__img">
-    <?php if ($s['image']): ?><img src="<?= e(media_url($s['image'])) ?>" alt="" loading="lazy"><?php endif; ?>
+    <?php if ($s['image']): ?><img src="<?= e(img_src($s['image'])) ?>"<?= img_wh($s['image']) ?> alt="" loading="lazy"><?php endif; ?>
     <span class="svc__icon"><?= icon($s['icon'] ?: 'flask') ?></span>
   </span>
   <span class="svc__body">
