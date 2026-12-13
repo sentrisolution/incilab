@@ -167,6 +167,7 @@ for i, svc in enumerate(C.SERVICES, 1):
     # İHK, ikinci rəy kimi bölmələr hazır yazılır, laboratoriya təsdiqləyənə qədər göstərilmir
     i18n(row, 'optional_html', svc.get('optional_html', E))
     row['optional_on'] = 0
+    row['show_usage'] = 1 if svc['title']['az'] == 'Onkomarkerlər' else 0
     i18n(row, 'where_note', svc.get('where_note', E))
     row['doctor_contact'] = ''
     add('services', row)

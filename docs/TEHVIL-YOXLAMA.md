@@ -83,6 +83,12 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 22 | Xidmət sahəsində materialın qəbul yeri və həkimlər üçün əlaqə | Admin: Xidmət sahələri | Yüksək | Sentri | Hazır | Qəbul yeri doldurulsa filiallar siyahısını əvəz edir; əlaqə boşdursa ümumi klinik əlaqə |
 | 22 | Patoloji materialın qəbul yeri, saatları, fiksasiya və qab tələbləri | Admin: Xidmət sahələri, Patologiya | Yüksək | Laboratoriya | Təsdiq | Hazırda "təhvildən əvvəl qaynar xətt vasitəsilə dəqiqləşdirin" |
 | 22 | Hematologiya: ümumi qan və laxtalanma ayrı qruplar; dərmanı dayandırma tövsiyəsi yoxdur ("həkimlə məsləhətləşmədən dayandırmayın") | /xidmetler/hematologiya-ve-hemostaz | Yüksək | Sentri | Hazır | Hazırlıq və nümunə hər testin yanında kataloqdan |
+| 23 | Onkomarkerlər: hər markerin istifadə məqsədi yalnız laboratoriyanın kataloqundan (öz mətnimiz yazılmayıb), "yüksək marker diaqnoz deyil" izahı | /xidmetler/onkomarkerler | Yüksək | Sentri | Hazır | Admin: xidmətdə "istifadə məqsədini kataloqdan göstər" açarı |
+| 23 | Onkomarkerlərin kataloqdakı istifadə məqsədləri (PSA və CA 15-3-də "diaqnoz" ifadəsi var) | test.incilab.az | Yüksək | Laboratoriya | Təsdiq | Kataloq mətni dəyişsə sayt avtomatik yenilənir |
+| 23 | Allerqologiya: spesifik IgE təkbaşına klinik allergiya diaqnozu deyil | /xidmetler/allerqologiya | Yüksək | Sentri | Hazır | |
+| 23 | Toksikologiya və dərman monitorinqi: iki xidmətin fərqi, ayrı qruplar | /xidmetler/toksikologiya-ve-derman-monitorinqi | Orta | Sentri | Hazır | |
+| 23 | Hamiləlik və neonatal: infeksiya müayinələri, prenatal genetik diaqnostika (skrininq deyil), neonatal skrininq ayrı; skrininqin diaqnoz olmadığı izah edilib | /xidmetler/hamilelik-ve-neonatal-skrininq | Yüksək | Sentri | Hazır | Kataloqda onkomarker kimi təsvir olunan AFP hamiləlik siyahısından çıxarıldı |
+| 23 | Prenatal skrininq testləri (ikili, üçlü test, hamiləlikdə AFP) | test.incilab.az | Orta | Kataloq komandası | Gözləyir | Kataloqa əlavə edilsə xidmət siyahısına salınacaq |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |

@@ -82,6 +82,8 @@ return [
             ['name' => 'content', 'label' => 'Məzmun', 'type' => 'html', 'i18n' => true],
             ['name' => 'optional_html', 'label' => 'Təsdiq gözləyən bölmələr (məs. immunohistokimya, ikinci rəy)', 'type' => 'html', 'i18n' => true,
              'hint' => 'Bu mətn yalnız aşağıdakı açar yanılı olanda saytda görünür. Xidmət həqiqətən göstərilirsə laboratoriya təsdiqləyib açarı yandırsın.'],
+            ['name' => 'show_usage', 'label' => 'Əsas analizlərin yanında istifadə məqsədini kataloqdan göstər', 'type' => 'bool',
+             'hint' => 'Məs. onkomarkerlər: istifadə məqsədi yalnız laboratoriyanın kataloqundakı mətndən götürülür.'],
             ['name' => 'optional_on', 'label' => 'Təsdiq gözləyən bölmələri saytda göstər (xidmət təsdiqlənib)', 'type' => 'bool'],
             ['name' => 'where_note', 'label' => 'Materialın qəbul yeri (doldurulsa bütün filialların siyahısı əvəzinə göstərilir)', 'type' => 'textarea', 'i18n' => true,
              'hint' => 'Məs. Patoloji material yalnız Mərkəzi Laboratoriyada, B.e.-C. 09:00-16:00 qəbul olunur. Yalnız təsdiqlənmiş məlumat yazın.'],

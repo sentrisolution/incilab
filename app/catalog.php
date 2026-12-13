@@ -286,12 +286,13 @@ function service_main_tests(array $s): array
 }
 
 /** Xidmət səhifəsində analiz keçidləri birbaşa test kartına aparır, yanında nümunə və hazırlıq kataloqdan göstərilir */
-function service_enrich(string $html): string
+function service_enrich(string $html, bool $usage = false): string
 {
-    return preg_replace_callback('#<li><a href="([^"]*)\?q=([^"]+)">(.*?)</a></li>#u', function ($m) {
+    return preg_replace_callback('#<li><a href="([^"]*)\?q=([^"]+)">(.*?)</a></li>#u', function ($m) use ($usage) {
         $it = catalog_resolve(urldecode(html_entity_decode($m[2])));
         if (!$it) return $m[0];
         $meta = [];
+        if ($usage && ($u = catalog_short(implode('', array_map(fn($f) => $f[0] === 'İstifadəsi' ? $f[1] : '', $it['fields'])))) !== '') $meta[] = '<span>' . e(t('svc_usage')) . ': ' . e($u) . '</span>';
         if ($v = catalog_field($it, 'Nümunə növü')) $meta[] = '<span>' . e(t('tf_sample')) . ': ' . e(str_limit($v, 60)) . '</span>';
         $prep = catalog_field($it, 'Xəstənin hazırlanması');
         $meta[] = '<span>' . e(t('tf_prep')) . ': ' . e($prep !== '' ? str_limit($prep, 140) : t('svc_prep_card')) . '</span>';

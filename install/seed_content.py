@@ -161,9 +161,9 @@ SERVICES = [
              [('PSA (prostat-spesifik antigen)', 'PSA (prostate-specific antigen)', 'ПСА (простатспецифический антиген)', 'PSA'), ('CEA', 'CEA', 'РЭА (CEA)', 'CEA'), ('CA 125', 'CA 125', 'CA 125', 'CA 125'), ('CA 15-3', 'CA 15-3', 'CA 15-3', 'CA 15-3'), ('CA 19-9', 'CA 19-9', 'CA 19-9', 'CA 19-9'), ('AFP (alfa-fetoprotein)', 'AFP (alpha-fetoprotein)', 'АФП (альфа-фетопротеин)', 'AFP')]),
         ],
         'notes': {
-            'az': ['Onkomarkerin yüksək olması xərçəng diaqnozu deyil, normal olması isə xəstəliyi istisna etmir: səviyyə iltihab və digər səbəblərdən də dəyişə bilər.', 'Bu testlər həkimin göstərişi ilə aparılır və nəticə klinik müayinə ilə birlikdə qiymətləndirilir.'],
-            'en': ['A raised tumour marker is not a cancer diagnosis, and a normal result does not rule out disease: levels can also change because of inflammation and other causes.', 'These tests are requested by a doctor and the result is assessed together with a clinical examination.'],
-            'ru': ['Повышенный онкомаркер не является диагнозом рака, а нормальный результат не исключает заболевание: уровень может меняться и при воспалении, и по другим причинам.', 'Эти анализы назначает врач, результат оценивается вместе с клиническим обследованием.'],
+            'az': ['Hər markerin yanında göstərilən istifadə məqsədi laboratoriyanın test kataloqundan götürülüb; başqa məqsədlə tətbiq edilməsinə həkim qərar verir.', 'Onkomarkerin yüksək olması xərçəng diaqnozu deyil, normal olması isə xəstəliyi istisna etmir: səviyyə iltihab və digər səbəblərdən də dəyişə bilər.', 'Bu testlər həkimin göstərişi ilə aparılır və nəticə klinik müayinə ilə birlikdə qiymətləndirilir.'],
+            'en': ['The purpose shown next to each marker comes from the laboratory test catalogue; any other use is your doctor\'s decision.', 'A raised tumour marker is not a cancer diagnosis, and a normal level does not rule out disease: levels can also change with inflammation and other causes.', 'These tests are done on a doctor\'s referral and the result is interpreted together with a clinical examination.'],
+            'ru': ['Цель применения рядом с каждым маркером взята из каталога тестов лаборатории; о другом применении решает врач.', 'Повышенный онкомаркер не является диагнозом рака, а нормальный уровень не исключает заболевания: уровень может меняться и при воспалении, и по другим причинам.', 'Эти анализы проводятся по назначению врача, результат оценивается вместе с клиническим осмотром.'],
         },
     },
     {
@@ -228,15 +228,17 @@ SERVICES = [
             'ru': 'Раздел включает два отдельных направления: пренатальные исследования во время беременности и неонатальный скрининг новорождённых.',
         },
         'groups': [
-            ({'az': 'Prenatal (hamiləlik dövründə)', 'en': 'Prenatal (during pregnancy)', 'ru': 'Пренатальные (во время беременности)'},
-             [('Prenatal diaqnoz', 'Prenatal diagnosis', 'Пренатальная диагностика', 'prenatal diaqnoz'), ('Alfa-fetoprotein (hamiləlik)', 'Alpha-fetoprotein (pregnancy)', 'Альфа-фетопротеин (беременность)', 'alfa-fetoprotein'), ('Rubella anticisimləri', 'Rubella antibodies', 'Антитела к краснухе', 'RUBELLA ANTİCİSİMLƏRİ IgM və IgG'), ('Toksoplazma anticisimləri', 'Toxoplasma antibodies', 'Антитела к токсоплазме', 'toksoplazma anticisimləri')]),
-            ({'az': 'Yenidoğulmuş (neonatal) skrininq', 'en': 'Newborn screening', 'ru': 'Неонатальный скрининг'},
+            ({'az': 'Hamiləlik dövründə: infeksiya müayinələri', 'en': 'During pregnancy: infection tests', 'ru': 'Во время беременности: исследования на инфекции'},
+             [('Rubella anticisimləri', 'Rubella antibodies', 'Антитела к краснухе', 'RUBELLA ANTİCİSİMLƏRİ IgM və IgG'), ('Toksoplazma anticisimləri', 'Toxoplasma antibodies', 'Антитела к токсоплазме', 'toksoplazma anticisimləri')]),
+            ({'az': 'Hamiləlik dövründə: prenatal genetik diaqnostika (skrininq deyil)', 'en': 'During pregnancy: prenatal genetic diagnosis (not screening)', 'ru': 'Во время беременности: пренатальная генетическая диагностика (не скрининг)'},
+             [('Prenatal diaqnoz', 'Prenatal diagnosis', 'Пренатальная диагностика', 'prenatal diaqnoz')]),
+            ({'az': 'Yenidoğulmuş körpələrdə: neonatal skrininq', 'en': 'In newborns: newborn screening', 'ru': 'У новорождённых: неонатальный скрининг'},
              [('Neonatal TSH', 'Neonatal TSH', 'Неонатальный ТТГ', 'neonatal TSH')]),
         ],
         'notes': {
-            'az': ['Skrininq testi xəstəlik ehtimalını qiymətləndirir, diaqnoz qoymur.', 'Riskli nəticə əlavə təsdiqedici müayinə və həkim məsləhəti tələb edir.'],
-            'en': ['A screening test estimates the likelihood of a condition; it does not make a diagnosis.', 'A high-risk result needs further confirmatory testing and medical advice.'],
-            'ru': ['Скрининговый тест оценивает вероятность заболевания и не ставит диагноз.', 'Результат с повышенным риском требует подтверждающего исследования и консультации врача.'],
+            'az': ['Skrininq testi xəstəliyin olub-olmadığını deyil, ehtimalını qiymətləndirir. "Yüksək risk" nəticəsi xəstəlik olduğu demək deyil, "aşağı risk" isə onu tam istisna etmir.', 'Skrininqdə risk aşkarlanarsa, diaqnoz üçün təsdiqedici müayinə və həkim (hamiləlikdə mama-ginekoloq və ya genetik, yenidoğulmuşda pediatr) məsləhəti lazımdır.', 'Prenatal genetik diaqnostika skrininqdən fərqlidir: ailədə məlum irsi xəstəlik olduqda həkimin göstərişi ilə aparılır.'],
+            'en': ['A screening test estimates the likelihood of a condition; it does not show whether the condition is present. A "high risk" result does not mean the condition is present, and "low risk" does not fully rule it out.', 'If screening shows a risk, a confirmatory test and medical advice (an obstetrician or geneticist in pregnancy, a paediatrician for a newborn) are needed for a diagnosis.', 'Prenatal genetic diagnosis is different from screening: it is done on a doctor\'s referral when a known inherited condition runs in the family.'],
+            'ru': ['Скрининговый тест оценивает вероятность заболевания, а не его наличие. Результат «высокий риск» не означает, что заболевание есть, а «низкий риск» не исключает его полностью.', 'Если скрининг выявил риск, для диагноза нужны подтверждающее исследование и консультация врача (при беременности акушера-гинеколога или генетика, у новорождённого педиатра).', 'Пренатальная генетическая диагностика отличается от скрининга: она проводится по направлению врача при известном наследственном заболевании в семье.'],
         },
     },
     {
