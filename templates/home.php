@@ -178,7 +178,7 @@ $aboutPage = DB::row("SELECT * FROM pages WHERE template = 'about' AND status = 
     <?php if ($gallery): ?>
     <div class="lab-photos">
       <?php foreach ($gallery as $i => $g): ?>
-        <a class="lab-photo lab-photo--<?= $i + 1 ?> reveal" href="<?= e(media_url($g['image'])) ?>" data-lightbox="lab" data-caption="<?= e(tr($g, 'caption')) ?>">
+        <a class="lab-photo lab-photo--<?= $i + 1 ?> reveal" href="<?= e(media_url($g['image'])) ?>" data-lightbox="lab" data-caption="<?= e(gallery_caption($g)) ?>">
           <img src="<?= e(media_url($g['image'])) ?>" alt="<?= e(tr($g, 'alt') ?: tr($g, 'caption')) ?>" loading="lazy" decoding="async">
           <?php if (tr($g, 'caption')): ?><span><?= e(tr($g, 'caption')) ?></span><?php endif; ?>
         </a>

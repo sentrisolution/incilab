@@ -801,3 +801,11 @@ body.is-typing .fab-wa, body.is-typing .to-top { opacity: 0; visibility: hidden;
 .values-box { margin-top: 32px; padding: 24px 28px; border: 1px solid var(--line, #e5e7eb); border-radius: 12px; background: #fafbfc; }
 .values-box h2 { margin-top: 0; }
 .values-box .values { margin-bottom: 0; }
+.gitem { margin: 0; }
+.gitem figcaption { padding: 10px 2px 0; font-size: .9rem; line-height: 1.45; }
+.gitem figcaption b { display: block; font-weight: 600; color: var(--ink, #1f1f1f); }
+.gitem figcaption small { display: block; color: #6b6b6b; font-size: .8rem; }
+.gitem figcaption a { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+.gitem__tag { position: absolute; left: 10px; top: 10px; padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,.92); color: #444; font-size: .72rem; font-style: normal; }
+.masonry__item:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+.lightbox__count { display: block; font-size: .8rem; opacity: .75; margin-top: 4px; }

@@ -297,7 +297,10 @@
     var show = function (i) {
       cur = (i + group.length) % group.length;
       lbImg.src = group[cur].src; lbImg.alt = group[cur].alt || '';
-      if (lbCap) lbCap.textContent = group[cur].cap || '';
+      if (lbCap) {
+        lbCap.textContent = group[cur].cap || group[cur].alt || '';
+        if (group.length > 1) { var c = document.createElement('span'); c.className = 'lightbox__count'; c.textContent = (cur + 1) + ' / ' + group.length; lbCap.appendChild(c); }
+      }
       $$('.lightbox__nav', lb).forEach(function (b) { b.hidden = group.length < 2; });
     };
     var close = function () { lb.hidden = true; document.body.style.overflow = ''; if (opener) opener.focus(); };
@@ -325,6 +328,8 @@
       if (e.key === 'Escape') close();
       if (e.key === 'ArrowLeft') show(cur - 1);
       if (e.key === 'ArrowRight') show(cur + 1);
+      if (e.key === 'Home') { e.preventDefault(); show(0); }
+      if (e.key === 'End') { e.preventDefault(); show(group.length - 1); }
       if (e.key === 'Tab') {
         var f = $$('button:not([hidden])', lb), first = f[0], lastB = f[f.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); lastB.focus(); }

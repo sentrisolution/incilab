@@ -23,7 +23,7 @@ $hl = setting('hotline');
     <?php endif; ?>
     <div class="br-grid">
     <?php foreach ($branches as $b): $map = branch_map($b); $addr = branch_address($b); ?>
-      <article class="br reveal<?= $b['is_main'] ? ' br--main' : '' ?>">
+      <article id="filial-<?= (int)$b['id'] ?>" class="br reveal<?= $b['is_main'] ? ' br--main' : '' ?>">
         <?php if ($b['is_main'] && $map): ?>
           <div class="br__map"><iframe loading="lazy" title="<?= e(tr($b, 'name')) ?>" src="<?= e($map['embed']) ?>" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
         <?php elseif ($b['image']): ?>

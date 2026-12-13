@@ -328,18 +328,24 @@ GALLERY = [
      T('Laborant pipetka ilə plaşetə nümunə köçürür, yanında mikroskop', 'A technician pipettes into a well plate next to a microscope', 'Лаборант переносит образец пипеткой в планшет рядом с микроскопом'), None, 1, 1),
     ('uploads/seed/svc/svc-biokimya.jpg', 'lab', T('Mikrobioloji əkmə', 'Microbiological culture', 'Микробиологический посев'),
      T('Laborant Petri qabındakı mikrobioloji əkmə ilə işləyir', 'A technician works with a culture in a Petri dish', 'Лаборант работает с посевом в чашке Петри'), None, 1, 1),
-    ('uploads/seed/svc/svc-hematologiya.jpg', 'lab', T('Mikroskopik müayinə', 'Microscopy', 'Микроскопия'),
-     T('Qoruyucu kostyumlu mütəxəssis mikroskop arxasında qeyd aparır', 'A specialist in protective clothing takes notes at a microscope', 'Специалист в защитном костюме делает записи у микроскопа'), None, 0, 1),
+    ('uploads/seed/svc/svc-hematologiya.jpg', 'lab', T('Mikroskop arxasında iş', 'Working at the microscope', 'Работа за микроскопом'),
+     T('Qoruyucu kostyumlu mütəxəssis mikroskop arxasında qeyd aparır', 'A specialist in protective clothing takes notes at a microscope', 'Специалист в защитном костюме делает записи у микроскопа'), None, 1, 1),
     ('uploads/seed/news/konfrans.png', 'events', T('İnci Laboratoriyalarının stendi', 'The İnci Laboratories stand', 'Стенд Лабораторий İnci'),
      T('İnci Laboratoriyalarının əməkdaşı konfrans stendində ziyarətçi ilə danışır', 'An İnci Laboratories employee talks to a visitor at the conference stand', 'Сотрудница Лабораторий İnci беседует с посетителем у стенда'),
-     T('Beynəlxalq konfrans, Heydər Əliyev Mərkəzi, aprel 2026', 'International conference, Heydar Aliyev Centre, April 2026', 'Международная конференция, Центр Гейдара Алиева, апрель 2026'), 0, 1),
+     T('Beynəlxalq konfrans, Heydər Əliyev Mərkəzi, aprel 2026', 'International conference, Heydar Aliyev Centre, April 2026', 'Международная конференция, Центр Гейдара Алиева, апрель 2026'), 1, 1),
     ('uploads/seed/news/odlar-yurdu-memorandum.jpg', 'events', T('Memorandumun imzalanması', 'Signing the memorandum', 'Подписание меморандума'),
      T('İnci Laboratoriyaları və Odlar Yurdu Universitetinin nümayəndələri görüş masası arxasında', 'Representatives of İnci Laboratories and Odlar Yurdu University at a meeting table', 'Представители Лабораторий İnci и Университета Одлар Юрду за столом переговоров'),
-     T('Odlar Yurdu Universiteti ilə memorandum, mart 2026', 'Memorandum with Odlar Yurdu University, March 2026', 'Меморандум с Университетом Одлар Юрду, март 2026'), 0, 1),
+     T('Odlar Yurdu Universiteti ilə memorandum, mart 2026', 'Memorandum with Odlar Yurdu University, March 2026', 'Меморандум с Университетом Одлар Юрду, март 2026'), 1, 1),
 ]
 EMPTY = {'az': '', 'en': '', 'ru': ''}
+# Gözlə yoxlanılıb (13.12.2026): lab-5 barkod etiketləri, lab-1 və svc-biokimya monitor ekranı göstərir, yayımlanmır.
+# Laborator fotoları stokdur (illustrative), tədbir fotoları xəbər yazılarına bağlıdır.
+G_PRIV = {'uploads/seed/lab/lab-5.jpg': 0, 'uploads/seed/lab/lab-1.jpg': 0, 'uploads/seed/svc/svc-biokimya.jpg': 0}
+G_POST = {'uploads/seed/news/konfrans.png': 2, 'uploads/seed/news/odlar-yurdu-memorandum.jpg': 3}
 for i, (img, album, cap, alt, ctx, home, st) in enumerate(GALLERY, 1):
-    row = {'image': img, 'album': album, 'home': home, 'sort': i, 'status': st}
+    ok = G_PRIV.get(img, 1)
+    row = {'image': img, 'album': album, 'home': home if ok else 0, 'sort': i, 'status': st if ok else 0,
+           'privacy_ok': ok, 'illustrative': 0 if img in G_POST else 1, 'post_id': G_POST.get(img, 0), 'service_id': 0, 'branch_id': 0}
     i18n(row, 'caption', cap)
     i18n(row, 'alt', alt)
     i18n(row, 'context', ctx or EMPTY)

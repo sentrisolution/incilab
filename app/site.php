@@ -309,7 +309,7 @@ function site_home(): void
         'quicklinks' => active_rows('quicklinks'),
         'services' => active_rows('services'),
         'team' => active_rows('team', 'AND home = 1', [], 'sort ASC, id ASC LIMIT 4'),
-        'gallery' => active_rows('gallery', 'AND home = 1', [], 'sort ASC, id DESC LIMIT 5'),
+        'gallery' => active_rows('gallery', 'AND home = 1 AND privacy_ok = 1', [], 'sort ASC, id DESC LIMIT 5'),
         'testimonials' => active_rows('testimonials'),
         'partners' => setting('show_partners') === '1' ? active_rows('partners') : [],
         'posts' => DB::all('SELECT * FROM posts WHERE ' . post_visibility() . ' ORDER BY published_at DESC, id DESC LIMIT 4'),
@@ -474,6 +474,29 @@ function gallery_url(string $album = '', ?string $lang = null): string
     return url('gallery', $album !== '' ? GALLERY_ALBUMS[$album][$lang] : null, $lang);
 }
 
+/** Qalereya şəklinin əlaqələri: tədbir (xəbər), laborator bölmə, filial; keçidlə. */
+function gallery_links(array $g): array
+{
+    $out = [];
+    if ((int)($g['post_id'] ?? 0) && ($p = DB::row('SELECT * FROM posts WHERE id = ? AND ' . post_visibility(), [(int)$g['post_id']])) && tr($p, 'title'))
+        $out[] = [t('gallery_event'), tr($p, 'title'), item_url('blog', $p)];
+    if ((int)($g['service_id'] ?? 0) && ($s = DB::row('SELECT * FROM services WHERE id = ? AND status = 1', [(int)$g['service_id']])))
+        $out[] = [t('gallery_section'), tr($s, 'title'), item_url('services', $s)];
+    if ((int)($g['branch_id'] ?? 0) && ($b = DB::row('SELECT * FROM branches WHERE id = ? AND status = 1', [(int)$g['branch_id']])))
+        $out[] = [t('gallery_branch'), tr($b, 'name'), url('branches') . '#filial-' . $b['id']];
+    return $out;
+}
+
+/** Lightbox və ekran oxuyucu üçün tam izah: başlıq, əlaqələr, əlavə izah, illüstrativ qeydi. */
+function gallery_caption(array $g): string
+{
+    $parts = [tr($g, 'caption')];
+    foreach (gallery_links($g) as $lk) $parts[] = $lk[0] . ': ' . $lk[1];
+    if (tr($g, 'context')) $parts[] = tr($g, 'context');
+    if (!empty($g['illustrative'])) $parts[] = t('gallery_illustrative');
+    return implode(' · ', array_filter($parts, fn($x) => $x !== ''));
+}
+
 function site_gallery(?string $seg = null): void
 {
     $l = lang();
@@ -488,9 +511,9 @@ function site_gallery(?string $seg = null): void
         if ($album === '') { site_404(); return; }
         if (GALLERY_ALBUMS[$album][$l] !== $seg) redirect(gallery_url($album), 301);
     }
-    $items = $album ? active_rows('gallery', 'AND album = ?', [$album], 'sort ASC, id DESC') : active_rows('gallery', '', [], 'sort ASC, id DESC');
+    $items = $album ? active_rows('gallery', 'AND privacy_ok = 1 AND album = ?', [$album], 'sort ASC, id DESC') : active_rows('gallery', 'AND privacy_ok = 1', [], 'sort ASC, id DESC');
     $counts = ['' => 0];
-    foreach (DB::all('SELECT album, COUNT(*) AS n FROM gallery WHERE status = 1 GROUP BY album') as $r) {
+    foreach (DB::all('SELECT album, COUNT(*) AS n FROM gallery WHERE status = 1 AND privacy_ok = 1 GROUP BY album') as $r) {
         $counts[$r['album']] = (int)$r['n'];
         $counts[''] += (int)$r['n'];
     }

@@ -105,6 +105,11 @@ Status: **Hazır** (kodda edilib, lokal yoxlanılıb) · **Təsdiq** (laboratori
 | 28 | Konfransın tam adı və tarixi (hazırda "beynəlxalq konfrans", "üç gün", dərc 10.04.2026) | Xəbər yazısı | Orta | Marketinq | Təsdiq | Təsdiqlənsə başlığa və ilk cümləyə yazılacaq |
 | 28 | Elmi yazılar (Məlumatlar kateqoriyası, 4 yazı): tibbi redaktor, istinadlar, son baxış tarixi | Admin: Xəbərlər | Yüksək | Laboratoriya | Gözləyir | Sahələr var, doldurulanda yazının sonunda görünür; boş olanlar idarə panelinin ana səhifəsində siyahılanır |
 | 28 | "Baxış" sayğacı ictimai hissədə göstərilmir (yalnız admin paneldə) | Bütün yazılar | Aşağı | Sentri | Hazır | |
+| 29 | Qalereya albomları: düymə, URL-dən birbaşa açılış, köhnə ?album= parametri, geri qayıdış | /qalereya | Yüksək | Sentri | Hazır | Brauzerdə 3 dildə yoxlanılıb: başlıq, aktiv düymə, say və siyahı eyni albomu göstərir |
+| 29 | Şəkil tədbir (xəbər), laborator bölmə və filialla əlaqələndirilir, keçid kimi görünür; izah və alternativ mətn ayrı | Admin: Qalereya | Orta | Sentri | Hazır | Tədbir fotoları xəbər yazılarına bağlanıb |
+| 29 | Məxfilik: "nümunə etiketi, barkod, ekran, pasiyent məlumatı görünmür" açarı yanılı olmayan foto heç yerdə göstərilmir | Admin: Qalereya | Yüksək | Sentri | Hazır | Gözlə yoxlanıldı: barkodlu sınaq şüşələri (lab-5) və monitor görünən 2 foto (lab-1, svc-biokimya) gizlədildi |
+| 29 | Lightbox: Tab ilə açılır (Enter), ← → Home End ilə keçid, "1 / 5" sayğacı, fokus pəncərədə qalır, Esc bağlayır, fokus açan şəklə qayıdır | Qalereya, ana səhifə | Yüksək | Sentri | Hazır | Brauzerdə klaviatura ilə yoxlanılıb, JS xətası yoxdur |
+| 29 | Laborator fotolar stokdur ("İllüstrativ foto" nişanı); İnci Laboratoriyalarının öz bölmə və filial fotoları | Qalereya | Orta | Marketinq | Gözləyir | Real foto yüklənəndə bölmə və filial seçilsin, illüstrativ açarı söndürülsün |
 | 14 | WCAG 2.2 AA: klaviatura, fokus, banner pauzası, animasiyasız görünüş, WhatsApp formanı örtmür | Bütün sayt | Yüksək | Sentri | Hazır | Lokal yoxlanılıb |
 | 15 | Banner şəklinin preload-u, lazy-load, layout shift | Bütün sayt | Orta | Sentri | Hazır | Canlıda PageSpeed ilə ölçülməlidir |
 | 15 | Analitikada axtarış mətni, telefon, forma məzmunu göndərilmir | Bütün sayt | Yüksək | Sentri | Hazır | Yalnız ümumi hadisələr |
