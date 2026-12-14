@@ -227,13 +227,8 @@ window.dataLayer = window.dataLayer || [];
   </div>
   <div class="footer__bottom">
     <div class="container footer__bottom-in">
-      <span class="footer__copy">
-        <span>© <?= date('Y') ?> <?= e($siteName) ?>. <?= e(t('rights')) ?></span>
-        <span class="sby">website by <a href="https://sentri.az/" target="_blank" rel="noopener"><i aria-hidden="true"></i>Sentri</a></span>
-      </span>
-      <span class="footer__langs">
-        <?php foreach (LANGS as $code => $name): ?><a href="<?= e($meta['alt'][$code] ?? url('home', null, $code)) ?>"<?= $code === $l ? ' class="is-active"' : '' ?>><?= e($name) ?></a><?php endforeach; ?>
-      </span>
+      <span class="footer__copy">© <?= date('Y') ?> <?= e($siteName) ?>. <?= e(t('rights')) ?></span>
+      <span class="sby">website by <a href="https://sentri.az/" target="_blank" rel="noopener"><i aria-hidden="true"></i>Sentri</a></span>
     </div>
   </div>
 </footer>

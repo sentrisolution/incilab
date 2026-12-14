@@ -609,9 +609,6 @@ a:hover .link-arrow .ic, .link-arrow:hover .ic { transform: translateX(4px); }
 .footer__contact .ic { width: 18px; height: 18px; color: var(--gold); margin-top: 3px; }
 .footer__bottom { border-top: 1px solid rgba(255, 255, 255, .08); font-size: .84rem; }
 .footer__bottom-in { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px; }
-.footer__copy { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; }
-.footer__langs { display: flex; gap: 16px; }
-.footer__langs a.is-active { color: var(--white); font-weight: 600; }
 .sby { display: inline-flex; direction: ltr; unicode-bidi: isolate; align-items: center; gap: 5px; font-size: 12px; line-height: 1; color: #8c8c8c; white-space: nowrap; }
 .sby a { color: inherit; display: inline-flex; align-items: center; gap: 5px; transition: color .2s; }
 .sby a:hover { color: var(--brand-200); }
