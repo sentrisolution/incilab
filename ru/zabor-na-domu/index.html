@@ -18,16 +18,25 @@
 <meta name="theme-color" content="#8a2c3c">
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css?v=1797101570">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Лаборатории İnci","url":"https://incilab.sentri.az/","logo":"https://incilab.sentri.az/assets/img/logo.png","image":"https://incilab.sentri.az/assets/img/logo.png","telephone":"(012) 464 89 20","email":"info@incilab.az","address":{"@type":"PostalAddress","streetAddress":"ул. Ахмеда Раджабли, 19R, Баку","addressLocality":"Baku","addressCountry":"AZ"},"medicalSpecialty":"Pathology","sameAs":["https://instagram.com/incilaboratoriyalari","https://facebook.com/incilaboratoriyalari","https://youtube.com/channel/UCB-Ap8qWDk0yJvkpTc0sm5Q"]}</script>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/manrope-cyrillic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-cyrillic.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=1797186871">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Лаборатории İnci","url":"https://incilab.sentri.az/","logo":"https://incilab.sentri.az/assets/img/logo.png","image":"https://incilab.sentri.az/assets/img/logo.png","telephone":"(012) 464 89 20","email":"info@incilab.az","address":{"@type":"PostalAddress","streetAddress":"Əhməd Rəcəbli 19R","addressLocality":"Bakı","addressCountry":"AZ"},"medicalSpecialty":"Pathology","sameAs":["https://instagram.com/incilaboratoriyalari","https://facebook.com/incilaboratoriyalari","https://youtube.com/channel/UCB-Ap8qWDk0yJvkpTc0sm5Q"]}</script>
+<script>
+/* Analitikaya ünvan sorğu parametrsiz gedir: ?q= (axtarış mətni) və digər parametrlər ötürülmür */
+window.dataLayer = window.dataLayer || [];
+(function () {
+  var loc = location.origin + location.pathname, ref = document.referrer ? document.referrer.split(/[?#]/)[0] : '';
+  window.dataLayer.push({ page_location: loc, page_referrer: ref });
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('set', { page_location: loc, page_referrer: ref });
+})();
+</script>
 </head>
 <body class="page-page tpl-home_sampling">
 <a class="skip" href="#main">Перейти к содержимому</a>
 
-<div class="topbar">
+<div class="topbar" role="region" aria-label="Контакты и онлайн-сервисы">
   <div class="container topbar__in">
     <div class="topbar__info">
       <a href="/ru/filialy"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>ул. Ахмеда Раджабли, 19R, Баку</a>      <span class="hide-md"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Пн-Пт 08:00-20:00 · Сб 08:00-18:00</span>      <a class="hide-sm" href="mailto:info@incilab.az"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@incilab.az</a>    </div>
@@ -55,7 +64,7 @@
               <ul class="nav__sub">
                                   <li><a href="/ru/o-nas">Кто мы?</a></li>
                                   <li><a href="/ru/nashe-videnie-i-missiya">Наша миссия и видение</a></li>
-                                  <li><a href="/ru/komanda">Наша команда</a></li>
+                                  <li><a href="/ru/komanda">Наши специалисты</a></li>
                                   <li><a href="/ru/galereya">Галерея</a></li>
                                   <li><a href="/ru/voprosy">Вопросы и ответы</a></li>
                               </ul>
@@ -76,8 +85,8 @@
             <a href="/ru/analizy">Поиск анализов</a>
                       </li>
                   <li class="nav__item has-sub">
-            <a href="/ru/novosti">Новости<svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
-                          <button class="nav__toggle" type="button" aria-label="Подменю: Новости" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <a href="/ru/novosti">Новости и полезное<svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+                          <button class="nav__toggle" type="button" aria-label="Подменю: Новости и полезное" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
               <ul class="nav__sub">
                                   <li><a href="/ru/novosti/kategoriya/novosti">Новости</a></li>
                                   <li><a href="https://e-bulleten.incilab.az" target="_blank" rel="noopener">Э-бюллетень<svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
@@ -127,10 +136,10 @@
 <section class="section">
   <div class="container with-aside">
     <article class="prose reveal">
-      <figure class="prose__cover"><img src="/uploads/seed/lab/lab-4.jpg" alt="Забор анализов на дому"></figure>      <p>Наш специалист приезжает по вашему адресу в согласованное время, берёт образец и доставляет его в лабораторию. Результат можно получить онлайн или в филиале.</p><h2>Как это работает</h2><ol><li>Заполните форму ниже или позвоните на горячую линию.</li><li>Оператор уточнит анализы, адрес, время и правила подготовки.</li><li>Специалист приезжает в согласованное время и берёт образец.</li><li>Когда результат готов, вы проверяете его онлайн.</li></ol><h2>Зона обслуживания и часы</h2><p>Зону обслуживания и часы выезда оператор уточняет при обращении в соответствии с графиком работы филиалов.</p><h2>Предварительная запись</h2><p>Оформите заявку заранее, чтобы мы могли запланировать выезд. Для анализов натощак выбираются утренние часы.</p><h2>Стоимость</h2><p>Стоимость выезда зависит от адреса и количества анализов и сообщается при обращении.</p><h2>Когда услуга недоступна</h2><ul><li>Для некоторых анализов образец можно взять только в лаборатории; оператор предупредит вас об этом.</li><li>В экстренной ситуации звоните 103, а не оформляйте выезд.</li></ul>                    <div class="panel-card page-form" id="muraciet">
+      <figure class="prose__cover"><img src="/uploads/seed/lab/lab-4.webp" width="711" height="474" alt="Забор анализов на дому"></figure>      <p>Наш специалист приезжает по вашему адресу в согласованное время, берёт образец и доставляет его в лабораторию. Результат можно получить онлайн или в филиале.</p><h2>Как это работает</h2><ol><li>Заполните форму ниже или позвоните на горячую линию.</li><li>Оператор уточнит анализы, адрес, время и правила подготовки.</li><li>Специалист приезжает в согласованное время и берёт образец.</li><li>Когда результат готов, вы проверяете его онлайн.</li></ol><h2>Зона обслуживания и часы</h2><p>Зону обслуживания и часы выезда оператор уточняет при обращении в соответствии с графиком работы филиалов.</p><h2>Предварительная запись</h2><p>Оформите заявку заранее, чтобы мы могли запланировать выезд. Для анализов натощак выбираются утренние часы.</p><h2>Стоимость</h2><p>Стоимость выезда зависит от адреса и количества анализов и сообщается при обращении.</p><h2>Когда услуга недоступна</h2><ul><li>Для некоторых анализов образец можно взять только в лаборатории; оператор предупредит вас об этом.</li><li>В экстренной ситуации звоните 103, а не оформляйте выезд.</li></ul>                    <div class="panel-card page-form" id="muraciet">
           <h2>Заявка на забор на дому</h2>
           <form class="form form--appt js-ajax-form" method="post" action="/ru/kontakty" novalidate>
-  <input type="hidden" name="_csrf" value="407261b7e4eb758cee48a4e327eb6413efa1943c12292b33b11a863392178e08">  <input type="hidden" name="_ts" value="1797102292">
+  <input type="hidden" name="_csrf" value="a6e1fdf8790f0a43e5d0602ba9bb780da1fe31f46df160e960a7ae8935a75073">  <input type="hidden" name="_ts" value="1797250327">
   <input type="hidden" name="source" value="/ru/zabor-na-domu">
   <input type="hidden" name="subject" value="Запись">
   <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -153,7 +162,7 @@
     </label>
         <label class="field">
       <span>Желаемая дата</span>
-      <input type="date" name="appt_date" id="home-date" min="2026-12-12">
+      <input type="date" name="appt_date" id="home-date" min="2026-12-14">
     </label>
     <label class="field field--full">
       <span>Услуга</span>
@@ -175,13 +184,13 @@
                 </article>
     <aside class="aside">
             <div class="aside__box">
-        <h3>Другие услуги</h3>
+        <h2 class="aside__title">Другие услуги</h2>
         <ul class="aside__links">
           <li><a href="/ru/dlya-patsientov"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span>Для пациентов</span><svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/ru/dlya-vrachey-i-laboratoriy"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span>Для врачей и лабораторий</span><svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/ru/dlya-kompaniy"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span>Для компаний</span><svg class="ic ic--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></li>                  </ul>
       </div>
             <div class="aside__box aside__box--brand">
   <span class="aside__icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
-  <h3>Позаботьтесь о здоровье уже сегодня</h3>
+  <h2 class="aside__title">Позаботьтесь о здоровье уже сегодня</h2>
   <p>Свяжитесь с нами для записи или консультации.</p>
   <a class="aside__phone" href="tel:*1113">*1113</a>  <a class="btn btn--white btn--block" href="/ru/zapis"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M9 15l2 2 4-4"/></svg>Записаться</a>
     <a class="btn btn--outline-light btn--block" href="https://wa.me/994512294980" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/><path d="M9 9.5c.3 1.6 1.9 3.6 3.6 4.4.6.3 1 .1 1.4-.3l.6-.7 1.8.9c-.1.9-.9 1.7-1.9 1.7-3 0-6.4-3.4-6.4-6.3 0-1 .8-1.9 1.7-1.9l.8 1.8-.6.6c-.2.2-.3.5-.2.8Z"/></svg>Написать в WhatsApp</a>
@@ -209,7 +218,7 @@
                   <li><a href="/ru/o-nas">О нас</a></li>
                   <li><a href="/ru/uslugi">Услуги</a></li>
                   <li><a href="/ru/analizy">Поиск анализов</a></li>
-                  <li><a href="/ru/novosti">Новости</a></li>
+                  <li><a href="/ru/novosti">Новости и полезное</a></li>
                   <li><a href="/ru/filialy">Филиалы</a></li>
                   <li><a href="/ru/kontakty">Контакты</a></li>
               </ul>
@@ -229,7 +238,7 @@
     <div>
       <h3>Контакты</h3>
       <ul class="footer__contact">
-        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><span>ул. Ахмеда Раджабли, 19R, Баку</span></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:*1113">*1113</a></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:0124648920">(012) 464 89 20</a></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/><path d="M9 9.5c.3 1.6 1.9 3.6 3.6 4.4.6.3 1 .1 1.4-.3l.6-.7 1.8.9c-.1.9-.9 1.7-1.9 1.7-3 0-6.4-3.4-6.4-6.3 0-1 .8-1.9 1.7-1.9l.8 1.8-.6.6c-.2.2-.3.5-.2.8Z"/></svg><a href="https://wa.me/994512294980" target="_blank" rel="noopener">+994512294980</a></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@incilab.az">info@incilab.az</a></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Пн-Пт 08:00-20:00 · Сб 08:00-18:00</span></li>      </ul>
+        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><a href="/ru/filialy">ул. Ахмеда Раджабли, 19R, Баку</a></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:*1113">*1113</a></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:0124648920">(012) 464 89 20</a></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/><path d="M9 9.5c.3 1.6 1.9 3.6 3.6 4.4.6.3 1 .1 1.4-.3l.6-.7 1.8.9c-.1.9-.9 1.7-1.9 1.7-3 0-6.4-3.4-6.4-6.3 0-1 .8-1.9 1.7-1.9l.8 1.8-.6.6c-.2.2-.3.5-.2.8Z"/></svg><a href="https://wa.me/994512294980" target="_blank" rel="noopener">+994512294980</a></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@incilab.az">info@incilab.az</a></li>        <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Пн-Пт 08:00-20:00 · Сб 08:00-18:00</span></li>      </ul>
     </div>
   </div>
   <div class="footer__bottom">
@@ -244,7 +253,7 @@
   </div>
 </footer>
 
-<a class="fab-wa" href="https://wa.me/994512294980" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/><path d="M9 9.5c.3 1.6 1.9 3.6 3.6 4.4.6.3 1 .1 1.4-.3l.6-.7 1.8.9c-.1.9-.9 1.7-1.9 1.7-3 0-6.4-3.4-6.4-6.3 0-1 .8-1.9 1.7-1.9l.8 1.8-.6.6c-.2.2-.3.5-.2.8Z"/></svg></a>
+<aside class="fab-wrap" aria-label="WhatsApp"><a class="fab-wa" href="https://wa.me/994512294980" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19l-4 1Z"/><path d="M9 9.5c.3 1.6 1.9 3.6 3.6 4.4.6.3 1 .1 1.4-.3l.6-.7 1.8.9c-.1.9-.9 1.7-1.9 1.7-3 0-6.4-3.4-6.4-6.3 0-1 .8-1.9 1.7-1.9l.8 1.8-.6.6c-.2.2-.3.5-.2.8Z"/></svg></a></aside>
 <button class="to-top" type="button" id="toTop" aria-label="↑"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Галерея" hidden>
@@ -255,6 +264,6 @@
 </div>
 
 <script src="/assets/js/preview.js?v=d0cf22b7"></script>
-<script src="/assets/js/site.js?v=1797101565" defer></script>
+<script src="/assets/js/site.js?v=1797186412" defer></script>
 </body>
 </html>

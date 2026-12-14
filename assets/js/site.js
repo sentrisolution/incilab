@@ -1,16 +1,38 @@
-/* İnci Laboratoriyaları - sayt skriptləri (kitabxanasız) */
+/* İnci Laboratoriyaları: sayt skriptləri (kitabxanasız) */
 (function () {
   'use strict';
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
   /* Ümumi analitika hadisələri: yalnız hadisənin adı göndərilir, axtarış mətni, telefon və forma məzmunu yox */
-  function track(name) {
+  function track(name, params) {
     try {
-      if (typeof window.gtag === 'function') window.gtag('event', name);
-      else if (window.dataLayer && window.dataLayer.push) window.dataLayer.push({ event: name });
+      if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+      else if (window.dataLayer && window.dataLayer.push) window.dataLayer.push(Object.assign({ event: name }, params || {}));
     } catch (e) {}
   }
+
+  /* Real istifadəçi ölçüləri (LCP, INP, CLS): hər səhifə üçün bir dəfə, yalnız rəqəm və səhifə növü.
+     Analitikada 75-ci persentil: LCP <= 2500 ms, INP <= 200 ms, CLS <= 0,1. */
+  (function () {
+    if (!('PerformanceObserver' in window)) return;
+    var lcp = 0, cls = 0, inp = 0, sent = false;
+    var seg = location.pathname.replace(/^\/(en|ru)(?=\/|$)/, '').split('/')[1] || 'home';
+    var obs = function (type, cb, opts) { try { new PerformanceObserver(function (l) { l.getEntries().forEach(cb); }).observe(Object.assign({ type: type, buffered: true }, opts || {})); } catch (e) {} };
+    obs('largest-contentful-paint', function (e) { lcp = e.startTime; });
+    obs('layout-shift', function (e) { if (!e.hadRecentInput) cls += e.value; });
+    obs('event', function (e) { if (e.interactionId && e.duration > inp) inp = e.duration; }, { durationThreshold: 40 });
+    var send = function () {
+      if (sent || document.visibilityState !== 'hidden') return;
+      sent = true;
+      var base = { page_type: seg, non_interaction: true };
+      if (lcp) track('web_vitals', Object.assign({ metric_name: 'LCP', metric_value: Math.round(lcp) }, base));
+      track('web_vitals', Object.assign({ metric_name: 'CLS', metric_value: Math.round(cls * 1000) / 1000 }, base));
+      if (inp) track('web_vitals', Object.assign({ metric_name: 'INP', metric_value: Math.round(inp) }, base));
+    };
+    document.addEventListener('visibilitychange', send);
+    window.addEventListener('pagehide', send);
+  })();
   document.addEventListener('click', function (e) {
     var el = e.target.closest && e.target.closest('[data-track]');
     if (el) track(el.getAttribute('data-track'));
@@ -66,6 +88,11 @@
       nav.classList.toggle('is-open', open);
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
       document.body.classList.toggle('nav-open', open);
+      // Klaviatura: menyu açılanda fokus ilk keçidə keçir (düymə DOM-da menyudan sonra gəlir)
+      if (open) { var f = nav.querySelector('a, button'); if (f) f.focus(); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) { burger.click(); burger.focus(); }
     });
     $$('.nav__toggle', nav).forEach(function (b) {
       b.addEventListener('click', function () {
@@ -216,10 +243,14 @@
   /* Görünəndə animasiya + sayğaclar */
   var reveal = $$('.reveal');
   if ('IntersectionObserver' in window) {
+    // İlk ekranda görünənlər heç gizlənmir: müşahidəçinin ilk cavabında görünənlər işarələnir,
+    // animasiya (reveal-on) yalnız bundan sonra aşağıdakı elementlərə tətbiq olunur. Məcburi layout yoxdur.
+    var firstRun = true;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+        if (en.isIntersecting || (firstRun && en.boundingClientRect.top < en.rootBounds.height)) { en.target.classList.add('is-in'); io.unobserve(en.target); }
       });
+      if (firstRun) { firstRun = false; document.documentElement.classList.add('reveal-on'); }
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
     reveal.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
 
@@ -297,7 +328,10 @@
     var show = function (i) {
       cur = (i + group.length) % group.length;
       lbImg.src = group[cur].src; lbImg.alt = group[cur].alt || '';
-      if (lbCap) lbCap.textContent = group[cur].cap || '';
+      if (lbCap) {
+        lbCap.textContent = group[cur].cap || group[cur].alt || '';
+        if (group.length > 1) { var c = document.createElement('span'); c.className = 'lightbox__count'; c.textContent = (cur + 1) + ' / ' + group.length; lbCap.appendChild(c); }
+      }
       $$('.lightbox__nav', lb).forEach(function (b) { b.hidden = group.length < 2; });
     };
     var close = function () { lb.hidden = true; document.body.style.overflow = ''; if (opener) opener.focus(); };
@@ -325,6 +359,8 @@
       if (e.key === 'Escape') close();
       if (e.key === 'ArrowLeft') show(cur - 1);
       if (e.key === 'ArrowRight') show(cur + 1);
+      if (e.key === 'Home') { e.preventDefault(); show(0); }
+      if (e.key === 'End') { e.preventDefault(); show(group.length - 1); }
       if (e.key === 'Tab') {
         var f = $$('button:not([hidden])', lb), first = f[0], lastB = f[f.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); lastB.focus(); }
